@@ -38,6 +38,16 @@ class QualityPackageTests(unittest.TestCase):
                 actual = {q.name: cli.sha(q) for q in (target / "runtimes" / actor).iterdir() if q.suffix in (".py", ".json")}
                 self.assertEqual(actual, freeze["runtime"][actor])
 
+    def test_terminal_option_evidence(self):
+        subprocess.run([sys.executable, str(R / "tools/verify_terminal.py")], check=True)
+        with tempfile.TemporaryDirectory() as directory:
+            work = Path(directory)
+            for actor in ("reference", "candidate"):
+                target = cli.materialize_terminal(work, actor)
+                freeze = json.loads((target / "FROZEN.json").read_text())
+                actual = {q.name: cli.sha(q) for q in (target / actor).iterdir() if q.suffix in (".py", ".json")}
+                self.assertEqual(actual, freeze["actor"][actor])
+
     def test_refuse_unrelated_workspace_contents(self):
         with tempfile.TemporaryDirectory() as directory:
             work = Path(directory)

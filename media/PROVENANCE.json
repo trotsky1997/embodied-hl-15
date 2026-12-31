@@ -21,6 +21,15 @@
     "optimization-history.mp4": {
       "bytes": 1092461,
       "sha256": "ad43f8517ae685e967aff2a4b074077e83e5f2fb9c9a466029f941482ee38c68"
+    },
+    "basketball-terminal-demo.mp4": {
+      "bytes": 473956,
+      "sha256": "d8c045d0ec730625dac7861157255454e51804ee4b22e71e329bf21e42aa5519"
+    },
+    "basketball-terminal-demo.gif": {
+      "bytes": 1668084,
+      "sha256": "ce4786dce8484d3f57480ac42c351b5333a4358e1968d4c8abcbf6ed77c588da"
     }
-  }
+  },
+  "basketball_terminal_demo": "Actual exact frozen replay of the first preregistered terminal test seed, not performance-selected. RGB top and side motion, selected frames repeated only for viewing, actual release action489 and success497\u2013500. Does not simulate beyond step500 or imply sustained retention."
 }

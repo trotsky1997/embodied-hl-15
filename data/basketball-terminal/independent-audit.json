@@ -1,0 +1,179 @@
+{
+  "freeze_sha256": "9c5d4092f1da10475e629ff8fa15c99a0bc9baa1047c3253075ddab95bbf2147",
+  "prereg_sha256": "93a6c89a320e4d1b8efd4d8d4ec9d3e2eaad39d97cdc0b0b01ab1cbebd0b723d",
+  "cohort_counts": {
+    "dev": 1316,
+    "historical_dev": 1252,
+    "fresh_dev": 64,
+    "test": 500
+  },
+  "test_overlap_previous": 0,
+  "passes_static_scope": true,
+  "jobs": {
+    "reference": {
+      "n": 500,
+      "summary": {
+        "n": 500,
+        "any": 500,
+        "final": 0,
+        "open_final": 0,
+        "three_step_open_terminal": 0,
+        "visual_separation_proxy": 0,
+        "visual_gap_missing": 32,
+        "errors": 0,
+        "elapsed_wall": 86.0145149579912
+      },
+      "wilson95": {
+        "any": [
+          0.9923756595384482,
+          1
+        ],
+        "final": [
+          0,
+          0.007624340461551825
+        ],
+        "open_final": [
+          0,
+          0.007624340461551825
+        ],
+        "visual_separation_proxy": [
+          0,
+          0.007624340461551825
+        ]
+      },
+      "release_counts": {
+        "207": 27,
+        "213": 15,
+        "212": 25,
+        "210": 23,
+        "220": 19,
+        "217": 23,
+        "206": 14,
+        "219": 24,
+        "215": 20,
+        "203": 9,
+        "214": 20,
+        "224": 12,
+        "294": 3,
+        "204": 15,
+        "282": 9,
+        "218": 18,
+        "201": 6,
+        "280": 4,
+        "211": 33,
+        "227": 3,
+        "281": 2,
+        "278": 3,
+        "208": 18,
+        "285": 5,
+        "216": 18,
+        "284": 3,
+        "223": 16,
+        "205": 23,
+        "276": 2,
+        "209": 17,
+        "226": 4,
+        "287": 2,
+        "222": 18,
+        "286": 1,
+        "221": 16,
+        "289": 2,
+        "225": 8,
+        "277": 2,
+        "202": 6,
+        "283": 3,
+        "228": 3,
+        "198": 1,
+        "231": 1,
+        "279": 1,
+        "291": 1,
+        "200": 1,
+        "293": 1
+      },
+      "terminal_open_streak_counts": {
+        "0": 500
+      },
+      "gap_change_pixels": {
+        "min": -1.9122067026948368,
+        "median": 49.067032194735205,
+        "max": 255.3288365789437
+      },
+      "hashes": {
+        "manifest.json": "380f5862e9efd40e9cfb32ac1fef6d36031a0343a756d5980fff1d09657c2861",
+        "summary.json": "a14ae8d9f350e9ad476702b210935f6b26193a0a82064f44823d766486d508a1",
+        "rows.jsonl": "279eee199af7eca8fadca9acb96d35a8c01e357d7edbbcd76f4cbcb5f6a5ec78"
+      }
+    },
+    "candidate": {
+      "n": 500,
+      "summary": {
+        "n": 500,
+        "any": 500,
+        "final": 500,
+        "open_final": 500,
+        "three_step_open_terminal": 500,
+        "visual_separation_proxy": 500,
+        "visual_gap_missing": 0,
+        "errors": 0,
+        "elapsed_wall": 89.98172599999816
+      },
+      "wilson95": {
+        "any": [
+          0.9923756595384482,
+          1
+        ],
+        "final": [
+          0.9923756595384482,
+          1
+        ],
+        "open_final": [
+          0.9923756595384482,
+          1
+        ],
+        "visual_separation_proxy": [
+          0.9923756595384482,
+          1
+        ]
+      },
+      "release_counts": {
+        "489": 500
+      },
+      "terminal_open_streak_counts": {
+        "4": 493,
+        "5": 7
+      },
+      "gap_change_pixels": {
+        "min": 17.692641728522837,
+        "median": 19.520634637822376,
+        "max": 21.506011685143918
+      },
+      "hashes": {
+        "manifest.json": "f566412f64d6c5e8277b0feec48a10f02388fd8ac56386861bc1c03c2d79a5a7",
+        "summary.json": "c0a38d48dd46015cc1e96fb64b08887284483443aa4238c83b0908ac58695566",
+        "rows.jsonl": "57db575844ef444fde099f3e676814bff2ac2f2a6dd2c21b7cfcf7cdf9242189"
+      }
+    }
+  },
+  "paired": {
+    "any": {
+      "win": 0,
+      "loss": 0,
+      "ties": 500,
+      "exact_mcnemar_p": 1.0
+    },
+    "final": {
+      "win": 500,
+      "loss": 0,
+      "ties": 0,
+      "exact_mcnemar_p": 6.10987272699921e-151
+    },
+    "open_final": {
+      "win": 500,
+      "loss": 0,
+      "ties": 0,
+      "exact_mcnemar_p": 6.10987272699921e-151
+    }
+  },
+  "limitations": "Official fixed-horizon terminal intersection intentionally scheduled. Open action and RGB image-centroid gap are evaluator diagnostics, not physical contact sensors. No evidence of stable retention or persistence after step 500.",
+  "dev_qa_count": 10
+}

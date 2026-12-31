@@ -34,6 +34,14 @@ The five workcell task counts match the published results: JEPA letter arrangeme
 
 Any-step goal attainment and terminal-state success are different metrics. The basketball drops through a hoop without bottom support; final stability is not implied by scoring. StickPull has a few targets near its native slide-rail and three-dimensional tolerance boundary. No physics, thresholds or evaluator were changed to increase counts.
 
+## Optional Basketball terminal objective
+
+On a **separate** 500-start paired experiment with the same native 500-step horizon, an optional timed physical release achieves **500/500 any-step and 500/500 final-step success**, versus 500/500 any and 0/500 final for ordinary delivery. The ball is actually released with open jaws on action 489 and the gripper moves away; the observed open-jaw success streak is 4–5 steps through terminal. All 500 satisfy the public RGB separation proxy. This is timed transient delivery, not unsupported stable retention after step 500. The main 99.88% benchmark and its default controller are not changed.
+
+![Actual synchronized physical Basketball delivery and open-jaw ball passage](media/basketball-terminal-demo.gif)
+
+[Watch the real 5.65-second replay](media/basketball-terminal-demo.mp4) · [Verified replay provenance](data/basketball-terminal/demo-evidence.json) · [Terminal Basketball methodology and full paired results](docs/BASKETBALL-TERMINAL.md) · [Raw records](data/basketball-terminal/) · Run `embodied-hl basketball-terminal --split dev --n 1 --tag terminal-smoke` for the optional actor.
+
 ## Optimization history
 
 ![Recorded development checkpoints and paired success curves, with independent benchmark results shown separately](media/optimization-history.gif)

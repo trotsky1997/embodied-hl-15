@@ -1,0 +1,42 @@
+{
+  "protocol": "Separate paired 500 fresh independent starts, native full500 steps, evaluator-only public side RGB diagnostics; no change to default 15-task suite. Terminal-synchronized physical release, not durable retention.",
+  "reference": {
+    "n": 500,
+    "any": 500,
+    "final": 0,
+    "open_final": 0,
+    "three_step_open_terminal": 0,
+    "visual_separation_proxy": 0,
+    "visual_gap_missing": 32,
+    "errors": 0,
+    "elapsed_wall": 86.0145149579912
+  },
+  "terminal_option": {
+    "n": 500,
+    "any": 500,
+    "final": 500,
+    "open_final": 500,
+    "three_step_open_terminal": 500,
+    "visual_separation_proxy": 500,
+    "visual_gap_missing": 0,
+    "errors": 0,
+    "elapsed_wall": 89.98172599999816
+  },
+  "release_action_distribution": {
+    "489": 500
+  },
+  "first_success_step_distribution": {
+    "497": 493,
+    "496": 7
+  },
+  "consecutive_open_success_through_terminal": {
+    "4": 493,
+    "5": 7
+  },
+  "projected_gap_increase_px": {
+    "min": 17.692641728522837,
+    "median": 19.520634637822376,
+    "max": 21.506011685143918
+  },
+  "visual_proxy_limitation": "Projected ball/one cyan finger centroid gap in public side camera at release and terminal; increase >=8px plus open-jaw native terminal success; not a contact sensor, does not establish sustained support after horizon. 10 exact physical RGB trace proofs in development QA."
+}

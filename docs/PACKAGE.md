@@ -14,7 +14,7 @@ python3 -m venv .venv
 
 For a wheel: `python -m pip install build`, `python -m build --wheel`, and `python -m pip install --no-deps dist/*.whl`. The console command works from any directory. The wheel includes all frozen Python policy/evaluator sources, simulator dependency lock, ability to materialize archived execution inputs, and machine-verifiable numeric evidence. It excludes the large presentation videos, locally generated runs, virtual environments and the excluded upstream source/assets.
 
-Simulation requires a supported EnvPool build and renderer. The exact lock was tested on Apple Silicon / CPython 3.13.15 with EnvPool 1.4.0. Linux needs its own supported wheel and headless renderer. The offline verification does not need MuJoCo, EnvPool, GPU, credentials or a network.
+Simulation requires a supported EnvPool build and renderer. The exact lock was tested on Apple Silicon / CPython 3.13.15 with EnvPool 1.4.0. Linux needs its own supported wheel and headless renderer. The offline verification does not need MuJoCo, EnvPool, GPU, credentials or a network. Separate terminal-study verification checks 1,000 actual paired full500 episodes and frozen source/visual diagnostic data.
 
 ## Commands
 
@@ -30,6 +30,8 @@ Default workdir is `.embodied-hl/` in the shell's current directory. Change it w
 | `embodied-hl eval --split test --workers 4 --tag quality-study` | Exact frozen quality cohort: 500 starts/task × ten tasks; no arbitrary task/split truncation |
 | `embodied-hl baselines --method random --workers 4` | Matched standard uniform-random actions on the exact frozen test seeds |
 | `embodied-hl baselines --method noop --workers 4` | Matched zero-action control on the exact frozen test seeds |
+| `embodied-hl basketball-terminal --split dev --n 1 --tag terminal-smoke` | Separate optional terminal-synchronized physical Basketball drop, keeps main default unchanged |
+| `embodied-hl basketball-reference --split test --tag ordinary-study` | Paired ordinary Basketball reference on separate fresh terminal cohort |
 | `embodied-hl stream --workers 10` | Distinct archived persistent-renderer throughput protocol; not independent-start quality test |
 | `embodied-hl original fetch` | Optional external pinned original MyJEPA download; separate licensed terms |
 | `embodied-hl original check --python /path/to/venv/bin/python` | Check pinned original in a dedicated virtual environment |
@@ -42,6 +44,7 @@ The compatibility CLI `python suite.py ...` remains available for the original a
 - `cli.py`: installable console command, workspace isolation, compatibility routing.
 - `quality_latest/`: latest **completed** scoped policy overlay, genuine full-horizon evaluator, matched controls, manifests, unchanged-task parity and alias map.
 - `quality_suite/`: earlier completed quality benchmark, source base for shared runtime and its independent audit cohort.
+- `basketball_terminal_suite/`: optional physical terminal-release overlay, separate fresh paired 500-start protocol and read-only visual separation evaluator.
 - `envpool_suite/`: explicitly frozen archival throughput and initial benchmark actors; exact existing benchmark scripts retained for reproducibility.
 - `original/`: independent wrapper and platform-compatible launcher for the optional pinned external project, with no upstream code or assets bundled.
 - `data/latest-quality-episodes/`: 21,000 actual latest independent-start full500 trials (three 5,000 heuristic/control cohorts, 5,000 initial audit-reference trials and 1,000 previous-actor changed-task audit trials). The 4,000 unchanged actor rows are not claimed as additional executions; 96/96 dev actor parity is stored separately.

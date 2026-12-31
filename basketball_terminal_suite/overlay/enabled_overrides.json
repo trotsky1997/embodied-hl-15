@@ -1,0 +1,9 @@
+{
+  "BinPicking": "override_bin",
+  "StickPush": "override_stickpush",
+  "StickPull": "quality_stick_final",
+  "Assembly": "quality_assembly",
+  "PegInsertSide": "quality_peg",
+  "ShelfPlace": "quality_shelf",
+  "Basketball": "basketball_terminal"
+}

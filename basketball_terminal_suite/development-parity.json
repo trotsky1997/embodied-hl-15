@@ -1,0 +1,7 @@
+{
+  "exact": true,
+  "n": 12,
+  "visual_separation_proxy": 12,
+  "min_gap_increase_px": 18.87343009134365,
+  "note": "Evaluator camera diagnostics do not change policy/scorer results on 12 fresh dev starts."
+}

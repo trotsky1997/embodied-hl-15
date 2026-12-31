@@ -22,3 +22,10 @@
 - Latest complete independent quality cohort: 4,994/5,000 official any-step success, 4,488/5,000 terminal; exact matched random 1/5,000 and zero action 0/5,000. No policy errors. Actual prior comparison runs for the two modified tasks contain 1,000 episodes; the other 4,000 identical actor rows are shared only for paired audit accounting.
 - Independent read-only QA verified the installed wheel's 146 entries, source/data digests, latest overlay reconstruction, package evidence and absence of bundled upstream or generated workspace files.
 - New installed default smoke on both changed tasks (Basketball and StickPull), each full native 500 steps: 2/2 any, 1/2 terminal, no errors. This was deliberately one low-priority worker and not a timing claim.
+
+## Optional Basketball terminal mode
+
+- Separate freshly preregistered paired 500-start evaluation: 1,000 actual full native 500-step episodes. Ordinary controller 500/500 any, 0 terminal; optional timed physical drop 500/500 any, 500 terminal, open jaw and observable RGB separation proxy on all, zero errors. No full-suite metric changed.
+- Independently verified all runtime/evaluator/source hashes, new test-seed isolation, release action and successful-step traces. The option waits before grasping at the open home jaw and executes a real release followed by gripper retreat. Terminal observed open-success streak 4–5 steps; no claim beyond the episode or durable support.
+- The actual short demo replays the first preregistered test seed (not selected for success), with exact matching official action SHA-256, release action 489 and success steps 497–500. The verifier connects the demo provenance to its actual paired raw record.
+- Installed wheel optional terminal CLI smoke: one fresh development start, full 500 steps, any success/final/open-jaw/visual separation all true, zero errors. Default full-suite CLI and its 99.88% score remain unchanged.

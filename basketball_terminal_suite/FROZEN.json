@@ -1,0 +1,47 @@
+{
+  "frozen_utc": "2026-12-31T05:17:03.600588+00:00",
+  "prereg": "93a6c89a320e4d1b8efd4d8d4ec9d3e2eaad39d97cdc0b0b01ab1cbebd0b723d",
+  "actor": {
+    "reference": {
+      "dispatch.py": "b7e2d2c42c519eb3c3b15a3b04a93a1d02108a8202162ac44eb7f15a5b411675",
+      "enabled_overrides.json": "ece83d01627c9c689c2101a03b61635e65cb66fd0a7a89d9699d9666ca9e7f41",
+      "override_bin.py": "95e295eaeb84fdc61333cc895e33b90716a84886e52b4bf56d22fee301f504cf",
+      "override_stickpull.py": "f06bbb10463f612531c3cd78643b18867be9f6b37af13ab7e50327d9e0f2172f",
+      "override_stickpush.py": "8456232ea5c85c0cf708f9461a6ad64e1dd15b3ba03ab9d1cfbe783164028ab0",
+      "policy.py": "a180adc115f4e98c8777017e9ce7c5fe5fa40d449ba5cf44c341062f075869ee",
+      "quality_assembly.py": "4954baaa3b05f34dbdd15205ea5db976a22eb0d97a5fa45acbcca75c6efc032f",
+      "quality_basket.py": "928d31dc136d2ce44da69ccd2732f1ba49bd8fdb5126e5caa38ce3de8a4ad8f0",
+      "quality_basket_clearance.py": "02e4833d1b363d8b9a01700fc73e024905cc6734e01716886208d02e890d672a",
+      "quality_peg.py": "0da75620e2bacd9780e3bd7ad8fb1b0f83007b9e5d08ff5f807c236632633eff",
+      "quality_shelf.py": "3cf39127025791b93e5953f95cb4d8bca7066406f282a9ab895f8acb845cd6ff",
+      "quality_stick.py": "8b1e5b848129ed67d608ad55bbcd4e68f98559f3d3b46798913d815a0a840937",
+      "quality_stick_final.py": "7fa804835636d97c468417e89a8927015f25c15a9871040fc96867cbb28fbf25",
+      "tip_geometry.py": "b1ba04c78b5d6ae7237073f40c1017cfc67d17c87d1ebf04e257696880046e50"
+    },
+    "candidate": {
+      "basketball_terminal.py": "042b79ac5869b801891e9c2379da6c51bb1a6d93701b97c9988c10bd42598641",
+      "dispatch.py": "b7e2d2c42c519eb3c3b15a3b04a93a1d02108a8202162ac44eb7f15a5b411675",
+      "enabled_overrides.json": "890607dec44363b3f9dab33004f6a5680b12755d2b9e9c742a81b1387260d1aa",
+      "override_bin.py": "95e295eaeb84fdc61333cc895e33b90716a84886e52b4bf56d22fee301f504cf",
+      "override_stickpull.py": "f06bbb10463f612531c3cd78643b18867be9f6b37af13ab7e50327d9e0f2172f",
+      "override_stickpush.py": "8456232ea5c85c0cf708f9461a6ad64e1dd15b3ba03ab9d1cfbe783164028ab0",
+      "policy.py": "a180adc115f4e98c8777017e9ce7c5fe5fa40d449ba5cf44c341062f075869ee",
+      "quality_assembly.py": "4954baaa3b05f34dbdd15205ea5db976a22eb0d97a5fa45acbcca75c6efc032f",
+      "quality_basket.py": "928d31dc136d2ce44da69ccd2732f1ba49bd8fdb5126e5caa38ce3de8a4ad8f0",
+      "quality_basket_clearance.py": "02e4833d1b363d8b9a01700fc73e024905cc6734e01716886208d02e890d672a",
+      "quality_peg.py": "0da75620e2bacd9780e3bd7ad8fb1b0f83007b9e5d08ff5f807c236632633eff",
+      "quality_shelf.py": "3cf39127025791b93e5953f95cb4d8bca7066406f282a9ab895f8acb845cd6ff",
+      "quality_stick.py": "8b1e5b848129ed67d608ad55bbcd4e68f98559f3d3b46798913d815a0a840937",
+      "quality_stick_final.py": "7fa804835636d97c468417e89a8927015f25c15a9871040fc96867cbb28fbf25",
+      "tip_geometry.py": "b1ba04c78b5d6ae7237073f40c1017cfc67d17c87d1ebf04e257696880046e50"
+    }
+  },
+  "evaluator": "178ddaa29527084b819503df022951ada9f04494d333876bcc7b39bff7ebb5c1",
+  "dev_evidence": {
+    "DEVELOPMENT.md": "20cbcd5834be83035c18f2e9062caebc23d92023f9c0a62b4f5165709f2c3088",
+    "qa-terminal.json": "a98dae1e297d5bacf4a315443c3ccd97da505a540792f511154467bdf61fa05c",
+    "historical128.json": "43261b118b0573e2ae64dc37606af1ba02e68d9de75b8c036db50e837ad5d9b5",
+    "development-parity.json": "6557599dd7c8df70107c3d2d018cba3b07577e0fbc5624121faa5615663a828e"
+  },
+  "admission": "192/192 dev any/final/open-final, 191 four-step and 1 five-step consecutive open-success through terminal, actual RGB gap observed in 10 qualitative dev checks; exact 12/12 diagnostic evaluator/scorer/action parity and 12/12 projected separation proxy. This is timed physical release, not stable retention; initial wait with ball on table and gripper open, continuous grasp-lift-drop and upward retreat. No test evaluation yet."
+}

@@ -116,6 +116,17 @@ def materialize_latest(workdir: Path, actor: str = "v3") -> Path:
     materialize_actor(latest_actor_sources(actor), expected, target / "runtimes" / actor)
     return target
 
+def materialize_terminal(workdir: Path, actor: str = "candidate") -> Path:
+    source = PACKAGE_ROOT / "basketball_terminal_suite"
+    target = workdir / "basketball_terminal_suite"
+    materialize_tree(source, target)
+    expected = json.loads((source / "FROZEN.json").read_text())["actor"][actor]
+    files = latest_actor_sources("v3")
+    if actor == "candidate":
+        files.update({p.name: p for p in (source / "overlay").iterdir() if p.is_file() and p.suffix in {".py", ".json"}})
+    materialize_actor(files, expected, target / actor)
+    return target
+
 def run_python(path: Path, arguments: list[str]) -> None:
     env = dict(os.environ, OPENBLAS_NUM_THREADS="1", OMP_NUM_THREADS="1",
                VECLIB_MAXIMUM_THREADS="1", PYTHONDONTWRITEBYTECODE="1")
@@ -134,7 +145,7 @@ def parser() -> argparse.ArgumentParser:
         description="RGB-only embodied heuristic learning: exact quality checkpoints and reference throughput.",
         epilog="Use --workdir before the subcommand to keep all simulation inputs and outputs in a writable directory. Append --help to a subcommand for evaluator arguments.")
     p.add_argument("--workdir", type=Path, default=DEFAULT_WORKDIR)
-    p.add_argument("command", choices=["list", "verify", "eval", "baselines", "audit-reference", "archived-quality", "stream", "legacy-eval", "compare", "original"], nargs="?")
+    p.add_argument("command", choices=["list", "verify", "eval", "baselines", "audit-reference", "archived-quality", "basketball-terminal", "basketball-reference", "stream", "legacy-eval", "compare", "original"], nargs="?")
     p.add_argument("arguments", nargs=argparse.REMAINDER)
     return p
 
@@ -153,10 +164,21 @@ def main(argv: list[str] | None = None) -> None:
         run_python(PACKAGE_ROOT / "tools/verify.py", [])
         run_python(PACKAGE_ROOT / "tools/verify_quality.py", [])
         run_python(PACKAGE_ROOT / "tools/verify_latest.py", [])
+        if (PACKAGE_ROOT / "tools/verify_terminal.py").is_file():
+            run_python(PACKAGE_ROOT / "tools/verify_terminal.py", [])
         return
     work = a.workdir.expanduser().resolve()
-    family, script = COMMANDS[a.command]
     args = list(a.arguments)
+    if a.command in {"basketball-terminal", "basketball-reference"}:
+        if not (PACKAGE_ROOT / "basketball_terminal_suite/EVIDENCE.json").is_file():
+            p.error("terminal study is not yet a published validated result")
+        actor = "candidate" if a.command == "basketball-terminal" else "reference"
+        if any(x == "--actor" or x.startswith("--actor=") for x in args):
+            p.error("the named terminal command selects its frozen actor")
+        target = materialize_terminal(work, actor)
+        run_python(target / "terminal_eval.py", ["--actor", actor, *args])
+        return
+    family, script = COMMANDS[a.command]
     if a.command in {"eval", "baselines", "archived-quality", "audit-reference"}:
         if a.command == "audit-reference":
             if not args or args[0] not in {"initial", "previous", "quality", "fast"}:

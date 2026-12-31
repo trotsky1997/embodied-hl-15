@@ -1,0 +1,18 @@
+{
+  "seed": 17226662,
+  "selection": "first preregistered fresh test seed, not selected by performance",
+  "action_sha256": "ba64b0d0292a772a12c37b6a3ee0d531530e1a23d59b1ca564805f51b65ac836",
+  "matches_official": true,
+  "official_success_steps": [
+    497,
+    498,
+    499,
+    500
+  ],
+  "release_action": 489,
+  "native_steps": 500,
+  "video_frames": 113,
+  "fps": 20,
+  "duration": 5.65,
+  "motion": "actual captured RGB; frames from same step repeated only for viewing, no post-500 physics"
+}

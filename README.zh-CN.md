@@ -21,6 +21,14 @@
 
 篮球进圈后会自然掉落，因此回合成功和最后一步成功分开；StickPull 的少数高 x 目标接近原生滑轨及三维容差限制。未修改物理、评分器或成功阈值。
 
+## Basketball 可选末步同步投篮
+
+另取 **500 个全新配对起点**、同原生 500 步时限和评分，末步同步物理释放实现 **500/500 回合成功、500/500（100%）末步成功**；普通投篮同样 500/500 回合成功，末步 0/500。真实第 489 步开爪，夹爪上移撤离，球自然下降，通过目标，500 回合均满足侧视 RGB 分离代理指标。观测到末步前连续 4–5 步开爪成功，结果依赖释放时机，不能推断无底篮圈中的长期稳定保持。默认十项 99.88% 策略保持原样。
+
+![真实开爪物理投篮与末步通过篮圈](media/basketball-terminal-demo.gif)
+
+[查看 5.65 秒真实回放](media/basketball-terminal-demo.mp4) · [回放验证记录](data/basketball-terminal/demo-evidence.json) · [末步策略与真实配对结果](docs/BASKETBALL-TERMINAL.zh-CN.md) · [原始数据](data/basketball-terminal/) · 可选命令 `embodied-hl basketball-terminal --split dev --n 1 --tag terminal-smoke`。
+
 ## 优化历史
 
 ![实际评测日志生成的优化历史动态曲线](media/optimization-history.gif)
