@@ -15,7 +15,7 @@
 | Five INTACT-Zero-inspired workcell tasks | **24,980 / 25,000 (99.92%)** | — | — |
 | MetaWorld, ten selected tasks | **4,984 / 5,000 (99.68%)** | **1 / 5,000 (0.02%)** | **0 / 5,000 (0.00%)** |
 
-The five workcell task counts match the independently reproduced reference implementation's reported results: JEPA letter arrangement, bimanual +90° cube-face turn, upright marker insertion, earbud insertion and lid closure, and JEPA block tracking after two pushes. The ten-task experiment evaluates 500 previously unused independently seeded starts per task, using identical native 500-step episodes and official any-step success for every method in the table. The families have distinct success criteria and denominators, so their success rates are not pooled.
+The five workcell task counts match the published results: JEPA letter arrangement, bimanual +90° cube-face turn, upright marker insertion, earbud insertion and lid closure, and JEPA block tracking after two pushes. The ten-task experiment evaluates 500 previously unused independently seeded starts per task, using identical native 500-step episodes and official any-step success for every method in the table. The families have distinct success criteria and denominators, so their success rates are not pooled.
 
 [Detailed external-baseline results](docs/QUALITY.md) · [Machine-readable scorecard](data/quality-external.csv) · [JSON metrics](data/quality-external.json)
 
@@ -76,11 +76,12 @@ Use `--workdir ./my-experiment` before any subcommand to choose a writable works
 ## Related projects
 
 - [INTACT-Zero](https://roboparty.github.io/INTACT-Zero/) · inspiration for the five RGB workcell tasks.
-- [HaochenZhao/myjepa](https://github.com/HaochenZhao/myjepa) · independently reproduced reference implementation.
+- [HaochenZhao/myjepa](https://github.com/HaochenZhao/myjepa) · five RGB workcell scenarios.
 - [EnvPool](https://github.com/sail-sg/envpool) and [Meta-World](https://github.com/Farama-Foundation/Metaworld) · ten native manipulation simulations.
+- [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/) · Heuristic Learning methodology.
 
 ## Method and scope
 
-The policy receives public native RGB frames, the task name, and its own command history. Color segmentation, camera calibration, physical geometry, and task-specific motion priors are explicit. Development feedback is used to edit executable rules, following [Heuristic Learning](https://trinkle23897.github.io/beating-neural-nets/). Ground-truth state, rewards, success signals, seed values and the simulator handle stay outside the running actor.
+The policy receives public native RGB frames, the task name, and its own command history. Color segmentation, camera calibration, physical geometry, and task-specific motion priors are explicit. Development feedback is used to edit executable rules, following the Heuristic Learning approach. Ground-truth state, rewards, success signals, seed values and the simulator handle stay outside the running actor.
 
 Ten selected manipulation tasks are a comparable challenging subset, not the official MT10 set or an overall difficulty ranking. Published learned benchmark results using other MetaWorld releases, camera resolutions and 200-step horizons are historical context only and not a controlled head-to-head. This is simulation evidence, not a claim about real robots or unseen camera setups.

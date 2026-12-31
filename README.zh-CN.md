@@ -15,7 +15,7 @@
 | INTACT-Zero 启发的五项 RGB 工作台任务 | **24,980/25,000（99.92%）** | — | — |
 | MetaWorld 十项 | **4,984/5,000（99.68%）** | **1/5,000（0.02%）** | **0/5,000（0.00%）** |
 
-五项分别为 JEPA 字母排列、双臂魔方单面旋转 +90°、直立记号笔插入、耳机装入并关闭盒盖、两次外部推动后的 JEPA 字母追踪；独立复现计数均与参考实现报告一致。新增十项在每项 500 个全新留出起点、完整原生 500 步时限、相同官方成功判定下评测，八项 500/500；Basketball 491/500，StickPull 493/500。两组不同成功定义和分母不合并。
+五项分别为 JEPA 字母排列、双臂魔方单面旋转 +90°、直立记号笔插入、耳机装入并关闭盒盖、两次外部推动后的 JEPA 字母追踪；评测计数与已公开结果一致。新增十项在每项 500 个全新留出起点、完整原生 500 步时限、相同官方成功判定下评测，八项 500/500；Basketball 491/500，StickPull 493/500。两组不同成功定义和分母不合并。
 
 [逐任务详细结果与外部基准](docs/QUALITY.zh-CN.md) · [CSV](data/quality-external.csv) · [JSON](data/quality-external.json)
 
@@ -53,5 +53,6 @@ python3 -m venv .venv
 ## 相关项目
 
 - [INTACT-Zero](https://roboparty.github.io/INTACT-Zero/)：前五项 RGB 工作台场景的启发来源。
-- [HaochenZhao/myjepa](https://github.com/HaochenZhao/myjepa)：独立复现的参考实现。
+- [HaochenZhao/myjepa](https://github.com/HaochenZhao/myjepa)：五项 RGB 工作台场景。
 - [EnvPool](https://github.com/sail-sg/envpool) 与 [Meta-World](https://github.com/Farama-Foundation/Metaworld)：十项原生机械操作仿真。
+- [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/)：Heuristic Learning 方法论。
