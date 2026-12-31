@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "embodied-hl"
-version = "0.3.1"
+version = "0.3.2"
 description = "RGB-only heuristic robotic manipulation benchmark and reproducible native evaluator"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -41,5 +41,6 @@ embodied_hl = [
   "tools/*.py", "data/*.csv", "data/*.json",
   "data/episodes/*.csv.gz", "data/quality-episodes/*.csv.gz", "data/latest-quality-episodes/*.csv.gz",
   "data/basketball-terminal/*.json", "data/basketball-terminal/*.jsonl.gz",
+  "data/original-quality/*.json", "data/original-quality/*.csv", "data/original-quality/*.csv.gz",
   "requirements*.txt", "LICENSE", "THIRD_PARTY.md", "licenses/*.txt",
 ]

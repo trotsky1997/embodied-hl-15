@@ -23,6 +23,7 @@ COMMANDS = {
     "legacy-eval": ("envpool_suite", "engine.py"),
     "compare": ("envpool_suite", "paired_report.py"),
     "original": ("original", "adapter.py"),
+    "original-overlay": ("original", "build_local_rgb_overlay.py"),
 }
 
 def sha(path: Path) -> str:
@@ -145,7 +146,7 @@ def parser() -> argparse.ArgumentParser:
         description="RGB-only embodied heuristic learning: exact quality checkpoints and reference throughput.",
         epilog="Use --workdir before the subcommand to keep all simulation inputs and outputs in a writable directory. Append --help to a subcommand for evaluator arguments.")
     p.add_argument("--workdir", type=Path, default=DEFAULT_WORKDIR)
-    p.add_argument("command", choices=["list", "verify", "eval", "baselines", "audit-reference", "archived-quality", "basketball-terminal", "basketball-reference", "stream", "legacy-eval", "compare", "original"], nargs="?")
+    p.add_argument("command", choices=["list", "verify", "eval", "baselines", "audit-reference", "archived-quality", "basketball-terminal", "basketball-reference", "stream", "legacy-eval", "compare", "original", "original-overlay"], nargs="?")
     p.add_argument("arguments", nargs=argparse.REMAINDER)
     return p
 
@@ -166,6 +167,8 @@ def main(argv: list[str] | None = None) -> None:
         run_python(PACKAGE_ROOT / "tools/verify_latest.py", [])
         if (PACKAGE_ROOT / "tools/verify_terminal.py").is_file():
             run_python(PACKAGE_ROOT / "tools/verify_terminal.py", [])
+        if (PACKAGE_ROOT / "tools/verify_original_quality.py").is_file():
+            run_python(PACKAGE_ROOT / "tools/verify_original_quality.py", [])
         return
     work = a.workdir.expanduser().resolve()
     args = list(a.arguments)

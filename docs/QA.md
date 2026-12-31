@@ -29,3 +29,9 @@
 - Independently verified all runtime/evaluator/source hashes, new test-seed isolation, release action and successful-step traces. The option waits before grasping at the open home jaw and executes a real release followed by gripper retreat. Terminal observed open-success streak 4–5 steps; no claim beyond the episode or durable support.
 - The actual short demo replays the first preregistered test seed (not selected for success), with exact matching official action SHA-256, release action 489 and success steps 497–500. The verifier connects the demo provenance to its actual paired raw record.
 - Installed wheel optional terminal CLI smoke: one fresh development start, full 500 steps, any success/final/open-jaw/visual separation all true, zero errors. Default full-suite CLI and its 99.88% score remain unchanged.
+
+## Five-workcell latest independent quality evidence
+
+- All 50,000 numeric paired local evaluation rows checked offline: pinned reference 24,985/25,000 and local heuristic 25,000/25,000, same task/seed identities, 15 corrected and zero regressions. Original simulator/non-policy source and compiled binary hash sets equal; source snapshots frozen before tests. Zero observed failures is a finite-sample result.
+- The independently authored local-only source-generation helper verifies input and output hashes; reproduces the measured policy byte-for-byte from the pinned authorized external file; refuses any other input and refuses to overwrite output. Representative actual strict-backend development replays 5/5 yielded exact action and complete result parity. The helper alone does not recreate that native backend, and does not distribute the generated external derivative.
+- The repo's own portable CLI reconstructed the candidate from the local pinned file to a new QA output path, whose SHA-256 exactly matched the frozen candidate. No external checkout edits or vendored source.

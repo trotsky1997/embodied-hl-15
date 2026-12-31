@@ -12,10 +12,10 @@
 
 | Independent benchmark | RGB heuristic | Uniform random | Zero action |
 |---|---:|---:|---:|
-| Five INTACT-Zero-inspired workcell tasks | **24,980 / 25,000 (99.92%)** | — | — |
+| Five INTACT-Zero-inspired workcell tasks | **25,000 / 25,000 (100%)** | — | — |
 | MetaWorld, ten selected tasks | **4,994 / 5,000 (99.88%)** | **1 / 5,000 (0.02%)** | **0 / 5,000 (0.00%)** |
 
-The five workcell task counts match the published results: JEPA letter arrangement, bimanual +90° cube-face turn, upright marker insertion, earbud insertion and lid closure, and JEPA block tracking after two pushes. The latest ten-task experiment evaluates 500 previously unused independently seeded starts per task, using identical native 500-step episodes and official any-step success for every method in the table. Nine of the ten MetaWorld tasks reached 500/500 on this independent cohort. The families have distinct success criteria and denominators, so their success rates are not pooled.
+The five workcell tasks each reached 5,000/5,000: JEPA letter arrangement, bimanual +90° cube-face turn, upright marker insertion, earbud insertion and lid closure, and JEPA block tracking after two pushes. On exactly the same 25,000 new starts, the pinned external reference controller achieved 24,985/25,000 (99.94%); all 15 failures were corrected without regressions. [Five-task paired results and provenance](docs/ORIGINAL-QUALITY.md). Finite observed success is not a general guarantee. The latest ten-task experiment evaluates 500 previously unused independently seeded starts per task, using identical native 500-step episodes and official any-step success for every method in the table. Nine of the ten MetaWorld tasks reached 500/500 on this independent cohort. The families have distinct success criteria and denominators, so their success rates are not pooled.
 
 [Detailed external-baseline results](docs/QUALITY-LATEST.md) · [Machine-readable scorecard](data/latest-quality-external.csv) · [JSON metrics](data/latest-quality-external.json)
 
@@ -79,12 +79,12 @@ python3 -m venv .venv
 .venv/bin/embodied-hl stream
 ```
 
-Use `--workdir ./my-experiment` before any subcommand to choose a writable workspace. See [package layout and exact reproduction commands](docs/PACKAGE.md). [External setup for the five workcell tasks](docs/ORIGINAL.md) downloads the pinned upstream repository into a writable external checkout; upstream model/source assets and supplied videos are not bundled. Our local simulation captures are included in this private repository. [Release checks](docs/QA.md) · [Frozen latest quality evidence](data/latest-quality-episodes/) · [Original benchmark evidence](data/episodes/)
+Use `--workdir ./my-experiment` before any subcommand to choose a writable workspace. See [package layout and exact reproduction commands](docs/PACKAGE.md). [External setup for the five workcell tasks](docs/ORIGINAL.md) downloads the pinned upstream repository into a writable external checkout; upstream model/source assets and supplied videos are not bundled. The refined five-task local experiment publishes numeric evidence and frozen hashes; its modified external policy file is not redistributed. [Optional local-only verified overlay](docs/LOCAL_OVERLAY.md) reconstructs it from the user’s authorized pinned input; the native backend is a separate dependency. Our local simulation captures are included in this owner-authorized repository. [Release checks](docs/QA.md) · [Frozen latest quality evidence](data/latest-quality-episodes/) · [Original benchmark evidence](data/episodes/)
 
 ## Related projects
 
 - [INTACT-Zero](https://roboparty.github.io/INTACT-Zero/) · inspiration for the five RGB workcell tasks.
-- [HaochenZhao/myjepa](https://github.com/HaochenZhao/myjepa) · five RGB workcell scenarios.
+- [HaochenZhao/myjepa](https://github.com/HaochenZhao/myjepa) · five RGB workcell scenarios; original published result 24,980/25,000.
 - [EnvPool](https://github.com/sail-sg/envpool) and [Meta-World](https://github.com/Farama-Foundation/Metaworld) · ten native manipulation simulations.
 - [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/) · Heuristic Learning methodology.
 

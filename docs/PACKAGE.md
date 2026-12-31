@@ -33,6 +33,7 @@ Default workdir is `.embodied-hl/` in the shell's current directory. Change it w
 | `embodied-hl basketball-terminal --split dev --n 1 --tag terminal-smoke` | Separate optional terminal-synchronized physical Basketball drop, keeps main default unchanged |
 | `embodied-hl basketball-reference --split test --tag ordinary-study` | Paired ordinary Basketball reference on separate fresh terminal cohort |
 | `embodied-hl stream --workers 10` | Distinct archived persistent-renderer throughput protocol; not independent-start quality test |
+| `embodied-hl original-overlay INPUT_POLICY.py NEW_OUTPUT.py` | Local-only exact-source reliability overlay generator; does not edit or redistribute upstream; see [local overlay](LOCAL_OVERLAY.md) |
 | `embodied-hl original fetch` | Optional external pinned original MyJEPA download; separate licensed terms |
 | `embodied-hl original check --python /path/to/venv/bin/python` | Check pinned original in a dedicated virtual environment |
 | `embodied-hl original eval --split test --episodes-per-task 5000 --workers 4 --python /path/to/venv/bin/python` | Original five independent reproduction |
@@ -48,11 +49,12 @@ The compatibility CLI `python suite.py ...` remains available for the original a
 - `envpool_suite/`: explicitly frozen archival throughput and initial benchmark actors; exact existing benchmark scripts retained for reproducibility.
 - `original/`: independent wrapper and platform-compatible launcher for the optional pinned external project, with no upstream code or assets bundled.
 - `data/latest-quality-episodes/`: 21,000 actual latest independent-start full500 trials (three 5,000 heuristic/control cohorts, 5,000 initial audit-reference trials and 1,000 previous-actor changed-task audit trials). The 4,000 unchanged actor rows are not claimed as additional executions; 96/96 dev actor parity is stored separately.
+- `data/original-quality/`: 50,000 actual fresh paired workcell numeric outcomes (25,000 reference and 25,000 refined RGB), published source digests and scorecard; modified external policy source is not bundled; optional local-only overlay generates its exact verified checksum from authorized pinned input.
 - `data/quality-episodes/`: 25,000 earlier separate quality/control trials, retained as reproducible frozen archive.
 - `data/episodes/`: earlier 5,000 archival independent-start rows, kept separately.
 - `data/latest-quality-external.*`: machine-readable latest outward-facing result table; `data/quality-external.*` preserves the earlier independent scorecard.
 - `tools/verify_latest.py`, `tools/verify_quality.py`, `tools/verify.py`, `tests/`: immutable policy/evidence checks, task registry, packaging and safe workspace tests.
-- `media/`: actual locally rendered private simulation showcase and measured optimization-history videos, plus earlier original schematics archived separately.
+- `media/`: actual locally rendered locally generated simulation showcase and measured optimization-history videos, plus earlier original schematics archived separately.
 - `docs/` and `licenses/`: methodology, original dependency setup, attribution and third-party notices.
 
 The independent audit of the completed frozen evaluator reports 20/20 offline RGB-only replays, identical action digests and camera exposures with no simulator imports. Black RGB interventions alter every trajectory. The 25,000 earlier and 21,000 latest numeric records are actual simulated trials, not predictions. Latest scoped independent source/RGB tape replay also reproduced all 20 trajectories exactly; eight unchanged actors reproduce 96/96 full-horizon dev action/metric rows. Unverified ongoing work is excluded.

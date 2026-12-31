@@ -1,0 +1,268 @@
+{
+  "protocol": "Five workcell tasks paired fresh independent starts, 5000 per task, exactly 25000 episodes per actor. Native task-specific full-rollout scoring unchanged. Simulation terminal seconds are end-of-rollout not native first-success. No competing error/censor assumptions. New source not redistributed; pinned external original adapter retained.",
+  "reference_dependency_commit": "e95d4ab2b841a7b1eec80c48d42be0c1657407fc",
+  "preregistered": {
+    "seen_failure_development_root": 164517766511145820009721750730625900042,
+    "fresh_dev_root": 146802245277244534850014725319202861260,
+    "fresh_dev_n": 500,
+    "future_holdout_root": 6318031787695314453156081849254190084,
+    "future_holdout_n": 5000,
+    "criteria": "unchanged physics, IK/servo limits and scoring; primary fail rate relative to paired strict baseline; 10x means <=1/10 fail count at fixed N; report absolute CI and exact paired McNemar; compare terminal seconds only, no native first-success flag"
+  },
+  "freeze_sha256": "435cf2667fbd712c0c917bf57c9ed703ecf0412ad13899ecd8ddfd8e3a964751",
+  "manifest_sha256": "b8c5496514ae5afac4f418d4962830f2f4162938becc99900bb714ecae36db73",
+  "source_hashes": {
+    "pinned_reference_policy": "e118e4e06841f7efc2e504a612e23e2122dfed8efd58830e7fb2407eb0b1638e",
+    "local_heuristic_policy": "60b97ac1739194446c842f384bda7ed696ac3a90c08a1df87618840ca38e62f1"
+  },
+  "nonpolicy_hashes_equal": true,
+  "raw": {
+    "pinned-reference": {
+      "rows": 25000,
+      "success": 24985,
+      "sha256": "6629865cf89790a5c9b1bf74840e84b3fa964a18b4e2194a1d74693fe9109a42"
+    },
+    "rgb-heuristic": {
+      "rows": 25000,
+      "success": 25000,
+      "sha256": "3be9956026c7570883b0512f155ebc49492fb3a8f78de242fd02610bd1657e00"
+    }
+  },
+  "metrics": {
+    "jepa": {
+      "n": 5000,
+      "base_failures": 6,
+      "candidate_failures": 0,
+      "base_failure_rate": 0.0012,
+      "candidate_failure_rate": 0.0,
+      "base_failure_wilson95": [
+        0.0005500831677591556,
+        0.002615776292629832
+      ],
+      "candidate_failure_wilson95": [
+        0,
+        0.0007677019450571244
+      ],
+      "base_failure_exact_CP95": [
+        0.0004405021345446808,
+        0.002610051310852593
+      ],
+      "candidate_failure_exact_CP95": [
+        0.0,
+        0.0007375038011081052
+      ],
+      "candidate_failure_upper95_one_sided": 0.0005989670023149135,
+      "conservative_joint95_reduction_lower": 0.5972879514421795,
+      "fail_both": 0,
+      "fixed": 6,
+      "regressed": 0,
+      "both_success": 4994,
+      "absolute_failure_reduction": 0.0012,
+      "bootstrap95_absolute_reduction": [
+        0.0004,
+        0.0022
+      ],
+      "exact_mcnemar_p": 0.03125,
+      "comparable_terminal_seconds_base_median": 23.38,
+      "comparable_terminal_seconds_candidate_median": 23.36,
+      "reference_success": 4994,
+      "heuristic_success": 5000
+    },
+    "cube": {
+      "n": 5000,
+      "base_failures": 0,
+      "candidate_failures": 0,
+      "base_failure_rate": 0.0,
+      "candidate_failure_rate": 0.0,
+      "base_failure_wilson95": [
+        0,
+        0.0007677019450571244
+      ],
+      "candidate_failure_wilson95": [
+        0,
+        0.0007677019450571244
+      ],
+      "base_failure_exact_CP95": [
+        0.0,
+        0.0007375038011081052
+      ],
+      "candidate_failure_exact_CP95": [
+        0.0,
+        0.0007375038011081052
+      ],
+      "candidate_failure_upper95_one_sided": 0.0005989670023149135,
+      "conservative_joint95_reduction_lower": 0.0,
+      "fail_both": 0,
+      "fixed": 0,
+      "regressed": 0,
+      "both_success": 5000,
+      "absolute_failure_reduction": 0.0,
+      "bootstrap95_absolute_reduction": [
+        0.0,
+        0.0
+      ],
+      "exact_mcnemar_p": 1.0,
+      "comparable_terminal_seconds_base_median": 6.71,
+      "comparable_terminal_seconds_candidate_median": 6.71,
+      "reference_success": 5000,
+      "heuristic_success": 5000
+    },
+    "marker": {
+      "n": 5000,
+      "base_failures": 0,
+      "candidate_failures": 0,
+      "base_failure_rate": 0.0,
+      "candidate_failure_rate": 0.0,
+      "base_failure_wilson95": [
+        0,
+        0.0007677019450571244
+      ],
+      "candidate_failure_wilson95": [
+        0,
+        0.0007677019450571244
+      ],
+      "base_failure_exact_CP95": [
+        0.0,
+        0.0007375038011081052
+      ],
+      "candidate_failure_exact_CP95": [
+        0.0,
+        0.0007375038011081052
+      ],
+      "candidate_failure_upper95_one_sided": 0.0005989670023149135,
+      "conservative_joint95_reduction_lower": 0.0,
+      "fail_both": 0,
+      "fixed": 0,
+      "regressed": 0,
+      "both_success": 5000,
+      "absolute_failure_reduction": 0.0,
+      "bootstrap95_absolute_reduction": [
+        0.0,
+        0.0
+      ],
+      "exact_mcnemar_p": 1.0,
+      "comparable_terminal_seconds_base_median": 7.87,
+      "comparable_terminal_seconds_candidate_median": 7.87,
+      "reference_success": 5000,
+      "heuristic_success": 5000
+    },
+    "buds": {
+      "n": 5000,
+      "base_failures": 2,
+      "candidate_failures": 0,
+      "base_failure_rate": 0.0004,
+      "candidate_failure_rate": 0.0,
+      "base_failure_wilson95": [
+        0.00010970128207763504,
+        0.0014573865014234437
+      ],
+      "candidate_failure_wilson95": [
+        0,
+        0.0007677019450571244
+      ],
+      "base_failure_exact_CP95": [
+        4.844552711954574e-05,
+        0.00144418279586855
+      ],
+      "candidate_failure_exact_CP95": [
+        0.0,
+        0.0007375038011081052
+      ],
+      "candidate_failure_upper95_one_sided": 0.0005989670023149135,
+      "conservative_joint95_reduction_lower": 0.06568851177004913,
+      "fail_both": 0,
+      "fixed": 2,
+      "regressed": 0,
+      "both_success": 4998,
+      "absolute_failure_reduction": 0.0004,
+      "bootstrap95_absolute_reduction": [
+        0.0,
+        0.001
+      ],
+      "exact_mcnemar_p": 0.5,
+      "comparable_terminal_seconds_base_median": 14.5,
+      "comparable_terminal_seconds_candidate_median": 14.5,
+      "reference_success": 4998,
+      "heuristic_success": 5000
+    },
+    "push": {
+      "n": 5000,
+      "base_failures": 7,
+      "candidate_failures": 0,
+      "base_failure_rate": 0.0014,
+      "candidate_failure_rate": 0.0,
+      "base_failure_wilson95": [
+        0.0006783326019524562,
+        0.0028872197776585087
+      ],
+      "candidate_failure_wilson95": [
+        0,
+        0.0007677019450571244
+      ],
+      "base_failure_exact_CP95": [
+        0.0005630520243106059,
+        0.002882394352804924
+      ],
+      "candidate_failure_exact_CP95": [
+        0.0,
+        0.0007375038011081052
+      ],
+      "candidate_failure_upper95_one_sided": 0.0005989670023149135,
+      "conservative_joint95_reduction_lower": 0.7634564370578373,
+      "fail_both": 0,
+      "fixed": 7,
+      "regressed": 0,
+      "both_success": 4993,
+      "absolute_failure_reduction": 0.0014,
+      "bootstrap95_absolute_reduction": [
+        0.0004,
+        0.0026
+      ],
+      "exact_mcnemar_p": 0.015625,
+      "comparable_terminal_seconds_base_median": 28.59,
+      "comparable_terminal_seconds_candidate_median": 25.92,
+      "reference_success": 4993,
+      "heuristic_success": 5000
+    },
+    "ALL": {
+      "n": 25000,
+      "base_failures": 15,
+      "candidate_failures": 0,
+      "base_failure_rate": 0.0006,
+      "candidate_failure_rate": 0.0,
+      "base_failure_wilson95": [
+        0.00036365603997607124,
+        0.0009897943438950739
+      ],
+      "candidate_failure_wilson95": [
+        0,
+        0.00015363474556582426
+      ],
+      "base_failure_exact_CP95": [
+        0.00033585309632565015,
+        0.0009894159728359641
+      ],
+      "candidate_failure_exact_CP95": [
+        0.0,
+        0.0001475442924346777
+      ],
+      "candidate_failure_upper95_one_sided": 0.00011982211169943984,
+      "conservative_joint95_reduction_lower": 2.276286603728453,
+      "fail_both": 0,
+      "fixed": 15,
+      "regressed": 0,
+      "both_success": 24985,
+      "absolute_failure_reduction": 0.0006,
+      "bootstrap95_absolute_reduction": [
+        0.00032,
+        0.00092
+      ],
+      "exact_mcnemar_p": 6.103515625e-05,
+      "comparable_terminal_seconds_base_median": 14.5,
+      "comparable_terminal_seconds_candidate_median": 14.5,
+      "reference_success": 24985,
+      "heuristic_success": 25000
+    }
+  },
+  "ratio_note": "Zero observed candidate failures makes finite empirical failure ratio undefined; do not report infinite or certified 10x. One-sided95 upper failure bound and conservative joint ratio lower bound are reported."
+}

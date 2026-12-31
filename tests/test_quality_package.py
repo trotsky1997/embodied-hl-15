@@ -48,6 +48,17 @@ class QualityPackageTests(unittest.TestCase):
                 actual = {q.name: cli.sha(q) for q in (target / actor).iterdir() if q.suffix in (".py", ".json")}
                 self.assertEqual(actual, freeze["actor"][actor])
 
+    def test_original_five_quality_evidence(self):
+        subprocess.run([sys.executable, str(R / "tools/verify_original_quality.py")], check=True)
+
+    def test_original_overlay_rejects_unknown_source(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("local_overlay", R / "original/build_local_rgb_overlay.py")
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        with self.assertRaises(ValueError):
+            mod.transform(b"not the authorized pinned source")
+
     def test_refuse_unrelated_workspace_contents(self):
         with tempfile.TemporaryDirectory() as directory:
             work = Path(directory)

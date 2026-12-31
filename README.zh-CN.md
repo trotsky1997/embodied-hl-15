@@ -12,10 +12,10 @@
 
 | 独立基准 | RGB 启发式策略 | 均匀随机 | 零动作 |
 |---|---:|---:|---:|
-| INTACT-Zero 启发的五项 RGB 工作台任务 | **24,980/25,000（99.92%）** | — | — |
+| INTACT-Zero 启发的五项 RGB 工作台任务 | **25,000/25,000（100%）** | — | — |
 | MetaWorld 十项 | **4,994/5,000（99.88%）** | **1/5,000（0.02%）** | **0/5,000（0.00%）** |
 
-五项分别为 JEPA 字母排列、双臂魔方单面旋转 +90°、直立记号笔插入、耳机装入并关闭盒盖、两次外部推动后的 JEPA 字母追踪；评测计数与已公开结果一致。新增十项在每项 500 个全新留出起点、完整原生 500 步时限、相同官方成功判定下评测，九项 500/500；Basketball 500/500，StickPull 494/500。两组不同成功定义和分母不合并。
+五项分别为 JEPA 字母排列、双臂魔方单面旋转 +90°、直立记号笔插入、耳机装入并关闭盒盖、两次外部推动后的 JEPA 字母追踪；五项各 5,000/5,000；同一批全新 25,000 起点固定外部参考策略为 24,985/25,000（99.94%），15 个失败全部修复、零配对退化。[五项详细配对评测](docs/ORIGINAL-QUALITY.zh-CN.md)。有限样本的 100% 不保证任意起点都成功。新增十项在每项 500 个全新留出起点、完整原生 500 步时限、相同官方成功判定下评测，九项 500/500；Basketball 500/500，StickPull 494/500。两组不同成功定义和分母不合并。
 
 [逐任务详细结果与外部基准](docs/QUALITY-LATEST.zh-CN.md) · [CSV](data/latest-quality-external.csv) · [JSON](data/latest-quality-external.json)
 
@@ -54,13 +54,13 @@ python3 -m venv .venv
 .venv/bin/embodied-hl stream
 ```
 
-通过命令前缀 `--workdir ./my-experiment` 指定可写工作目录。[完整运行与模块结构](docs/PACKAGE.md) · [五项工作台任务安装与评测](docs/ORIGINAL.md)（独立依赖环境、固定上游提交及 macOS 兼容适配，不打包上游代码、模型资产或原作者视频）。此私有仓库中的仿真镜头为本地实际运行生成。
+通过命令前缀 `--workdir ./my-experiment` 指定可写工作目录。[完整运行与模块结构](docs/PACKAGE.md) · [五项工作台任务安装与评测](docs/ORIGINAL.md)（独立依赖环境、固定上游提交及 macOS 兼容适配，不打包上游代码、模型资产或原作者视频）。改进的五项工作台实验发布精确数值证据及冻结源码摘要，不分发修改后的外部策略文件；[本地确定性适配工具](docs/LOCAL_OVERLAY.md)可从用户授权的固定源码生成精确策略文件，原生后端依赖独立。仓库中的仿真镜头为本地实际运行生成。
 
 运行中的策略仅接收任务名、RGB 和自己的动作历史；相机标定、物理几何、颜色先验及任务专用运动明确写入代码。开发集用于改进代码，独立测试不回调。无训练示范、神经网络、梯度训练或运行时大模型。不同版本、视角、时限的已发表神经策略仅作历史背景，不作头对头结论。
 
 ## 相关项目
 
 - [INTACT-Zero](https://roboparty.github.io/INTACT-Zero/)：前五项 RGB 工作台场景的启发来源。
-- [HaochenZhao/myjepa](https://github.com/HaochenZhao/myjepa)：五项 RGB 工作台场景。
+- [HaochenZhao/myjepa](https://github.com/HaochenZhao/myjepa)：五项 RGB 工作台场景；原始公开结果 24,980/25,000。
 - [EnvPool](https://github.com/sail-sg/envpool) 与 [Meta-World](https://github.com/Farama-Foundation/Metaworld)：十项原生机械操作仿真。
 - [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/)：Heuristic Learning 方法论。
