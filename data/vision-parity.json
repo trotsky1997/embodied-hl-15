@@ -1,0 +1,17 @@
+{
+  "n": 1000,
+  "exact": 1000,
+  "v1_any": 979,
+  "vision_any": 979,
+  "audit_fields": [
+    "actions_sha256",
+    "any",
+    "last",
+    "first",
+    "steps",
+    "return_",
+    "error"
+  ],
+  "differences": [],
+  "scope": "Frozen predeclared vision-only ablation vs frozen V1 reference, same 1,000 independent test seeds, renderer unchanged."
+}

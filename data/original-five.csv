@@ -1,0 +1,6 @@
+task,success,episodes,rate
+jepa,4995,5000,0.999
+cube,5000,5000,1.0
+marker,4999,5000,0.9998
+buds,4999,5000,0.9998
+push,4987,5000,0.9974

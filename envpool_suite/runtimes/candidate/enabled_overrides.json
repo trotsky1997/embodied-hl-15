@@ -1,0 +1,12 @@
+{
+  "Assembly": "fastprecision",
+  "Disassemble": "fastprecision",
+  "Basketball": "fasttools",
+  "BinPicking": "fastprecision",
+  "BoxClose": "fasttools",
+  "PegInsertSide": "fastprecision",
+  "StickPush": "fasttools",
+  "StickPull": "fasttools",
+  "PickPlaceWall": "fasttools",
+  "ShelfPlace": "fastprecision"
+}

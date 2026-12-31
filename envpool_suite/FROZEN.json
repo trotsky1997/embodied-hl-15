@@ -1,0 +1,73 @@
+{
+  "frozen_utc": "2026-12-31T04:07:31.537514+00:00",
+  "preregistered": "bdc701ea17b27fbcd61407f09c29732cc56dfd400be22684d9dff66507451393",
+  "runtime": {
+    "v1": {
+      "dispatch.py": "b7e2d2c42c519eb3c3b15a3b04a93a1d02108a8202162ac44eb7f15a5b411675",
+      "enabled_overrides.json": "5e33defa5d0c932981945c66d839ca44c688e35004a793952c43360702433adc",
+      "override_bin.py": "95e295eaeb84fdc61333cc895e33b90716a84886e52b4bf56d22fee301f504cf",
+      "override_stickpull.py": "f06bbb10463f612531c3cd78643b18867be9f6b37af13ab7e50327d9e0f2172f",
+      "override_stickpush.py": "8456232ea5c85c0cf708f9461a6ad64e1dd15b3ba03ab9d1cfbe783164028ab0",
+      "policy.py": "061160911456933b6dd44b5f57906e365f3e0dca13fdc9cb2df962e58f2bb898"
+    },
+    "candidate": {
+      "dispatch.py": "b7e2d2c42c519eb3c3b15a3b04a93a1d02108a8202162ac44eb7f15a5b411675",
+      "enabled_overrides.json": "f0b73291b38e1bd006345840c61146b5d2c3cd75ab674c687d33b4623e036e93",
+      "fastprecision.py": "b565f5a4ac97575956a969003c7a2d008b3d27f4ac6130c013df2e1a2b15f8ae",
+      "fasttools.py": "577af4507a16a969fae139cf6fdd723c88dd44da4c93858b5f417a3c125c3f49",
+      "fastvision_exact.py": "530e75a23a08efe49e159da9bea0ce71f853f9044c2515f9954022760e5cfb60",
+      "override_bin.py": "95e295eaeb84fdc61333cc895e33b90716a84886e52b4bf56d22fee301f504cf",
+      "override_stickpull.py": "f06bbb10463f612531c3cd78643b18867be9f6b37af13ab7e50327d9e0f2172f",
+      "override_stickpush.py": "8456232ea5c85c0cf708f9461a6ad64e1dd15b3ba03ab9d1cfbe783164028ab0",
+      "policy.py": "d4adc58afdb4a4c4b81d9fbb20e4b876fd6fdf828ffc19055995aa75a16ddd57"
+    },
+    "vision": {
+      "dispatch.py": "b7e2d2c42c519eb3c3b15a3b04a93a1d02108a8202162ac44eb7f15a5b411675",
+      "enabled_overrides.json": "5e33defa5d0c932981945c66d839ca44c688e35004a793952c43360702433adc",
+      "fastvision_exact.py": "530e75a23a08efe49e159da9bea0ce71f853f9044c2515f9954022760e5cfb60",
+      "override_bin.py": "95e295eaeb84fdc61333cc895e33b90716a84886e52b4bf56d22fee301f504cf",
+      "override_stickpull.py": "f06bbb10463f612531c3cd78643b18867be9f6b37af13ab7e50327d9e0f2172f",
+      "override_stickpush.py": "8456232ea5c85c0cf708f9461a6ad64e1dd15b3ba03ab9d1cfbe783164028ab0",
+      "policy.py": "e9d96696708b0912239c0601b270ddea89556ec33f779f756cd0532b8a018082"
+    },
+    "trajectory": {
+      "dispatch.py": "b7e2d2c42c519eb3c3b15a3b04a93a1d02108a8202162ac44eb7f15a5b411675",
+      "enabled_overrides.json": "f0b73291b38e1bd006345840c61146b5d2c3cd75ab674c687d33b4623e036e93",
+      "fastprecision.py": "b565f5a4ac97575956a969003c7a2d008b3d27f4ac6130c013df2e1a2b15f8ae",
+      "fasttools.py": "577af4507a16a969fae139cf6fdd723c88dd44da4c93858b5f417a3c125c3f49",
+      "override_bin.py": "95e295eaeb84fdc61333cc895e33b90716a84886e52b4bf56d22fee301f504cf",
+      "override_stickpull.py": "f06bbb10463f612531c3cd78643b18867be9f6b37af13ab7e50327d9e0f2172f",
+      "override_stickpush.py": "8456232ea5c85c0cf708f9461a6ad64e1dd15b3ba03ab9d1cfbe783164028ab0",
+      "policy.py": "da33f290ae3f3577f901f8276e152396c68efe8ce593423ab2c5defec8aecbac"
+    }
+  },
+  "engine": "789461553a1aa69149ee7ef3834e9ba9f9e7384a21b3a8ce757727fa0116012e",
+  "workers": [
+    1,
+    4,
+    6,
+    8,
+    10,
+    12
+  ],
+  "views": [
+    [
+      384,
+      "bilinear",
+      {}
+    ]
+  ],
+  "selected": "candidate @ native 384x384; public fixed cameras; no interpolation at this resolution",
+  "native_dependencies": "../envpool-myjepa-rgb/requirements-lock.txt",
+  "metrics": {
+    "primary": "native success at least once over full 500 native transitions; final success and return separate. All four ablations use 384px.",
+    "steps": "Compare first success on wins and RMST-like mean with non-success censored at 501; also show success by 200 steps."
+  },
+  "development_records": [
+    "jobs/reference-dev24",
+    "jobs/candidate-final-dev24",
+    "jobs/vision-dev24",
+    "jobs/trajectory-final-dev24"
+  ],
+  "notes": "Alternate native low resolution rejected for changing pixels/actions without stable throughput gain. Persistent performance streams are separate from initial100 fresh-seed experiment."
+}

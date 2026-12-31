@@ -1,0 +1,354 @@
+{
+  "roots": [
+    2033748,
+    2062078,
+    2066177,
+    2059335
+  ],
+  "tasks": [
+    "Assembly",
+    "Disassemble",
+    "Basketball",
+    "BinPicking",
+    "BoxClose",
+    "PegInsertSide",
+    "StickPush",
+    "StickPull",
+    "PickPlaceWall",
+    "ShelfPlace"
+  ],
+  "resets": 8,
+  "selected_workers": 10,
+  "medians": {
+    "v1-cold-serial": {
+      "median_eps_per_s": 5.403963120056261,
+      "median_successful_eps_s": 4.829792038550283,
+      "wall_seconds": [
+        56.656711958989035,
+        65.38098083299701,
+        59.21580012497725
+      ]
+    },
+    "v1-cold-matched": {
+      "median_eps_per_s": 32.912167722244696,
+      "median_successful_eps_s": 29.4152499017562,
+      "wall_seconds": [
+        9.722847875003936,
+        9.52285583401681,
+        10.486651291983435
+      ]
+    },
+    "v1-warm-matched": {
+      "median_eps_per_s": 63.84795833312976,
+      "median_successful_eps_s": 57.06411276023472,
+      "wall_seconds": [
+        4.906385583017254,
+        5.0119065410108306,
+        5.462313583004288
+      ]
+    },
+    "v2-cold-matched": {
+      "median_eps_per_s": 32.85303156657042,
+      "median_successful_eps_s": 28.849068344394652,
+      "wall_seconds": [
+        9.740349208004773,
+        9.6085875830031,
+        11.328906250011642
+      ]
+    },
+    "v2-warm-matched": {
+      "median_eps_per_s": 66.26292815032585,
+      "median_successful_eps_s": 58.187133782004885,
+      "wall_seconds": [
+        4.584605500014732,
+        4.829246290988522,
+        5.141788082983112
+      ]
+    },
+    "vision-warm-matched": {
+      "median_eps_per_s": 60.11467250243063,
+      "median_successful_eps_s": 53.72748854904738,
+      "wall_seconds": [
+        5.323159666004358,
+        5.091642249986762,
+        7.381137999997009
+      ]
+    }
+  },
+  "v1_vision_mismatches": [],
+  "speedup_v2_warm_over_v1_cold_serial": 12.26191346576695,
+  "warm_reuse_at_matched_v2": 2.0169501866534483,
+  "v2_over_v1_warm_matched": 1.03782375944734,
+  "replications": [
+    {
+      "tag": "rep1-vision-warm-matched",
+      "config": "vision-warm-matched",
+      "rep": 1,
+      "policy": "vision",
+      "warm": true,
+      "workers": 10,
+      "slots": 2,
+      "n": 320,
+      "wall_s": 5.323159666004358,
+      "eps_per_s": 60.11467250243063,
+      "successful_eps_s": 53.72748854904738,
+      "any": 286,
+      "final": 252
+    },
+    {
+      "tag": "rep1-v2-cold-matched",
+      "config": "v2-cold-matched",
+      "rep": 1,
+      "policy": "v2",
+      "warm": false,
+      "workers": 10,
+      "slots": 2,
+      "n": 320,
+      "wall_s": 9.740349208004773,
+      "eps_per_s": 32.85303156657042,
+      "successful_eps_s": 28.849068344394652,
+      "any": 281,
+      "final": 248
+    },
+    {
+      "tag": "rep1-v1-cold-matched",
+      "config": "v1-cold-matched",
+      "rep": 1,
+      "policy": "v1",
+      "warm": false,
+      "workers": 10,
+      "slots": 2,
+      "n": 320,
+      "wall_s": 9.722847875003936,
+      "eps_per_s": 32.912167722244696,
+      "successful_eps_s": 29.4152499017562,
+      "any": 286,
+      "final": 252
+    },
+    {
+      "tag": "rep1-v1-cold-serial",
+      "config": "v1-cold-serial",
+      "rep": 1,
+      "policy": "v1",
+      "warm": false,
+      "workers": 1,
+      "slots": 1,
+      "n": 320,
+      "wall_s": 56.656711958989035,
+      "eps_per_s": 5.6480510240628155,
+      "successful_eps_s": 5.047945602756141,
+      "any": 286,
+      "final": 252
+    },
+    {
+      "tag": "rep1-v2-warm-matched",
+      "config": "v2-warm-matched",
+      "rep": 1,
+      "policy": "v2",
+      "warm": true,
+      "workers": 10,
+      "slots": 2,
+      "n": 320,
+      "wall_s": 4.584605500014732,
+      "eps_per_s": 69.79880820693771,
+      "successful_eps_s": 61.29207845671717,
+      "any": 281,
+      "final": 248
+    },
+    {
+      "tag": "rep1-v1-warm-matched",
+      "config": "v1-warm-matched",
+      "rep": 1,
+      "policy": "v1",
+      "warm": true,
+      "workers": 10,
+      "slots": 2,
+      "n": 320,
+      "wall_s": 4.906385583017254,
+      "eps_per_s": 65.2211275664175,
+      "successful_eps_s": 58.29138276248563,
+      "any": 286,
+      "final": 252
+    },
+    {
+      "tag": "rep2-v1-cold-serial",
+      "config": "v1-cold-serial",
+      "rep": 2,
+      "policy": "v1",
+      "warm": false,
+      "workers": 1,
+      "slots": 1,
+      "n": 320,
+      "wall_s": 65.38098083299701,
+      "eps_per_s": 4.894389712772552,
+      "successful_eps_s": 4.374360805790468,
+      "any": 286,
+      "final": 252
+    },
+    {
+      "tag": "rep2-v1-warm-matched",
+      "config": "v1-warm-matched",
+      "rep": 2,
+      "policy": "v1",
+      "warm": true,
+      "workers": 10,
+      "slots": 2,
+      "n": 320,
+      "wall_s": 5.0119065410108306,
+      "eps_per_s": 63.84795833312976,
+      "successful_eps_s": 57.06411276023472,
+      "any": 286,
+      "final": 252
+    },
+    {
+      "tag": "rep2-v1-cold-matched",
+      "config": "v1-cold-matched",
+      "rep": 2,
+      "policy": "v1",
+      "warm": false,
+      "workers": 10,
+      "slots": 2,
+      "n": 320,
+      "wall_s": 9.52285583401681,
+      "eps_per_s": 33.60336495454659,
+      "successful_eps_s": 30.033007428126016,
+      "any": 286,
+      "final": 252
+    },
+    {
+      "tag": "rep2-v2-warm-matched",
+      "config": "v2-warm-matched",
+      "rep": 2,
+      "policy": "v2",
+      "warm": true,
+      "workers": 10,
+      "slots": 2,
+      "n": 320,
+      "wall_s": 4.829246290988522,
+      "eps_per_s": 66.26292815032585,
+      "successful_eps_s": 58.187133782004885,
+      "any": 281,
+      "final": 248
+    },
+    {
+      "tag": "rep2-v2-cold-matched",
+      "config": "v2-cold-matched",
+      "rep": 2,
+      "policy": "v2",
+      "warm": false,
+      "workers": 10,
+      "slots": 2,
+      "n": 320,
+      "wall_s": 9.6085875830031,
+      "eps_per_s": 33.303541986343234,
+      "successful_eps_s": 29.244672806757652,
+      "any": 281,
+      "final": 248
+    },
+    {
+      "tag": "rep2-vision-warm-matched",
+      "config": "vision-warm-matched",
+      "rep": 2,
+      "policy": "vision",
+      "warm": true,
+      "workers": 10,
+      "slots": 2,
+      "n": 320,
+      "wall_s": 5.091642249986762,
+      "eps_per_s": 62.84809189035855,
+      "successful_eps_s": 56.17048212700796,
+      "any": 286,
+      "final": 252
+    },
+    {
+      "tag": "rep3-v2-cold-matched",
+      "config": "v2-cold-matched",
+      "rep": 3,
+      "policy": "v2",
+      "warm": false,
+      "workers": 10,
+      "slots": 2,
+      "n": 320,
+      "wall_s": 11.328906250011642,
+      "eps_per_s": 28.24632783943032,
+      "successful_eps_s": 24.803806633999752,
+      "any": 281,
+      "final": 248
+    },
+    {
+      "tag": "rep3-vision-warm-matched",
+      "config": "vision-warm-matched",
+      "rep": 3,
+      "policy": "vision",
+      "warm": true,
+      "workers": 10,
+      "slots": 2,
+      "n": 320,
+      "wall_s": 7.381137999997009,
+      "eps_per_s": 43.353748432847304,
+      "successful_eps_s": 38.747412661857275,
+      "any": 286,
+      "final": 252
+    },
+    {
+      "tag": "rep3-v2-warm-matched",
+      "config": "v2-warm-matched",
+      "rep": 3,
+      "policy": "v2",
+      "warm": true,
+      "workers": 10,
+      "slots": 2,
+      "n": 320,
+      "wall_s": 5.141788082983112,
+      "eps_per_s": 62.235159216119534,
+      "successful_eps_s": 54.65024918665496,
+      "any": 281,
+      "final": 248
+    },
+    {
+      "tag": "rep3-v1-warm-matched",
+      "config": "v1-warm-matched",
+      "rep": 3,
+      "policy": "v1",
+      "warm": true,
+      "workers": 10,
+      "slots": 2,
+      "n": 320,
+      "wall_s": 5.462313583004288,
+      "eps_per_s": 58.5832349493196,
+      "successful_eps_s": 52.35876623595439,
+      "any": 286,
+      "final": 252
+    },
+    {
+      "tag": "rep3-v1-cold-matched",
+      "config": "v1-cold-matched",
+      "rep": 3,
+      "policy": "v1",
+      "warm": false,
+      "workers": 10,
+      "slots": 2,
+      "n": 320,
+      "wall_s": 10.486651291983435,
+      "eps_per_s": 30.51498434439461,
+      "successful_eps_s": 27.27276725780268,
+      "any": 286,
+      "final": 252
+    },
+    {
+      "tag": "rep3-v1-cold-serial",
+      "config": "v1-cold-serial",
+      "rep": 3,
+      "policy": "v1",
+      "warm": false,
+      "workers": 1,
+      "slots": 1,
+      "n": 320,
+      "wall_s": 59.21580012497725,
+      "eps_per_s": 5.403963120056261,
+      "successful_eps_s": 4.829792038550283,
+      "any": 286,
+      "final": 252
+    }
+  ]
+}

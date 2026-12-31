@@ -1,0 +1,4 @@
+# Lightweight runtime. For the exact tested macOS arm64 dependency set, use requirements-envpool-lock.txt.
+envpool==1.4.0
+numpy==2.6.0
+pillow==13.0.0

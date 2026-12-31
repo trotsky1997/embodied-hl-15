@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv*/
+.uv-cache/
+external/
+artifacts/
+runs/
+jobs/
+report-local/
+*.so
+*.dylib
+*.dll
+.env
+.env.*
