@@ -13,3 +13,7 @@ report-local/
 *.dll
 .env
 .env.*
+.embodied-hl/
+build/
+dist/
+*.egg-info/

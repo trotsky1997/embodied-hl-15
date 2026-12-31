@@ -1,0 +1,2 @@
+"""Embodied HL: RGB-only manipulation benchmarks and heuristic controllers."""
+__version__ = "0.2.0"

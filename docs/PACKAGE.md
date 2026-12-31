@@ -1,0 +1,51 @@
+# Package and reproducibility
+
+## Install
+
+The project is MIT-licensed original software. Third-party simulators and external MyJEPA remain separate dependencies. The base installed CLI is stdlib-only; the simulator extra and pinned requirements are optional.
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements-envpool-lock.txt
+.venv/bin/python -m pip install --no-deps -e .
+.venv/bin/embodied-hl verify
+.venv/bin/embodied-hl list
+```
+
+For a wheel: `python -m pip install build`, `python -m build --wheel`, and `python -m pip install --no-deps dist/*.whl`. The console command works from any directory. The wheel includes all frozen Python policy/evaluator sources, simulator dependency lock, ability to materialize archived execution inputs, and machine-verifiable numeric evidence. It excludes the large presentation videos, locally generated runs, virtual environments and the excluded upstream source/assets.
+
+Simulation requires a supported EnvPool build and renderer. The exact lock was tested on Apple Silicon / CPython 3.13.15 with EnvPool 1.4.0. Linux needs its own supported wheel and headless renderer. The offline verification does not need MuJoCo, EnvPool, GPU, credentials or a network.
+
+## Commands
+
+Default workdir is `.embodied-hl/` in the shell's current directory. Change it with the global `--workdir` option **before** a subcommand. The CLI installs/copies its immutable frozen inputs to that directory and writes the evaluator outputs there, leaving the installed package untouched. It refuses to overwrite conflicting input files or adopt unrelated directories. Choose a fresh workspace for a different release.
+
+| Command | Purpose |
+|---|---|
+| `embodied-hl verify` | Offline check of 15 tasks, frozen source hashes, 5,000 archival rows and 25,000 completed quality/control rows |
+| `embodied-hl list` | Registry of all fifteen tasks |
+| `embodied-hl eval --split dev --n 1 --workers 1 --tag smoke` | Latest published RGB heuristic; full 500 native steps per selected dev start |
+| `embodied-hl eval --split test --workers 4 --tag quality-study` | Exact frozen quality cohort: 500 starts/task × ten tasks; no arbitrary task/split truncation |
+| `embodied-hl baselines --method random --workers 4` | Matched standard uniform-random actions on the exact frozen test seeds |
+| `embodied-hl baselines --method noop --workers 4` | Matched zero-action control on the exact frozen test seeds |
+| `embodied-hl stream --workers 10` | Distinct archived persistent-renderer throughput protocol; not independent-start quality test |
+| `embodied-hl original fetch` | Optional external pinned original MyJEPA download; separate licensed terms |
+| `embodied-hl original check --python /path/to/venv/bin/python` | Check pinned original in a dedicated virtual environment |
+| `embodied-hl original eval --split test --episodes-per-task 5000 --workers 4 --python /path/to/venv/bin/python` | Original five independent reproduction |
+
+The compatibility CLI `python suite.py ...` remains available for the original archival benchmark release. To reproduce the internal frozen comparator data from the latest completed quality experiment, use `embodied-hl audit-reference quality --split test --tag test-v1-500 --workers 4` and `embodied-hl audit-reference fast --split test --tag test-v2-500 --workers 4`. The earlier snapshots are referenced by verified hashes, not duplicated in the quality release. These are research audit comparators; the outward-facing results use same-protocol standard controls and absolute success counts.
+
+## Directory layout
+
+- `cli.py`: installable console command, workspace isolation, compatibility routing.
+- `quality_suite/`: latest **completed** quality-policy freeze, genuine full-horizon batched evaluator, scored controls, immutable configurations and alias map.
+- `envpool_suite/`: explicitly frozen archival throughput and initial benchmark actors; exact existing benchmark scripts retained for reproducibility.
+- `original/`: independent wrapper and platform-compatible launcher for the optional pinned external project, with no upstream code or assets bundled.
+- `data/quality-episodes/`: deterministic compressed numeric actual outcomes for 25,000 full-horizon trials, including the 5,000 latest heuristic, 5,000 uniform-random and 5,000 zero-action trials and two internal audit references.
+- `data/episodes/`: earlier 5,000 archival independent-start rows, kept separately.
+- `data/quality-external.*`: machine-readable outward-facing result table.
+- `tools/verify_quality.py`, `tools/verify.py`, `tests/`: immutable policy/evidence checks, task registry, packaging and safe workspace tests.
+- `media/`: actual locally rendered private simulation showcase and measured optimization-history videos, plus earlier original schematics archived separately.
+- `docs/` and `licenses/`: methodology, original dependency setup, attribution and third-party notices.
+
+The independent audit of the completed frozen evaluator reports 20/20 offline RGB-only replays, identical action digests and camera exposures with no simulator imports. Black RGB interventions alter every trajectory. The 25,000 rows are actual simulated trials, not predictions. The latest new experiment still undergoing evaluation is **not** included as a result.

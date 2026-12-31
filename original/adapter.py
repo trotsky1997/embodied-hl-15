@@ -29,8 +29,9 @@ def main():
  # Refuse tracked local edits: the published compatibility layer needs none.
  if subprocess.run(['git','-C',str(p),'diff','--quiet','HEAD','--']).returncode:raise SystemExit('The external checkout has tracked edits. Use a clean pinned checkout.')
  env=dict(os.environ,OPENBLAS_NUM_THREADS='1',OMP_NUM_THREADS='1',VECLIB_MAXIMUM_THREADS='1')
+ env.pop('PYTHONPATH',None)
  if sys.platform=='darwin':
-  sensor_macos(p);env['EMBODIED_HL_MAC_COMPAT']='1';env['PYTHONPATH']=os.pathsep.join([str(ROOT/'original/compat'),str(p)]+([env['PYTHONPATH']] if env.get('PYTHONPATH') else []))
+  sensor_macos(p);env['EMBODIED_HL_MAC_COMPAT']='1';env['PYTHONPATH']=os.pathsep.join([str(ROOT/'original/compat'),str(p)]+([]))
  elif sys.platform!='linux':raise SystemExit('Use Linux or macOS for the native original benchmark; Windows is unverified.')
  target=shutil.which(a.python) or str(Path(a.python).expanduser().resolve())
  if a.action=='check':args=['-m','rgb.check']

@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "embodied-hl"
+version = "0.2.0"
+description = "RGB-only heuristic robotic manipulation benchmark and reproducible native evaluator"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE", "licenses/*.txt", "THIRD_PARTY.md"]
+authors = [{name = "Di Zhang"}]
+dependencies = []
+
+[project.optional-dependencies]
+simulation = ["envpool==1.4.0", "numpy==2.6.0", "pillow==13.0.0"]
+
+[project.scripts]
+embodied-hl = "embodied_hl.cli:main"
+
+[tool.setuptools]
+packages = ["embodied_hl"]
+package-dir = {embodied_hl = "."}
+include-package-data = false
+
+[tool.setuptools.package-data]
+embodied_hl = [
+  "envpool_suite/*.py", "envpool_suite/*.json",
+  "envpool_suite/evidence/batch/*.py",
+  "envpool_suite/runtimes/*/*.py", "envpool_suite/runtimes/*/*.json",
+  "envpool_suite/v0/*.py", "envpool_suite/v0/*.json",
+  "envpool_suite/v1_benchmark/*.py", "envpool_suite/v1_benchmark/*.json",
+  "quality_suite/*.py", "quality_suite/*.json",
+  "quality_suite/runtimes/*/*.py", "quality_suite/runtimes/*/*.json",
+  "original/*.py", "original/compat/*.py",
+  "tools/*.py", "data/*.csv", "data/*.json",
+  "data/episodes/*.csv.gz", "data/quality-episodes/*.csv.gz",
+  "requirements*.txt", "LICENSE", "THIRD_PARTY.md", "licenses/*.txt",
+]

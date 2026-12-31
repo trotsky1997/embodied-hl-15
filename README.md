@@ -34,6 +34,12 @@ The five original task counts match the upstream author's reported results. The 
 
 Any-step goal attainment and terminal-state success are different metrics. The basketball drops through a hoop without bottom support; final stability is not implied by scoring. StickPull has a few targets near its native slide-rail and three-dimensional tolerance boundary. No physics, thresholds or evaluator were changed to increase counts.
 
+## Optimization history
+
+![Recorded development checkpoints and paired success curves, with independent benchmark results shown separately](media/optimization-history.gif)
+
+[Watch the full 30-second optimization history](media/optimization-history.mp4). The curves are based on actual logged first-success steps and measured development checkpoints. Cohorts with different seeds or sample sizes are separate panels; development observations are not heldout evidence. The independent scorecard above uses the actual matched standard controls.
+
 ## System throughput
 
 Same policy, same 320 stream starts and 500 full simulation steps: cold serial evaluation ran at **4.83 successful episodes/s**, while persistent renderer contexts and ten workers achieved **57.06 successful episodes/s (11.82×)**, median of three repetitions. The action streams and 286/320 successful starts were identical. This is parallel evaluation throughput, not single-robot control speed or a 10× accuracy multiplier.
@@ -42,19 +48,30 @@ Same policy, same 320 stream starts and 500 full simulation steps: cold serial e
 
 ## Run the suite
 
-The runnable benchmark reference release includes the original 15-task integration, installation adapter, frozen experimental actors, full-horizon evaluation and persistent-renderer throughput tests. The newer measured quality scorecard above is included separately; the live benchmark commands below reproduce that release's reference actors.
+The default installed command runs the latest completed, frozen **99.68% RGB heuristic**. The original throughput reference implementations remain archived and auditable. A writable workspace holds frozen inputs and generated evaluation logs; no writes to site-packages are needed.
 
 Tested on Apple Silicon, CPython 3.13, EnvPool 1.4.0 and MetaWorld v3. On Linux use a supported EnvPool wheel and working headless rendering backend. No model API, credentials or network connection is needed by the actor.
 
 ```sh
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements-envpool-lock.txt
-.venv/bin/python suite.py stream
-.venv/bin/python suite.py eval --split dev --n 1 --workers 1 --tag smoke
-python3 suite.py verify
+.venv/bin/python -m pip install --no-deps -e .
+
+# Offline verification and task registry
+.venv/bin/embodied-hl verify
+.venv/bin/embodied-hl list
+
+# Latest quality actor: one fresh development start per task
+.venv/bin/embodied-hl eval --split dev --n 1 --workers 1 --tag smoke
+
+# Full published native evaluation (500 fresh held-out starts/task)
+.venv/bin/embodied-hl eval --split test --tag quality-study --workers 4
+
+# Reference persistent-renderer throughput, separate workload
+.venv/bin/embodied-hl stream
 ```
 
-[External setup for the original five](docs/ORIGINAL.md) downloads the pinned upstream repository into an ignored local directory; upstream model/source assets and provided videos are not bundled. Our own simulation captures in this private repository are outputs from local reproduction runs. [Release checks](docs/QA.md) · [Benchmark evidence](data/episodes/)
+Use `--workdir ./my-experiment` before any subcommand to choose a writable workspace. See [package layout and exact reproduction commands](docs/PACKAGE.md). [External setup for the original five](docs/ORIGINAL.md) downloads the pinned upstream repository into a writable external checkout; upstream model/source assets and supplied videos are not bundled. Our local simulation captures are included in this private repository. [Release checks](docs/QA.md) · [Frozen quality evidence](data/quality-episodes/) · [Original benchmark evidence](data/episodes/)
 
 ## Method and scope
 

@@ -19,22 +19,31 @@
 
 篮球进圈后会自然掉落，因此回合成功和最后一步成功分开；StickPull 的少数高 x 目标接近原生滑轨及三维容差限制。未修改物理、评分器或成功阈值。
 
+## 优化历史
+
+![实际评测日志生成的优化历史动态曲线](media/optimization-history.gif)
+
+[查看完整 30 秒优化历史 MP4](media/optimization-history.mp4)。按同一批起点绘制真实开发反馈与首次成功步数曲线；不同评测样本单独展示，不将开发集或不同批次拼接成同协议结果。
+
 ## 系统吞吐
 
 相同策略、同 320 个流式起点、每个完整 500 步：冷串行 **4.83 成功回合/秒**，十工人并行复用渲染上下文 **57.06 回合/秒（11.82×）**，三次测量取中位数。两者均 286/320 成功，动作完全一致。并行评测吞吐不等同于单个机械臂执行速度或成功率倍数增长。
 
 ## 运行
 
-当前可运行的基准参考实现包括完整 15 项整合、依赖适配、冻结策略和吞吐测试；上面的更新质量数据单独列出。
+默认 CLI 执行最新已验证、冻结的 **99.68% RGB 启发式策略**。此前的吞吐参考实现与完整审计证据保留。运行文件和评测日志存于可写工作目录，避免写入安装目录。
 
 ```sh
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements-envpool-lock.txt
-.venv/bin/python suite.py stream
-.venv/bin/python suite.py eval --split dev --n 1 --workers 1 --tag smoke
-python3 suite.py verify
+.venv/bin/python -m pip install --no-deps -e .
+.venv/bin/embodied-hl verify
+.venv/bin/embodied-hl list
+.venv/bin/embodied-hl eval --split dev --n 1 --workers 1 --tag smoke
+.venv/bin/embodied-hl eval --split test --tag quality-study --workers 4
+.venv/bin/embodied-hl stream
 ```
 
-[原版五项安装与评测](docs/ORIGINAL.md)使用独立依赖环境、固定上游提交及 macOS 兼容适配，不打包上游代码、模型资产或原作者视频。此私有仓库中的仿真镜头为本地实际运行生成。
+通过命令前缀 `--workdir ./my-experiment` 指定可写工作目录。[完整运行与模块结构](docs/PACKAGE.md) · [原版五项安装与评测](docs/ORIGINAL.md)（独立依赖环境、固定上游提交及 macOS 兼容适配，不打包上游代码、模型资产或原作者视频）。此私有仓库中的仿真镜头为本地实际运行生成。
 
 运行中的策略仅接收任务名、RGB 和自己的动作历史；相机标定、物理几何、颜色先验及任务专用运动明确写入代码。开发集用于改进代码，独立测试不回调。无训练示范、神经网络、梯度训练或运行时大模型。不同版本、视角、时限的已发表神经策略仅作历史背景，不作头对头结论。

@@ -1,0 +1,54 @@
+{
+  "frozen_utc": "2026-12-31T04:41:56.479496+00:00",
+  "prereg": "ce69802a6d929ca0a84ee9743e7a1c8e8235aa513fa081d46e7111f83b0ffd38",
+  "runtime": {
+    "v1": {
+      "dispatch.py": "b7e2d2c42c519eb3c3b15a3b04a93a1d02108a8202162ac44eb7f15a5b411675",
+      "enabled_overrides.json": "5e33defa5d0c932981945c66d839ca44c688e35004a793952c43360702433adc",
+      "override_bin.py": "95e295eaeb84fdc61333cc895e33b90716a84886e52b4bf56d22fee301f504cf",
+      "override_stickpull.py": "f06bbb10463f612531c3cd78643b18867be9f6b37af13ab7e50327d9e0f2172f",
+      "override_stickpush.py": "8456232ea5c85c0cf708f9461a6ad64e1dd15b3ba03ab9d1cfbe783164028ab0",
+      "policy.py": "061160911456933b6dd44b5f57906e365f3e0dca13fdc9cb2df962e58f2bb898"
+    },
+    "v2": {
+      "dispatch.py": "b7e2d2c42c519eb3c3b15a3b04a93a1d02108a8202162ac44eb7f15a5b411675",
+      "enabled_overrides.json": "f0b73291b38e1bd006345840c61146b5d2c3cd75ab674c687d33b4623e036e93",
+      "fastprecision.py": "b565f5a4ac97575956a969003c7a2d008b3d27f4ac6130c013df2e1a2b15f8ae",
+      "fasttools.py": "577af4507a16a969fae139cf6fdd723c88dd44da4c93858b5f417a3c125c3f49",
+      "fastvision_exact.py": "530e75a23a08efe49e159da9bea0ce71f853f9044c2515f9954022760e5cfb60",
+      "override_bin.py": "95e295eaeb84fdc61333cc895e33b90716a84886e52b4bf56d22fee301f504cf",
+      "override_stickpull.py": "f06bbb10463f612531c3cd78643b18867be9f6b37af13ab7e50327d9e0f2172f",
+      "override_stickpush.py": "8456232ea5c85c0cf708f9461a6ad64e1dd15b3ba03ab9d1cfbe783164028ab0",
+      "policy.py": "d4adc58afdb4a4c4b81d9fbb20e4b876fd6fdf828ffc19055995aa75a16ddd57"
+    },
+    "v3": {
+      "dispatch.py": "b7e2d2c42c519eb3c3b15a3b04a93a1d02108a8202162ac44eb7f15a5b411675",
+      "enabled_overrides.json": "f371c1d59bd066f70caddb027ec6deab3c926125d130c2d2ec9957a7941c2a3e",
+      "override_bin.py": "95e295eaeb84fdc61333cc895e33b90716a84886e52b4bf56d22fee301f504cf",
+      "override_stickpull.py": "f06bbb10463f612531c3cd78643b18867be9f6b37af13ab7e50327d9e0f2172f",
+      "override_stickpush.py": "8456232ea5c85c0cf708f9461a6ad64e1dd15b3ba03ab9d1cfbe783164028ab0",
+      "policy.py": "a180adc115f4e98c8777017e9ce7c5fe5fa40d449ba5cf44c341062f075869ee",
+      "quality_assembly.py": "4954baaa3b05f34dbdd15205ea5db976a22eb0d97a5fa45acbcca75c6efc032f",
+      "quality_basket.py": "928d31dc136d2ce44da69ccd2732f1ba49bd8fdb5126e5caa38ce3de8a4ad8f0",
+      "quality_peg.py": "0da75620e2bacd9780e3bd7ad8fb1b0f83007b9e5d08ff5f807c236632633eff",
+      "quality_shelf.py": "3cf39127025791b93e5953f95cb4d8bca7066406f282a9ab895f8acb845cd6ff",
+      "quality_stick.py": "8b1e5b848129ed67d608ad55bbcd4e68f98559f3d3b46798913d815a0a840937"
+    }
+  },
+  "evaluator": {
+    "fresh_batch.py": "033e8ba836073697290d107c029bd530fa5264e53228b001d0477bb3790fe78d",
+    "batch_runner.py": "f980db2cc181010a55169ee79d4533f30d671ef106f78a27a4af9d3f45e1c1eb",
+    "summarize.py": "00984f5d233ce217fff3f3f625b99849be8bbbe1da5d7f31b824d286d62f8cb6",
+    "audit.py": "8a70eb54282901e4a51cf315738c10a5fcec46ec4a8a2ae4a3889856b404e163"
+  },
+  "development_selection": {
+    "Assembly": "188/188 any+terminal; visual nut-bore alignment",
+    "BoxClose": "188/188 any+terminal; extended RGB lid ROI only if regular handle detector misses",
+    "PegInsertSide": "188/188 any+terminal; visually grounded geometry correction",
+    "ShelfPlace": "188/188 any+terminal; physically open release above lower shelf and withdraw",
+    "StickPull": "185/188 any+terminal; stop pushing right, bounded tiny retreat and y servo; remaining 3 goals near nominal rail tolerance, no threshold/constraint changes",
+    "Basketball": "186/188 any, 1/188 terminal; physical near-hoop clear maneuver solves one otherwise missed seed; natural unsupported hoop fall; no latch or delayed release",
+    "other_tasks": "unchanged validated first policy for BinPicking/Disassemble/PickPlaceWall/StickPush; 64/64 any+terminal on fresh dev"
+  },
+  "note": "Frozen before any evaluation of new 500 paired seeds. No test results used for tuning. Third-party simulator unchanged. Full500, independent starts. V1/V2 actors are internal audit comparators only."
+}

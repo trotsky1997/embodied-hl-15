@@ -1,0 +1,26 @@
+{
+  "actual_simulation": "15s upright 3x5 local generated showcase of five pinned external MyJEPA-style tasks and ten native MetaWorld task simulations. Real simulated RGB, separate from heldout aggregate. Footer edited only for clarity; original upstream-provided films not copied. Private owner-requested inclusion.",
+  "optimization_history": "30s original visualization of actual logged first-success cumulative paired curves, distinct dev cohorts, independent quality and controls; no invented intermediate measurements or cross-cohort linked points. Ongoing unverified holdout excluded.",
+  "assets": {
+    "robotics-15-real.gif": {
+      "bytes": 8333084,
+      "sha256": "edc80b1d1e0454170b2f3c0eb11ed4815ff77a47973ee829b82b3c476b7329ca"
+    },
+    "robotics-15-real.mp4": {
+      "bytes": 10764677,
+      "sha256": "3ba1218843b2a6ef8a17aa37cf042c84c20da5be7e085263785fd304dac9cdc0"
+    },
+    "robotics-15-poster.jpg": {
+      "bytes": 115016,
+      "sha256": "9cd8b2cc48ade1633b077ab9c6ead7416f4e6096352896d56741759e840d2ec4"
+    },
+    "optimization-history.gif": {
+      "bytes": 1081823,
+      "sha256": "388eeeba7ff6a453cb4052edfd70fbac5bc5b5b3356cfedc13bee59c9f7b918f"
+    },
+    "optimization-history.mp4": {
+      "bytes": 1092461,
+      "sha256": "ad43f8517ae685e967aff2a4b074077e83e5f2fb9c9a466029f941482ee38c68"
+    }
+  }
+}

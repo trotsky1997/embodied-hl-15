@@ -1,0 +1,172 @@
+{
+  "n": 20,
+  "steps": 10000,
+  "rgb_reads": 35,
+  "all_action_hash_match": true,
+  "all_black_perturbations_change": true,
+  "any": 20,
+  "final": 18,
+  "recorded_errors": 0,
+  "results": [
+    {
+      "task": "Assembly",
+      "dev_seed": 4715518,
+      "reads": 3,
+      "digest": "4d65ed8eda1888e4642396e2576f036afdca58d5285bc5c026b6ef9478abb562",
+      "blank_changes": true,
+      "blank_error": "ValueError: missing green"
+    },
+    {
+      "task": "Assembly",
+      "dev_seed": 4423146,
+      "reads": 3,
+      "digest": "cf5edfbdcc7dc446e9a7c6ff613c1f2ca27067fb6a496179d7f08a8e85077d6f",
+      "blank_changes": true,
+      "blank_error": "ValueError: missing green"
+    },
+    {
+      "task": "Disassemble",
+      "dev_seed": 4715518,
+      "reads": 1,
+      "digest": "61c11aa6eafd4c5eed88d0fe3a281b5a60729fc17ed5e88abfc005c63805d9f9",
+      "blank_changes": true,
+      "blank_error": "missing green"
+    },
+    {
+      "task": "Disassemble",
+      "dev_seed": 4423146,
+      "reads": 1,
+      "digest": "5df225b343659b923a073bed573cedc5e75b3850e64e036778e0db9e8256e24a",
+      "blank_changes": true,
+      "blank_error": "missing green"
+    },
+    {
+      "task": "Basketball",
+      "dev_seed": 4715518,
+      "reads": 1,
+      "digest": "bbeaaeb28d9e051d61508a912001a497146d9990fab402bbef4c6e0ecd4d3991",
+      "blank_changes": true,
+      "blank_error": "ValueError: missing orange"
+    },
+    {
+      "task": "Basketball",
+      "dev_seed": 4423146,
+      "reads": 1,
+      "digest": "287b35be85dc3ba95aab77bd138b0a14f7db7264306e0eef35a33b8fdcc41c42",
+      "blank_changes": true,
+      "blank_error": "ValueError: missing orange"
+    },
+    {
+      "task": "BinPicking",
+      "dev_seed": 4715518,
+      "reads": 1,
+      "digest": "3cc71afea92880a625e851408d9071f8add331444a433414e13370575f189cfc",
+      "blank_changes": true,
+      "blank_error": "ValueError: missing green"
+    },
+    {
+      "task": "BinPicking",
+      "dev_seed": 4423146,
+      "reads": 1,
+      "digest": "3304c2804e814e563fb22c5bc72987abd7c1e9c10d05a151a825ba91a841177f",
+      "blank_changes": true,
+      "blank_error": "ValueError: missing green"
+    },
+    {
+      "task": "BoxClose",
+      "dev_seed": 4715518,
+      "reads": 1,
+      "digest": "8ae8e94a9ff15590ad7907f8c258666d8dad707ae77af7b7e1d7206c6e183042",
+      "blank_changes": true,
+      "blank_error": "missing extended handle"
+    },
+    {
+      "task": "BoxClose",
+      "dev_seed": 4423146,
+      "reads": 1,
+      "digest": "c2e7850aec207e5b6d9c85331da2fec2ef01a27424e6b8d327744796caec58ff",
+      "blank_changes": true,
+      "blank_error": "missing extended handle"
+    },
+    {
+      "task": "PegInsertSide",
+      "dev_seed": 4715518,
+      "reads": 1,
+      "digest": "7bee2a20f132dfdd8572fe13396a485f9196ee6956c19beca3fbe61b00d6fc2d",
+      "blank_changes": true,
+      "blank_error": "ValueError: missing white peg housing"
+    },
+    {
+      "task": "PegInsertSide",
+      "dev_seed": 4423146,
+      "reads": 1,
+      "digest": "aa94838a4fecd41d5f127ab018322bb8dce1e76d8940aaf248f7f4490fafe074",
+      "blank_changes": true,
+      "blank_error": "ValueError: missing white peg housing"
+    },
+    {
+      "task": "StickPush",
+      "dev_seed": 4715518,
+      "reads": 1,
+      "digest": "febc435021bb95345e565a9d73dd173391050b8bb20414dfa5e7f9a143453517",
+      "blank_changes": true,
+      "blank_error": "RuntimeError: generator raised StopIteration"
+    },
+    {
+      "task": "StickPush",
+      "dev_seed": 4423146,
+      "reads": 1,
+      "digest": "3a1e533def8bb911208360d35fb9fc8d6454625e891203f4d4dc8ddd9d63c775",
+      "blank_changes": true,
+      "blank_error": "RuntimeError: generator raised StopIteration"
+    },
+    {
+      "task": "StickPull",
+      "dev_seed": 4715518,
+      "reads": 4,
+      "digest": "47885a89a640d2b6593bab4a87dcd5b2bfd05bfd7c0ba0ab2a4352de55bacc85",
+      "blank_changes": true,
+      "blank_error": "ValueError: missing lightblue"
+    },
+    {
+      "task": "StickPull",
+      "dev_seed": 4423146,
+      "reads": 6,
+      "digest": "a888c76beaa8aec95ac047cf772fca4e573e455e2c98efb81ce862ba1abbb6e5",
+      "blank_changes": true,
+      "blank_error": "ValueError: missing lightblue"
+    },
+    {
+      "task": "PickPlaceWall",
+      "dev_seed": 4715518,
+      "reads": 2,
+      "digest": "12e0889a1d024881fce545e5af70a99f3d0736c917daabbb40d0cfa5002647ea",
+      "blank_changes": true,
+      "blank_error": "missing red"
+    },
+    {
+      "task": "PickPlaceWall",
+      "dev_seed": 4423146,
+      "reads": 3,
+      "digest": "75197adc72dcb812a4747be3c46b30abdfcc316b84c0d315174e4432a734d8d2",
+      "blank_changes": true,
+      "blank_error": "missing red"
+    },
+    {
+      "task": "ShelfPlace",
+      "dev_seed": 4715518,
+      "reads": 1,
+      "digest": "8e1c3e15e16d4951cd120fb78e6bc4f94079f7f10ba5a3c27b3de987f20a3a21",
+      "blank_changes": true,
+      "blank_error": "ValueError: missing blue"
+    },
+    {
+      "task": "ShelfPlace",
+      "dev_seed": 4423146,
+      "reads": 1,
+      "digest": "46a673dd794930efb8ad57587c094407c72bed3f40ae0403528eb854a8581735",
+      "blank_changes": true,
+      "blank_error": "ValueError: missing blue"
+    }
+  ]
+}
