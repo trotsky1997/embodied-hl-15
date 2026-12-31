@@ -1,21 +1,21 @@
 # Embodied HL 15
 
-**Fifteen simulated manipulation tasks controlled from RGB by executable heuristic policies.** A reproduction of [MyJEPA](https://github.com/HaochenZhao/myjepa) sits beside a ten-task [EnvPool](https://github.com/sail-sg/envpool) extension. No neural-network runtime, demonstrations, gradient training or runtime LLM calls.
+**15 RGB embodied control tasks, powered by executable Heuristic Learning policies.** Five INTACT-Zero-inspired workcell scenarios and ten native MetaWorld manipulation tasks. No neural-network runtime, demonstrations, gradient training or runtime LLM calls.
 
 [中文](README.zh-CN.md) · [Results](#measured-results) · [Run the suite](#run-the-suite) · [Protocol](docs/PROTOCOL.md) · [Data](data/) · [Attribution](THIRD_PARTY.md)
 
 ![Actual locally rendered 3×5 grid of the fifteen RGB-controlled simulation tasks in motion](media/robotics-15-real.gif)
 
-**Actual simulator footage, rendered locally.** The first row shows the five INTACT-Zero-inspired MyJEPA scenarios; the lower two show ten native MetaWorld tasks. The video is a representative development showcase, separate from the quantitative heldout evaluation. [Watch or download the full 2560×1600, 15-second MP4](media/robotics-15-real.mp4) · [Full-frame preview](media/robotics-15-poster.jpg).
+**Actual simulator footage, rendered locally.** The first row shows the five INTACT-Zero-inspired RGB workcell scenarios; the lower two show ten native MetaWorld tasks. The video is a representative development showcase, separate from the quantitative heldout evaluation. [Watch or download the full 2560×1600, 15-second MP4](media/robotics-15-real.mp4) · [Full-frame preview](media/robotics-15-poster.jpg).
 
 ## Measured results
 
 | Independent benchmark | RGB heuristic | Uniform random | Zero action |
 |---|---:|---:|---:|
-| MyJEPA, five original tasks | **24,980 / 25,000 (99.92%)** | — | — |
+| Five INTACT-Zero-inspired workcell tasks | **24,980 / 25,000 (99.92%)** | — | — |
 | MetaWorld, ten selected tasks | **4,984 / 5,000 (99.68%)** | **1 / 5,000 (0.02%)** | **0 / 5,000 (0.00%)** |
 
-The five original task counts match the upstream author's reported results. The ten-task experiment evaluates 500 previously unused independently seeded starts per task, using identical native 500-step episodes and official any-step success for every method in the table. The families have distinct success criteria and denominators, so their success rates are not pooled.
+The five workcell task counts match the independently reproduced reference implementation's reported results: JEPA letter arrangement, bimanual +90° cube-face turn, upright marker insertion, earbud insertion and lid closure, and JEPA block tracking after two pushes. The ten-task experiment evaluates 500 previously unused independently seeded starts per task, using identical native 500-step episodes and official any-step success for every method in the table. The families have distinct success criteria and denominators, so their success rates are not pooled.
 
 [Detailed external-baseline results](docs/QUALITY.md) · [Machine-readable scorecard](data/quality-external.csv) · [JSON metrics](data/quality-external.json)
 
@@ -71,7 +71,13 @@ python3 -m venv .venv
 .venv/bin/embodied-hl stream
 ```
 
-Use `--workdir ./my-experiment` before any subcommand to choose a writable workspace. See [package layout and exact reproduction commands](docs/PACKAGE.md). [External setup for the original five](docs/ORIGINAL.md) downloads the pinned upstream repository into a writable external checkout; upstream model/source assets and supplied videos are not bundled. Our local simulation captures are included in this private repository. [Release checks](docs/QA.md) · [Frozen quality evidence](data/quality-episodes/) · [Original benchmark evidence](data/episodes/)
+Use `--workdir ./my-experiment` before any subcommand to choose a writable workspace. See [package layout and exact reproduction commands](docs/PACKAGE.md). [External setup for the five workcell tasks](docs/ORIGINAL.md) downloads the pinned upstream repository into a writable external checkout; upstream model/source assets and supplied videos are not bundled. Our local simulation captures are included in this private repository. [Release checks](docs/QA.md) · [Frozen quality evidence](data/quality-episodes/) · [Original benchmark evidence](data/episodes/)
+
+## Related projects
+
+- [INTACT-Zero](https://roboparty.github.io/INTACT-Zero/) · inspiration for the five RGB workcell tasks.
+- [HaochenZhao/myjepa](https://github.com/HaochenZhao/myjepa) · independently reproduced reference implementation.
+- [EnvPool](https://github.com/sail-sg/envpool) and [Meta-World](https://github.com/Farama-Foundation/Metaworld) · ten native manipulation simulations.
 
 ## Method and scope
 

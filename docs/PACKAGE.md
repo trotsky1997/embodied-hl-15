@@ -49,3 +49,7 @@ The compatibility CLI `python suite.py ...` remains available for the original a
 - `docs/` and `licenses/`: methodology, original dependency setup, attribution and third-party notices.
 
 The independent audit of the completed frozen evaluator reports 20/20 offline RGB-only replays, identical action digests and camera exposures with no simulator imports. Black RGB interventions alter every trajectory. The 25,000 rows are actual simulated trials, not predictions. The latest new experiment still undergoing evaluation is **not** included as a result.
+
+## Dependency provenance and safety
+
+The pinned simulation lock intentionally records the exact measured environment. GitHub currently flags [GHSA-rr9w-vmjp-9cg9 (CVE-2026-137940)](https://github.com/advisories/GHSA-rr9w-vmjp-9cg9), a medium-severity Pillow ImageMath issue, in both requirement files (one advisory, duplicated manifests). The advisory currently lists no first patched release. The benchmark code does not directly call ImageMath and consumes controlled local simulator RGB; do not expose this environment as an arbitrary untrusted image/expression processing service. When an upstream patched release exists, validate it in a separate environment with full source/score and RGB/action parity checks before proposing a new lock. Do not overwrite this experimental provenance.

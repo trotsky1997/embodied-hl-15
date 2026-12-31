@@ -46,6 +46,9 @@ def main() -> None:
         assert sum(r["last"] == "True" for r in rows) == entry["final"]
         assert entry["manifest"]["tasks"] == tasks and entry["manifest"]["seeds"] == seeds
         assert entry["manifest"]["prereg"] == freeze["prereg"]
+        actor = entry["manifest"].get("runtime")
+        if actor is not None:
+            assert entry["manifest"]["hashes"] == freeze["runtime"][actor]
         outcomes[label] = rows
     assert evidence["heuristic"]["success"] == 4984 and evidence["heuristic"]["final"] == 4491
     assert evidence["uniform-random"]["success"] == 1 and evidence["zero-action"]["success"] == 0

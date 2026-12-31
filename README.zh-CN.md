@@ -1,19 +1,21 @@
-# Embodied HL 15：十五项 RGB 机械操作
+# Embodied HL 15：15 项 RGB 具身控制
+
+**基于可执行规则的 Heuristic Learning**：五项 INTACT-Zero 启发的工作台场景与十项原生 MetaWorld 机械操作。
 
 [English](README.md) · [复现协议](docs/PROTOCOL.md) · [完整数据](data/) · [第三方归属](THIRD_PARTY.md)
 
 ![15项任务真实本地仿真动态回放](media/robotics-15-real.gif)
 
-**真实仿真回放（3×5 网格）**：第一行为五项 INTACT-Zero 启发的 MyJEPA 场景，后两行为十项 MetaWorld 原生任务。此为独立于定量测试的代表性开发回放。[查看或下载 2560×1600、15 秒完整 MP4](media/robotics-15-real.mp4) · [高清静帧](media/robotics-15-poster.jpg)。
+**真实仿真回放（3×5 网格）**：第一行为五项 INTACT-Zero 启发的 RGB 工作台场景，后两行为十项 MetaWorld 原生任务。此为独立于定量测试的代表性开发回放。[查看或下载 2560×1600、15 秒完整 MP4](media/robotics-15-real.mp4) · [高清静帧](media/robotics-15-poster.jpg)。
 
 ## 实测结果
 
 | 独立基准 | RGB 启发式策略 | 均匀随机 | 零动作 |
 |---|---:|---:|---:|
-| MyJEPA 原始五项 | **24,980/25,000（99.92%）** | — | — |
+| INTACT-Zero 启发的五项 RGB 工作台任务 | **24,980/25,000（99.92%）** | — | — |
 | MetaWorld 十项 | **4,984/5,000（99.68%）** | **1/5,000（0.02%）** | **0/5,000（0.00%）** |
 
-原版五项的成功计数均与原作者报告一致。新增十项在每项 500 个全新留出起点、完整原生 500 步时限、相同官方成功判定下评测，八项 500/500；Basketball 491/500，StickPull 493/500。两组不同成功定义和分母不合并。
+五项分别为 JEPA 字母排列、双臂魔方单面旋转 +90°、直立记号笔插入、耳机装入并关闭盒盖、两次外部推动后的 JEPA 字母追踪；独立复现计数均与参考实现报告一致。新增十项在每项 500 个全新留出起点、完整原生 500 步时限、相同官方成功判定下评测，八项 500/500；Basketball 491/500，StickPull 493/500。两组不同成功定义和分母不合并。
 
 [逐任务详细结果与外部基准](docs/QUALITY.zh-CN.md) · [CSV](data/quality-external.csv) · [JSON](data/quality-external.json)
 
@@ -44,6 +46,12 @@ python3 -m venv .venv
 .venv/bin/embodied-hl stream
 ```
 
-通过命令前缀 `--workdir ./my-experiment` 指定可写工作目录。[完整运行与模块结构](docs/PACKAGE.md) · [原版五项安装与评测](docs/ORIGINAL.md)（独立依赖环境、固定上游提交及 macOS 兼容适配，不打包上游代码、模型资产或原作者视频）。此私有仓库中的仿真镜头为本地实际运行生成。
+通过命令前缀 `--workdir ./my-experiment` 指定可写工作目录。[完整运行与模块结构](docs/PACKAGE.md) · [五项工作台任务安装与评测](docs/ORIGINAL.md)（独立依赖环境、固定上游提交及 macOS 兼容适配，不打包上游代码、模型资产或原作者视频）。此私有仓库中的仿真镜头为本地实际运行生成。
 
 运行中的策略仅接收任务名、RGB 和自己的动作历史；相机标定、物理几何、颜色先验及任务专用运动明确写入代码。开发集用于改进代码，独立测试不回调。无训练示范、神经网络、梯度训练或运行时大模型。不同版本、视角、时限的已发表神经策略仅作历史背景，不作头对头结论。
+
+## 相关项目
+
+- [INTACT-Zero](https://roboparty.github.io/INTACT-Zero/)：前五项 RGB 工作台场景的启发来源。
+- [HaochenZhao/myjepa](https://github.com/HaochenZhao/myjepa)：独立复现的参考实现。
+- [EnvPool](https://github.com/sail-sg/envpool) 与 [Meta-World](https://github.com/Farama-Foundation/Metaworld)：十项原生机械操作仿真。
