@@ -28,6 +28,16 @@ class QualityPackageTests(unittest.TestCase):
             with self.assertRaises(RuntimeError):
                 cli.materialize_quality(work)
 
+    def test_latest_overlay_evidence(self):
+        subprocess.run([sys.executable, str(R / "tools/verify_latest.py")], check=True)
+        with tempfile.TemporaryDirectory() as directory:
+            work = Path(directory)
+            for actor in ("v3", "v1", "v2", "v3"):
+                target = cli.materialize_latest(work, actor)
+                freeze = json.loads((target / "FROZEN.json").read_text())
+                actual = {q.name: cli.sha(q) for q in (target / "runtimes" / actor).iterdir() if q.suffix in (".py", ".json")}
+                self.assertEqual(actual, freeze["runtime"][actor])
+
     def test_refuse_unrelated_workspace_contents(self):
         with tempfile.TemporaryDirectory() as directory:
             work = Path(directory)

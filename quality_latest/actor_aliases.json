@@ -1,0 +1,6 @@
+{
+  "v1": "envpool_suite/runtimes/v1",
+  "v2": "quality_suite/runtimes/v3",
+  "v3_base": "quality_suite/runtimes/v3",
+  "v3_overlay": "quality_latest/overlay"
+}

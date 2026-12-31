@@ -1,0 +1,57 @@
+{
+  "frozen_utc": "2026-12-31T04:58:16.538634+00:00",
+  "prereg": "1a855c7a452f2e39b6409943c829f27ff07c266c86344ba05e4c3f923f5ddcb2",
+  "runtime": {
+    "v1": {
+      "dispatch.py": "b7e2d2c42c519eb3c3b15a3b04a93a1d02108a8202162ac44eb7f15a5b411675",
+      "enabled_overrides.json": "5e33defa5d0c932981945c66d839ca44c688e35004a793952c43360702433adc",
+      "override_bin.py": "95e295eaeb84fdc61333cc895e33b90716a84886e52b4bf56d22fee301f504cf",
+      "override_stickpull.py": "f06bbb10463f612531c3cd78643b18867be9f6b37af13ab7e50327d9e0f2172f",
+      "override_stickpush.py": "8456232ea5c85c0cf708f9461a6ad64e1dd15b3ba03ab9d1cfbe783164028ab0",
+      "policy.py": "061160911456933b6dd44b5f57906e365f3e0dca13fdc9cb2df962e58f2bb898"
+    },
+    "v2": {
+      "dispatch.py": "b7e2d2c42c519eb3c3b15a3b04a93a1d02108a8202162ac44eb7f15a5b411675",
+      "enabled_overrides.json": "f371c1d59bd066f70caddb027ec6deab3c926125d130c2d2ec9957a7941c2a3e",
+      "override_bin.py": "95e295eaeb84fdc61333cc895e33b90716a84886e52b4bf56d22fee301f504cf",
+      "override_stickpull.py": "f06bbb10463f612531c3cd78643b18867be9f6b37af13ab7e50327d9e0f2172f",
+      "override_stickpush.py": "8456232ea5c85c0cf708f9461a6ad64e1dd15b3ba03ab9d1cfbe783164028ab0",
+      "policy.py": "a180adc115f4e98c8777017e9ce7c5fe5fa40d449ba5cf44c341062f075869ee",
+      "quality_assembly.py": "4954baaa3b05f34dbdd15205ea5db976a22eb0d97a5fa45acbcca75c6efc032f",
+      "quality_basket.py": "928d31dc136d2ce44da69ccd2732f1ba49bd8fdb5126e5caa38ce3de8a4ad8f0",
+      "quality_peg.py": "0da75620e2bacd9780e3bd7ad8fb1b0f83007b9e5d08ff5f807c236632633eff",
+      "quality_shelf.py": "3cf39127025791b93e5953f95cb4d8bca7066406f282a9ab895f8acb845cd6ff",
+      "quality_stick.py": "8b1e5b848129ed67d608ad55bbcd4e68f98559f3d3b46798913d815a0a840937"
+    },
+    "v3": {
+      "dispatch.py": "b7e2d2c42c519eb3c3b15a3b04a93a1d02108a8202162ac44eb7f15a5b411675",
+      "enabled_overrides.json": "ece83d01627c9c689c2101a03b61635e65cb66fd0a7a89d9699d9666ca9e7f41",
+      "override_bin.py": "95e295eaeb84fdc61333cc895e33b90716a84886e52b4bf56d22fee301f504cf",
+      "override_stickpull.py": "f06bbb10463f612531c3cd78643b18867be9f6b37af13ab7e50327d9e0f2172f",
+      "override_stickpush.py": "8456232ea5c85c0cf708f9461a6ad64e1dd15b3ba03ab9d1cfbe783164028ab0",
+      "policy.py": "a180adc115f4e98c8777017e9ce7c5fe5fa40d449ba5cf44c341062f075869ee",
+      "quality_assembly.py": "4954baaa3b05f34dbdd15205ea5db976a22eb0d97a5fa45acbcca75c6efc032f",
+      "quality_basket.py": "928d31dc136d2ce44da69ccd2732f1ba49bd8fdb5126e5caa38ce3de8a4ad8f0",
+      "quality_basket_clearance.py": "02e4833d1b363d8b9a01700fc73e024905cc6734e01716886208d02e890d672a",
+      "quality_peg.py": "0da75620e2bacd9780e3bd7ad8fb1b0f83007b9e5d08ff5f807c236632633eff",
+      "quality_shelf.py": "3cf39127025791b93e5953f95cb4d8bca7066406f282a9ab895f8acb845cd6ff",
+      "quality_stick.py": "8b1e5b848129ed67d608ad55bbcd4e68f98559f3d3b46798913d815a0a840937",
+      "quality_stick_final.py": "7fa804835636d97c468417e89a8927015f25c15a9871040fc96867cbb28fbf25",
+      "tip_geometry.py": "b1ba04c78b5d6ae7237073f40c1017cfc67d17c87d1ebf04e257696880046e50"
+    }
+  },
+  "evaluator": {
+    "fresh_batch.py": "5f7c29cf6ad7d99c88c664cbe14c87c8df4f289c752e2ff34ca574373a1ea119",
+    "batch_runner.py": "f980db2cc181010a55169ee79d4533f30d671ef106f78a27a4af9d3f45e1c1eb",
+    "summarize.py": "1b80f80869996591cc8134ae6008967f09fb81b2c6f96c1aa2ee336780120a8d",
+    "audit.py": "8a70eb54282901e4a51cf315738c10a5fcec46ec4a8a2ae4a3889856b404e163",
+    "check_unchanged.py": "9617f9c126d2a6206b1952c4a30a74dff7a943a9224cbf4264c3245bd0eb629f",
+    "unchanged-static.json": "99d954368324553a2223209d89400c7e51652d60b3c2d8376ccd18c9593cf5dd",
+    "unchanged-parity.json": "b3812264552e0283922ad60043b2f82c11322574b0a675bb7f173baa7eee25eb"
+  },
+  "development": {
+    "Basketball": "752/752, new64 64/64 vs62 prior, recycled500 500/500 vs491, other188 188/188, honest low-height withdrawal prior to lift and open release",
+    "StickPull": "prior500 494/500 vs493, one paired repair, zero losses, final492 vs491, fresh64 both62, high-x geometric boundary unchanged; stereo tip alignment guarded by physical displacement budget",
+    "unchanged8": "all transitive sources identical, exact96/96 paired full500 dev action/return/score/error parity"
+  }
+}

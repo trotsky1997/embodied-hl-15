@@ -1,0 +1,1993 @@
+{
+  "preflight": {
+    "sha": "1a855c7a452f2e39b6409943c829f27ff07c266c86344ba05e4c3f923f5ddcb2",
+    "previous_frozen": "3eaffe7b93885b045c9523e24ec58dc0e911f4aa0552e8077f53fca1e2a47f94",
+    "cohort_counts": {
+      "dev": 752,
+      "historical_dev": 688,
+      "fresh_dev": 64,
+      "test": 500
+    },
+    "prior_seed_overlap": {
+      "v1dev": {
+        "test": 0,
+        "fresh_dev": 0,
+        "historical_dev": 0
+      },
+      "v1test": {
+        "test": 0,
+        "fresh_dev": 0,
+        "historical_dev": 0
+      },
+      "v2dev": {
+        "test": 0,
+        "fresh_dev": 0,
+        "historical_dev": 24
+      },
+      "v2test": {
+        "test": 0,
+        "fresh_dev": 0,
+        "historical_dev": 100
+      },
+      "v3dev": {
+        "test": 0,
+        "fresh_dev": 0,
+        "historical_dev": 188
+      },
+      "v3test": {
+        "test": 0,
+        "fresh_dev": 0,
+        "historical_dev": 500
+      }
+    },
+    "protocol": "Scoped quality iteration: only Basketball and StickPull new policy modules may change. Reference first policy (v1) and candidate (v3) both all ten tasks x 500 fresh independently seeded starts, prior current policy (v2) on the two changed tasks x 500 paired. For the 8 unchanged tasks current and candidate runtime source and dispatch target identical, validate all transitive imports and dev action byte parity before freeze; current metrics for unchanged tasks explicitly reuse identical candidate rows and label shared actor. 11,000 full native 500-step episodes. Freeze before any new heldout execution. Any-step success primary, final/return/first separate. New test seeds untouched and disjoint ranges from all earlier. Earlier failed heldout is now explicitly development only. Aim 10x reduction vs same-cohort strong reference aggregate failures, paired bootstrap; no guarantee. No environment constraint violation, score hacks, privileged input or changing timeout, thresholds, physics, assets, reward/goal. Stop if physical limits remain or no credible dev improvement."
+  },
+  "freeze_sha256": "35b3261fe0f19f870acef0abdab6f5712de0953d76d9fbf582569dc0c0a9e00e",
+  "equivalence": {
+    "verified_same": {
+      "Assembly": {
+        "target": "quality_assembly",
+        "modules": {
+          "dispatch": "b7e2d2c42c519eb3c3b15a3b04a93a1d02108a8202162ac44eb7f15a5b411675",
+          "policy": "a180adc115f4e98c8777017e9ce7c5fe5fa40d449ba5cf44c341062f075869ee",
+          "quality_assembly": "4954baaa3b05f34dbdd15205ea5db976a22eb0d97a5fa45acbcca75c6efc032f"
+        }
+      },
+      "Disassemble": {
+        "target": "policy",
+        "modules": {
+          "dispatch": "b7e2d2c42c519eb3c3b15a3b04a93a1d02108a8202162ac44eb7f15a5b411675",
+          "policy": "a180adc115f4e98c8777017e9ce7c5fe5fa40d449ba5cf44c341062f075869ee"
+        }
+      },
+      "BinPicking": {
+        "target": "override_bin",
+        "modules": {
+          "dispatch": "b7e2d2c42c519eb3c3b15a3b04a93a1d02108a8202162ac44eb7f15a5b411675",
+          "override_bin": "95e295eaeb84fdc61333cc895e33b90716a84886e52b4bf56d22fee301f504cf",
+          "policy": "a180adc115f4e98c8777017e9ce7c5fe5fa40d449ba5cf44c341062f075869ee"
+        }
+      },
+      "BoxClose": {
+        "target": "policy",
+        "modules": {
+          "dispatch": "b7e2d2c42c519eb3c3b15a3b04a93a1d02108a8202162ac44eb7f15a5b411675",
+          "policy": "a180adc115f4e98c8777017e9ce7c5fe5fa40d449ba5cf44c341062f075869ee"
+        }
+      },
+      "PegInsertSide": {
+        "target": "quality_peg",
+        "modules": {
+          "dispatch": "b7e2d2c42c519eb3c3b15a3b04a93a1d02108a8202162ac44eb7f15a5b411675",
+          "policy": "a180adc115f4e98c8777017e9ce7c5fe5fa40d449ba5cf44c341062f075869ee",
+          "quality_peg": "0da75620e2bacd9780e3bd7ad8fb1b0f83007b9e5d08ff5f807c236632633eff"
+        }
+      },
+      "StickPush": {
+        "target": "override_stickpush",
+        "modules": {
+          "dispatch": "b7e2d2c42c519eb3c3b15a3b04a93a1d02108a8202162ac44eb7f15a5b411675",
+          "override_stickpush": "8456232ea5c85c0cf708f9461a6ad64e1dd15b3ba03ab9d1cfbe783164028ab0",
+          "policy": "a180adc115f4e98c8777017e9ce7c5fe5fa40d449ba5cf44c341062f075869ee"
+        }
+      },
+      "PickPlaceWall": {
+        "target": "policy",
+        "modules": {
+          "dispatch": "b7e2d2c42c519eb3c3b15a3b04a93a1d02108a8202162ac44eb7f15a5b411675",
+          "policy": "a180adc115f4e98c8777017e9ce7c5fe5fa40d449ba5cf44c341062f075869ee"
+        }
+      },
+      "ShelfPlace": {
+        "target": "quality_shelf",
+        "modules": {
+          "dispatch": "b7e2d2c42c519eb3c3b15a3b04a93a1d02108a8202162ac44eb7f15a5b411675",
+          "policy": "a180adc115f4e98c8777017e9ce7c5fe5fa40d449ba5cf44c341062f075869ee",
+          "quality_shelf": "3cf39127025791b93e5953f95cb4d8bca7066406f282a9ab895f8acb845cd6ff"
+        }
+      }
+    },
+    "changed_task_module_closure": {
+      "Basketball": {
+        "prior": {
+          "target": "quality_basket",
+          "modules": {
+            "dispatch": "b7e2d2c42c519eb3c3b15a3b04a93a1d02108a8202162ac44eb7f15a5b411675",
+            "policy": "a180adc115f4e98c8777017e9ce7c5fe5fa40d449ba5cf44c341062f075869ee",
+            "quality_basket": "928d31dc136d2ce44da69ccd2732f1ba49bd8fdb5126e5caa38ce3de8a4ad8f0"
+          }
+        },
+        "candidate": {
+          "target": "quality_basket_clearance",
+          "modules": {
+            "dispatch": "b7e2d2c42c519eb3c3b15a3b04a93a1d02108a8202162ac44eb7f15a5b411675",
+            "policy": "a180adc115f4e98c8777017e9ce7c5fe5fa40d449ba5cf44c341062f075869ee",
+            "quality_basket_clearance": "02e4833d1b363d8b9a01700fc73e024905cc6734e01716886208d02e890d672a"
+          }
+        },
+        "changed": true
+      },
+      "StickPull": {
+        "prior": {
+          "target": "quality_stick",
+          "modules": {
+            "dispatch": "b7e2d2c42c519eb3c3b15a3b04a93a1d02108a8202162ac44eb7f15a5b411675",
+            "override_stickpull": "f06bbb10463f612531c3cd78643b18867be9f6b37af13ab7e50327d9e0f2172f",
+            "policy": "a180adc115f4e98c8777017e9ce7c5fe5fa40d449ba5cf44c341062f075869ee",
+            "quality_stick": "8b1e5b848129ed67d608ad55bbcd4e68f98559f3d3b46798913d815a0a840937"
+          }
+        },
+        "candidate": {
+          "target": "quality_stick_final",
+          "modules": {
+            "dispatch": "b7e2d2c42c519eb3c3b15a3b04a93a1d02108a8202162ac44eb7f15a5b411675",
+            "override_stickpull": "f06bbb10463f612531c3cd78643b18867be9f6b37af13ab7e50327d9e0f2172f",
+            "policy": "a180adc115f4e98c8777017e9ce7c5fe5fa40d449ba5cf44c341062f075869ee",
+            "quality_stick_final": "7fa804835636d97c468417e89a8927015f25c15a9871040fc96867cbb28fbf25",
+            "tip_geometry": "b1ba04c78b5d6ae7237073f40c1017cfc67d17c87d1ebf04e257696880046e50"
+          }
+        },
+        "changed": true
+      }
+    }
+  },
+  "dev_parity": {
+    "n": 96,
+    "tasks": [
+      "Assembly",
+      "Disassemble",
+      "BinPicking",
+      "BoxClose",
+      "PegInsertSide",
+      "StickPush",
+      "PickPlaceWall",
+      "ShelfPlace"
+    ],
+    "seeds": 12,
+    "all_rows_byte_value_identical": true,
+    "file_digests": {
+      "prior": {
+        "manifest.json": "17462e7edf9d554fcc9e94097b1ccd4c3f016fef4f497141034fd0af45f5d908",
+        "summary.json": "a93961997639b209c70b311caebfd89d8c09aa56ffad3f37a38ecf1991d19638",
+        "rows.jsonl": "b4525da34a47a27a9bc814283554863076a0f67922ea69540c4f8e76ed62dd42"
+      },
+      "candidate": {
+        "manifest.json": "51ca74dd653a7a4d892c39a1b55e17228739c013b430c7b43c533adca5950ac4",
+        "summary.json": "6edac18524ca6f5f5b4b7bbc3bb84aa381eb15c94960de4ab65829e472f002db",
+        "rows.jsonl": "b4525da34a47a27a9bc814283554863076a0f67922ea69540c4f8e76ed62dd42"
+      }
+    }
+  },
+  "official_files_sha256": {
+    "v1": {
+      "manifest.json": "aa8659aab6b9d5a37da8a47dc51427cdb47abd1a3296cc71d250e345e66e2515",
+      "summary.json": "5abffd84e83652c52264371faa918190b3277584e321c64b8fdb6bbee3dafb80",
+      "rows.jsonl": "12846b818dfba7fac7a34dc6d5e4ccd0a6d19f653132b0fc8190afb797cea70b"
+    },
+    "v2": {
+      "manifest.json": "6ce042fca2a9bddf06ed1c307d2115ab19bf5c3e2764a78c4a1c4133d7e350b1",
+      "summary.json": "dab7c3a60cb21985e326c4fb42d7b20e43588a144b0e4bcc1d845a80c1aff601",
+      "rows.jsonl": "e0774d34e2b3fe05e4dcd284bf68d8f631ae6c90313fe1262a13b886d281d561"
+    },
+    "v3": {
+      "manifest.json": "ff372279dee167ed91daeafdc85af63a3b688456a0611879c9475416ee8d1125",
+      "summary.json": "7856759661f63937b666548155a7823c2dbc432d3771f572c873215601424e71",
+      "rows.jsonl": "eef2054ab4eff7379bf7183932d9f1c2f5ee82e6acb7c3707b3d4934721c8ac8"
+    }
+  },
+  "scope": {
+    "v1_actual": 5000,
+    "v2_actual": 1000,
+    "v3_actual": 5000,
+    "v2_shared_identical_actor_rows": 4000,
+    "shared_tasks": [
+      "Assembly",
+      "Disassemble",
+      "BinPicking",
+      "BoxClose",
+      "PegInsertSide",
+      "StickPush",
+      "PickPlaceWall",
+      "ShelfPlace"
+    ]
+  },
+  "per_task": {
+    "v1": {
+      "Assembly": {
+        "n": 500,
+        "any_count": 489,
+        "any_wilson95": [
+          0.9610391387886843,
+          0.9876719917300723
+        ],
+        "last_count": 401,
+        "last_wilson95": [
+          0.7648260209304172,
+          0.8345688774308058
+        ],
+        "by200": 0,
+        "median_first": 304,
+        "mean_censored": 314.536,
+        "mean_return": 2064.1470772,
+        "errors": 0
+      },
+      "Disassemble": {
+        "n": 500,
+        "any_count": 500,
+        "any_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "last_count": 500,
+        "last_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "by200": 14,
+        "median_first": 207.0,
+        "mean_censored": 206.656,
+        "mean_return": 3067.1447352,
+        "errors": 0
+      },
+      "Basketball": {
+        "n": 500,
+        "any_count": 496,
+        "any_wilson95": [
+          0.9796129641658953,
+          0.9968846848199377
+        ],
+        "last_count": 0,
+        "last_wilson95": [
+          0,
+          0.007624340461551825
+        ],
+        "by200": 0,
+        "median_first": 274.0,
+        "mean_censored": 275.284,
+        "mean_return": 1063.2762432,
+        "errors": 0
+      },
+      "BinPicking": {
+        "n": 500,
+        "any_count": 500,
+        "any_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "last_count": 500,
+        "last_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "by200": 0,
+        "median_first": 345.0,
+        "mean_censored": 344.282,
+        "mean_return": 1833.8727672,
+        "errors": 0
+      },
+      "BoxClose": {
+        "n": 500,
+        "any_count": 497,
+        "any_wilson95": [
+          0.9825097478959471,
+          0.9979574037280398
+        ],
+        "last_count": 497,
+        "last_wilson95": [
+          0.9825097478959471,
+          0.9979574037280398
+        ],
+        "by200": 0,
+        "median_first": 286,
+        "mean_censored": 287.848,
+        "mean_return": 2498.0765006,
+        "errors": 3
+      },
+      "PegInsertSide": {
+        "n": 500,
+        "any_count": 487,
+        "any_wilson95": [
+          0.9560285091657764,
+          0.9847436160766726
+        ],
+        "last_count": 487,
+        "last_wilson95": [
+          0.9560285091657764,
+          0.9847436160766726
+        ],
+        "by200": 0,
+        "median_first": 292,
+        "mean_censored": 298.408,
+        "mean_return": 2324.623996,
+        "errors": 0
+      },
+      "StickPush": {
+        "n": 500,
+        "any_count": 500,
+        "any_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "last_count": 500,
+        "last_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "by200": 0,
+        "median_first": 340.0,
+        "mean_censored": 340.428,
+        "mean_return": 2167.7737164,
+        "errors": 0
+      },
+      "StickPull": {
+        "n": 500,
+        "any_count": 465,
+        "any_wilson95": [
+          0.904202810148084,
+          0.9492402570549815
+        ],
+        "last_count": 463,
+        "last_wilson95": [
+          0.8996652466777704,
+          0.9458388152489876
+        ],
+        "by200": 0,
+        "median_first": 402,
+        "mean_censored": 411.52,
+        "mean_return": 575.8147928,
+        "errors": 0
+      },
+      "PickPlaceWall": {
+        "n": 500,
+        "any_count": 500,
+        "any_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "last_count": 500,
+        "last_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "by200": 0,
+        "median_first": 307.0,
+        "mean_censored": 305.96,
+        "mean_return": 2366.4221022,
+        "errors": 0
+      },
+      "ShelfPlace": {
+        "n": 500,
+        "any_count": 483,
+        "any_wilson95": [
+          0.9462286344983661,
+          0.9786654801914676
+        ],
+        "last_count": 462,
+        "last_wilson95": [
+          0.8974035863260325,
+          0.9441309729625719
+        ],
+        "by200": 0,
+        "median_first": 300,
+        "mean_censored": 313.598,
+        "mean_return": 1858.4022974,
+        "errors": 0
+      }
+    },
+    "v2": {
+      "Assembly": {
+        "n": 500,
+        "any_count": 500,
+        "any_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "last_count": 500,
+        "last_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "by200": 0,
+        "median_first": 313.0,
+        "mean_censored": 313.362,
+        "mean_return": 2455.6602794,
+        "errors": 0
+      },
+      "Disassemble": {
+        "n": 500,
+        "any_count": 500,
+        "any_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "last_count": 500,
+        "last_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "by200": 14,
+        "median_first": 207.0,
+        "mean_censored": 206.656,
+        "mean_return": 3067.1447352,
+        "errors": 0
+      },
+      "Basketball": {
+        "n": 500,
+        "any_count": 498,
+        "any_wilson95": [
+          0.9855342847848235,
+          0.9989023694773173
+        ],
+        "last_count": 1,
+        "last_wilson95": [
+          0.0003531363945592893,
+          0.01124070670514633
+        ],
+        "by200": 342,
+        "median_first": 197.0,
+        "mean_censored": 198.168,
+        "mean_return": 850.209828,
+        "errors": 0
+      },
+      "BinPicking": {
+        "n": 500,
+        "any_count": 500,
+        "any_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "last_count": 500,
+        "last_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "by200": 0,
+        "median_first": 345.0,
+        "mean_censored": 344.282,
+        "mean_return": 1833.8727672,
+        "errors": 0
+      },
+      "BoxClose": {
+        "n": 500,
+        "any_count": 500,
+        "any_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "last_count": 500,
+        "last_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "by200": 0,
+        "median_first": 286.0,
+        "mean_censored": 286.574,
+        "mean_return": 2512.4544034,
+        "errors": 0
+      },
+      "PegInsertSide": {
+        "n": 500,
+        "any_count": 500,
+        "any_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "last_count": 500,
+        "last_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "by200": 500,
+        "median_first": 136.0,
+        "mean_censored": 136.816,
+        "mean_return": 3839.985114,
+        "errors": 0
+      },
+      "StickPush": {
+        "n": 500,
+        "any_count": 500,
+        "any_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "last_count": 500,
+        "last_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "by200": 0,
+        "median_first": 340.0,
+        "mean_censored": 340.428,
+        "mean_return": 2167.7737164,
+        "errors": 0
+      },
+      "StickPull": {
+        "n": 500,
+        "any_count": 493,
+        "any_wilson95": [
+          0.9713869308622153,
+          0.9932022102091563
+        ],
+        "last_count": 487,
+        "last_wilson95": [
+          0.9560285091657764,
+          0.9847436160766726
+        ],
+        "by200": 0,
+        "median_first": 284,
+        "mean_censored": 288.264,
+        "mean_return": 2101.6471658,
+        "errors": 0
+      },
+      "PickPlaceWall": {
+        "n": 500,
+        "any_count": 500,
+        "any_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "last_count": 500,
+        "last_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "by200": 0,
+        "median_first": 307.0,
+        "mean_censored": 305.96,
+        "mean_return": 2366.4221022,
+        "errors": 0
+      },
+      "ShelfPlace": {
+        "n": 500,
+        "any_count": 500,
+        "any_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "last_count": 500,
+        "last_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "by200": 0,
+        "median_first": 238.0,
+        "mean_censored": 237.946,
+        "mean_return": 2364.8297356,
+        "errors": 0
+      }
+    },
+    "v3": {
+      "Assembly": {
+        "n": 500,
+        "any_count": 500,
+        "any_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "last_count": 500,
+        "last_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "by200": 0,
+        "median_first": 313.0,
+        "mean_censored": 313.362,
+        "mean_return": 2455.6602794,
+        "errors": 0
+      },
+      "Disassemble": {
+        "n": 500,
+        "any_count": 500,
+        "any_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "last_count": 500,
+        "last_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "by200": 14,
+        "median_first": 207.0,
+        "mean_censored": 206.656,
+        "mean_return": 3067.1447352,
+        "errors": 0
+      },
+      "Basketball": {
+        "n": 500,
+        "any_count": 500,
+        "any_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "last_count": 0,
+        "last_wilson95": [
+          0,
+          0.007624340461551825
+        ],
+        "by200": 294,
+        "median_first": 199.0,
+        "mean_censored": 203.262,
+        "mean_return": 833.7265748,
+        "errors": 0
+      },
+      "BinPicking": {
+        "n": 500,
+        "any_count": 500,
+        "any_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "last_count": 500,
+        "last_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "by200": 0,
+        "median_first": 345.0,
+        "mean_censored": 344.282,
+        "mean_return": 1833.8727672,
+        "errors": 0
+      },
+      "BoxClose": {
+        "n": 500,
+        "any_count": 500,
+        "any_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "last_count": 500,
+        "last_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "by200": 0,
+        "median_first": 286.0,
+        "mean_censored": 286.574,
+        "mean_return": 2512.4544034,
+        "errors": 0
+      },
+      "PegInsertSide": {
+        "n": 500,
+        "any_count": 500,
+        "any_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "last_count": 500,
+        "last_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "by200": 500,
+        "median_first": 136.0,
+        "mean_censored": 136.816,
+        "mean_return": 3839.985114,
+        "errors": 0
+      },
+      "StickPush": {
+        "n": 500,
+        "any_count": 500,
+        "any_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "last_count": 500,
+        "last_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "by200": 0,
+        "median_first": 340.0,
+        "mean_censored": 340.428,
+        "mean_return": 2167.7737164,
+        "errors": 0
+      },
+      "StickPull": {
+        "n": 500,
+        "any_count": 494,
+        "any_wilson95": [
+          0.9740696388835532,
+          0.9944890048259722
+        ],
+        "last_count": 488,
+        "last_wilson95": [
+          0.9585229425360998,
+          0.9862186853445029
+        ],
+        "by200": 0,
+        "median_first": 284.0,
+        "mean_censored": 287.872,
+        "mean_return": 2101.3937448,
+        "errors": 0
+      },
+      "PickPlaceWall": {
+        "n": 500,
+        "any_count": 500,
+        "any_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "last_count": 500,
+        "last_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "by200": 0,
+        "median_first": 307.0,
+        "mean_censored": 305.96,
+        "mean_return": 2366.4221022,
+        "errors": 0
+      },
+      "ShelfPlace": {
+        "n": 500,
+        "any_count": 500,
+        "any_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "last_count": 500,
+        "last_wilson95": [
+          0.9923756595384482,
+          1
+        ],
+        "by200": 0,
+        "median_first": 238.0,
+        "mean_censored": 237.946,
+        "mean_return": 2364.8297356,
+        "errors": 0
+      }
+    }
+  },
+  "aggregate": {
+    "v1": {
+      "n": 5000,
+      "any_count": 4917,
+      "any_wilson95": [
+        0.97946939504514,
+        0.986588390714379
+      ],
+      "last_count": 4310,
+      "last_wilson95": [
+        0.852161757932552,
+        0.8712824258592267
+      ],
+      "by200": 14,
+      "median_first": 300,
+      "mean_censored": 309.852,
+      "mean_return": 1981.95542282,
+      "errors": 3
+    },
+    "v2": {
+      "n": 5000,
+      "any_count": 4991,
+      "any_wilson95": [
+        0.9965823552896264,
+        0.9990527064923188
+      ],
+      "last_count": 4488,
+      "last_wilson95": [
+        0.8888890546428597,
+        0.9057004687704308
+      ],
+      "by200": 856,
+      "median_first": 285,
+      "mean_censored": 265.8456,
+      "mean_return": 2355.99998472,
+      "errors": 0
+    },
+    "v3": {
+      "n": 5000,
+      "any_count": 4994,
+      "any_wilson95": [
+        0.9973842237073702,
+        0.9994499168322408
+      ],
+      "last_count": 4488,
+      "last_wilson95": [
+        0.8888890546428597,
+        0.9057004687704308
+      ],
+      "by200": 808,
+      "median_first": 285.0,
+      "mean_censored": 266.3158,
+      "mean_return": 2354.3263173,
+      "errors": 0
+    }
+  },
+  "comparisons": {
+    "v1": {
+      "any": {
+        "aggregate": {
+          "n": 5000,
+          "baseline_fail": 83,
+          "candidate_fail": 6,
+          "win": 78,
+          "loss": 1,
+          "ties": 4921,
+          "delta_pp": 1.54,
+          "delta95_pp": [
+            1.22,
+            1.8800000000000001
+          ],
+          "failure_reduction_ratio": 13.833333333333334,
+          "failure_reduction_ratio_bootstrap95": [
+            7.6,
+            44.0
+          ],
+          "ratio_bootstrap_undefined_fraction": 0.0,
+          "target10_sample": true,
+          "target10_bootstrap_lower95": false,
+          "candidate_zero_failure_one_sided95_upper_per_task": null,
+          "exact_mcnemar2s_per_task": null,
+          "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+        },
+        "changed_tasks_only": {
+          "n": 1000,
+          "baseline_fail": 39,
+          "candidate_fail": 6,
+          "win": 34,
+          "loss": 1,
+          "ties": 965,
+          "delta_pp": 3.3000000000000003,
+          "delta95_pp": [
+            2.1999999999999997,
+            4.5
+          ],
+          "failure_reduction_ratio": 6.5,
+          "failure_reduction_ratio_bootstrap95": [
+            3.5555555555555554,
+            20.5
+          ],
+          "ratio_bootstrap_undefined_fraction": 0.0,
+          "target10_sample": false,
+          "target10_bootstrap_lower95": false,
+          "candidate_zero_failure_one_sided95_upper_per_task": null,
+          "exact_mcnemar2s_per_task": null,
+          "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+        },
+        "per_task": {
+          "Assembly": {
+            "n": 500,
+            "baseline_fail": 11,
+            "candidate_fail": 0,
+            "win": 11,
+            "loss": 0,
+            "ties": 489,
+            "delta_pp": 2.1999999999999997,
+            "delta95_pp": [
+              1.0,
+              3.5999999999999996
+            ],
+            "failure_reduction_ratio": null,
+            "failure_reduction_ratio_bootstrap95": [
+              null,
+              null
+            ],
+            "ratio_bootstrap_undefined_fraction": 0.0,
+            "target10_sample": true,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": 0.005973551516349596,
+            "exact_mcnemar2s_per_task": 0.0009765625,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "Disassemble": {
+            "n": 500,
+            "baseline_fail": 0,
+            "candidate_fail": 0,
+            "win": 0,
+            "loss": 0,
+            "ties": 500,
+            "delta_pp": 0.0,
+            "delta95_pp": [
+              0.0,
+              0.0
+            ],
+            "failure_reduction_ratio": null,
+            "failure_reduction_ratio_bootstrap95": [
+              null,
+              null
+            ],
+            "ratio_bootstrap_undefined_fraction": 1.0,
+            "target10_sample": false,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": 0.005973551516349596,
+            "exact_mcnemar2s_per_task": 1.0,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "Basketball": {
+            "n": 500,
+            "baseline_fail": 4,
+            "candidate_fail": 0,
+            "win": 4,
+            "loss": 0,
+            "ties": 496,
+            "delta_pp": 0.8,
+            "delta95_pp": [
+              0.2,
+              1.6
+            ],
+            "failure_reduction_ratio": null,
+            "failure_reduction_ratio_bootstrap95": [
+              null,
+              null
+            ],
+            "ratio_bootstrap_undefined_fraction": 0.0196,
+            "target10_sample": true,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": 0.005973551516349596,
+            "exact_mcnemar2s_per_task": 0.125,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "BinPicking": {
+            "n": 500,
+            "baseline_fail": 0,
+            "candidate_fail": 0,
+            "win": 0,
+            "loss": 0,
+            "ties": 500,
+            "delta_pp": 0.0,
+            "delta95_pp": [
+              0.0,
+              0.0
+            ],
+            "failure_reduction_ratio": null,
+            "failure_reduction_ratio_bootstrap95": [
+              null,
+              null
+            ],
+            "ratio_bootstrap_undefined_fraction": 1.0,
+            "target10_sample": false,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": 0.005973551516349596,
+            "exact_mcnemar2s_per_task": 1.0,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "BoxClose": {
+            "n": 500,
+            "baseline_fail": 3,
+            "candidate_fail": 0,
+            "win": 3,
+            "loss": 0,
+            "ties": 497,
+            "delta_pp": 0.6,
+            "delta95_pp": [
+              0.0,
+              1.4000000000000001
+            ],
+            "failure_reduction_ratio": null,
+            "failure_reduction_ratio_bootstrap95": [
+              null,
+              null
+            ],
+            "ratio_bootstrap_undefined_fraction": 0.05,
+            "target10_sample": true,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": 0.005973551516349596,
+            "exact_mcnemar2s_per_task": 0.25,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "PegInsertSide": {
+            "n": 500,
+            "baseline_fail": 13,
+            "candidate_fail": 0,
+            "win": 13,
+            "loss": 0,
+            "ties": 487,
+            "delta_pp": 2.6,
+            "delta95_pp": [
+              1.4000000000000001,
+              4.0
+            ],
+            "failure_reduction_ratio": null,
+            "failure_reduction_ratio_bootstrap95": [
+              null,
+              null
+            ],
+            "ratio_bootstrap_undefined_fraction": 0.0,
+            "target10_sample": true,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": 0.005973551516349596,
+            "exact_mcnemar2s_per_task": 0.000244140625,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "StickPush": {
+            "n": 500,
+            "baseline_fail": 0,
+            "candidate_fail": 0,
+            "win": 0,
+            "loss": 0,
+            "ties": 500,
+            "delta_pp": 0.0,
+            "delta95_pp": [
+              0.0,
+              0.0
+            ],
+            "failure_reduction_ratio": null,
+            "failure_reduction_ratio_bootstrap95": [
+              null,
+              null
+            ],
+            "ratio_bootstrap_undefined_fraction": 1.0,
+            "target10_sample": false,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": 0.005973551516349596,
+            "exact_mcnemar2s_per_task": 1.0,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "StickPull": {
+            "n": 500,
+            "baseline_fail": 35,
+            "candidate_fail": 6,
+            "win": 30,
+            "loss": 1,
+            "ties": 469,
+            "delta_pp": 5.800000000000001,
+            "delta95_pp": [
+              3.8,
+              8.0
+            ],
+            "failure_reduction_ratio": 5.833333333333333,
+            "failure_reduction_ratio_bootstrap95": [
+              3.1538461538461537,
+              18.0
+            ],
+            "ratio_bootstrap_undefined_fraction": 0.0,
+            "target10_sample": false,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": null,
+            "exact_mcnemar2s_per_task": 2.9802322387695312e-08,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "PickPlaceWall": {
+            "n": 500,
+            "baseline_fail": 0,
+            "candidate_fail": 0,
+            "win": 0,
+            "loss": 0,
+            "ties": 500,
+            "delta_pp": 0.0,
+            "delta95_pp": [
+              0.0,
+              0.0
+            ],
+            "failure_reduction_ratio": null,
+            "failure_reduction_ratio_bootstrap95": [
+              null,
+              null
+            ],
+            "ratio_bootstrap_undefined_fraction": 1.0,
+            "target10_sample": false,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": 0.005973551516349596,
+            "exact_mcnemar2s_per_task": 1.0,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "ShelfPlace": {
+            "n": 500,
+            "baseline_fail": 17,
+            "candidate_fail": 0,
+            "win": 17,
+            "loss": 0,
+            "ties": 483,
+            "delta_pp": 3.4000000000000004,
+            "delta95_pp": [
+              1.7999999999999998,
+              5.0
+            ],
+            "failure_reduction_ratio": null,
+            "failure_reduction_ratio_bootstrap95": [
+              null,
+              null
+            ],
+            "ratio_bootstrap_undefined_fraction": 0.0,
+            "target10_sample": true,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": 0.005973551516349596,
+            "exact_mcnemar2s_per_task": 1.52587890625e-05,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          }
+        }
+      },
+      "last": {
+        "aggregate": {
+          "n": 5000,
+          "baseline_fail": 690,
+          "candidate_fail": 512,
+          "win": 182,
+          "loss": 4,
+          "ties": 4814,
+          "delta_pp": 3.56,
+          "delta95_pp": [
+            3.08,
+            4.040000000000001
+          ],
+          "failure_reduction_ratio": 1.34765625,
+          "failure_reduction_ratio_bootstrap95": [
+            1.300387596899225,
+            1.3953488372093024
+          ],
+          "ratio_bootstrap_undefined_fraction": 0.0,
+          "target10_sample": false,
+          "target10_bootstrap_lower95": false,
+          "candidate_zero_failure_one_sided95_upper_per_task": null,
+          "exact_mcnemar2s_per_task": null,
+          "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+        },
+        "changed_tasks_only": {
+          "n": 1000,
+          "baseline_fail": 537,
+          "candidate_fail": 512,
+          "win": 29,
+          "loss": 4,
+          "ties": 967,
+          "delta_pp": 2.5,
+          "delta95_pp": [
+            1.4000000000000001,
+            3.5999999999999996
+          ],
+          "failure_reduction_ratio": 1.048828125,
+          "failure_reduction_ratio_bootstrap95": [
+            1.0275049115913557,
+            1.0708661417322836
+          ],
+          "ratio_bootstrap_undefined_fraction": 0.0,
+          "target10_sample": false,
+          "target10_bootstrap_lower95": false,
+          "candidate_zero_failure_one_sided95_upper_per_task": null,
+          "exact_mcnemar2s_per_task": null,
+          "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+        },
+        "per_task": {
+          "Assembly": {
+            "n": 500,
+            "baseline_fail": 99,
+            "candidate_fail": 0,
+            "win": 99,
+            "loss": 0,
+            "ties": 401,
+            "delta_pp": 19.8,
+            "delta95_pp": [
+              16.400000000000002,
+              23.400000000000002
+            ],
+            "failure_reduction_ratio": null,
+            "failure_reduction_ratio_bootstrap95": [
+              null,
+              null
+            ],
+            "ratio_bootstrap_undefined_fraction": 0.0,
+            "target10_sample": true,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": 0.005973551516349596,
+            "exact_mcnemar2s_per_task": 3.1554436208840472e-30,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "Disassemble": {
+            "n": 500,
+            "baseline_fail": 0,
+            "candidate_fail": 0,
+            "win": 0,
+            "loss": 0,
+            "ties": 500,
+            "delta_pp": 0.0,
+            "delta95_pp": [
+              0.0,
+              0.0
+            ],
+            "failure_reduction_ratio": null,
+            "failure_reduction_ratio_bootstrap95": [
+              null,
+              null
+            ],
+            "ratio_bootstrap_undefined_fraction": 1.0,
+            "target10_sample": false,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": 0.005973551516349596,
+            "exact_mcnemar2s_per_task": 1.0,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "Basketball": {
+            "n": 500,
+            "baseline_fail": 500,
+            "candidate_fail": 500,
+            "win": 0,
+            "loss": 0,
+            "ties": 500,
+            "delta_pp": 0.0,
+            "delta95_pp": [
+              0.0,
+              0.0
+            ],
+            "failure_reduction_ratio": 1.0,
+            "failure_reduction_ratio_bootstrap95": [
+              1.0,
+              1.0
+            ],
+            "ratio_bootstrap_undefined_fraction": 0.0,
+            "target10_sample": false,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": null,
+            "exact_mcnemar2s_per_task": 1.0,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "BinPicking": {
+            "n": 500,
+            "baseline_fail": 0,
+            "candidate_fail": 0,
+            "win": 0,
+            "loss": 0,
+            "ties": 500,
+            "delta_pp": 0.0,
+            "delta95_pp": [
+              0.0,
+              0.0
+            ],
+            "failure_reduction_ratio": null,
+            "failure_reduction_ratio_bootstrap95": [
+              null,
+              null
+            ],
+            "ratio_bootstrap_undefined_fraction": 1.0,
+            "target10_sample": false,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": 0.005973551516349596,
+            "exact_mcnemar2s_per_task": 1.0,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "BoxClose": {
+            "n": 500,
+            "baseline_fail": 3,
+            "candidate_fail": 0,
+            "win": 3,
+            "loss": 0,
+            "ties": 497,
+            "delta_pp": 0.6,
+            "delta95_pp": [
+              0.0,
+              1.4000000000000001
+            ],
+            "failure_reduction_ratio": null,
+            "failure_reduction_ratio_bootstrap95": [
+              null,
+              null
+            ],
+            "ratio_bootstrap_undefined_fraction": 0.0484,
+            "target10_sample": true,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": 0.005973551516349596,
+            "exact_mcnemar2s_per_task": 0.25,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "PegInsertSide": {
+            "n": 500,
+            "baseline_fail": 13,
+            "candidate_fail": 0,
+            "win": 13,
+            "loss": 0,
+            "ties": 487,
+            "delta_pp": 2.6,
+            "delta95_pp": [
+              1.4000000000000001,
+              4.0
+            ],
+            "failure_reduction_ratio": null,
+            "failure_reduction_ratio_bootstrap95": [
+              null,
+              null
+            ],
+            "ratio_bootstrap_undefined_fraction": 0.0,
+            "target10_sample": true,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": 0.005973551516349596,
+            "exact_mcnemar2s_per_task": 0.000244140625,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "StickPush": {
+            "n": 500,
+            "baseline_fail": 0,
+            "candidate_fail": 0,
+            "win": 0,
+            "loss": 0,
+            "ties": 500,
+            "delta_pp": 0.0,
+            "delta95_pp": [
+              0.0,
+              0.0
+            ],
+            "failure_reduction_ratio": null,
+            "failure_reduction_ratio_bootstrap95": [
+              null,
+              null
+            ],
+            "ratio_bootstrap_undefined_fraction": 1.0,
+            "target10_sample": false,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": 0.005973551516349596,
+            "exact_mcnemar2s_per_task": 1.0,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "StickPull": {
+            "n": 500,
+            "baseline_fail": 37,
+            "candidate_fail": 12,
+            "win": 29,
+            "loss": 4,
+            "ties": 467,
+            "delta_pp": 5.0,
+            "delta95_pp": [
+              3.0,
+              7.199999999999999
+            ],
+            "failure_reduction_ratio": 3.0833333333333335,
+            "failure_reduction_ratio_bootstrap95": [
+              1.9333333333333333,
+              6.166666666666667
+            ],
+            "ratio_bootstrap_undefined_fraction": 0.0,
+            "target10_sample": false,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": null,
+            "exact_mcnemar2s_per_task": 1.0928604751825333e-05,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "PickPlaceWall": {
+            "n": 500,
+            "baseline_fail": 0,
+            "candidate_fail": 0,
+            "win": 0,
+            "loss": 0,
+            "ties": 500,
+            "delta_pp": 0.0,
+            "delta95_pp": [
+              0.0,
+              0.0
+            ],
+            "failure_reduction_ratio": null,
+            "failure_reduction_ratio_bootstrap95": [
+              null,
+              null
+            ],
+            "ratio_bootstrap_undefined_fraction": 1.0,
+            "target10_sample": false,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": 0.005973551516349596,
+            "exact_mcnemar2s_per_task": 1.0,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "ShelfPlace": {
+            "n": 500,
+            "baseline_fail": 38,
+            "candidate_fail": 0,
+            "win": 38,
+            "loss": 0,
+            "ties": 462,
+            "delta_pp": 7.6,
+            "delta95_pp": [
+              5.4,
+              10.0
+            ],
+            "failure_reduction_ratio": null,
+            "failure_reduction_ratio_bootstrap95": [
+              null,
+              null
+            ],
+            "ratio_bootstrap_undefined_fraction": 0.0,
+            "target10_sample": true,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": 0.005973551516349596,
+            "exact_mcnemar2s_per_task": 7.275957614183426e-12,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          }
+        }
+      }
+    },
+    "v2": {
+      "any": {
+        "aggregate": {
+          "n": 5000,
+          "baseline_fail": 9,
+          "candidate_fail": 6,
+          "win": 3,
+          "loss": 0,
+          "ties": 4997,
+          "delta_pp": 0.06,
+          "delta95_pp": [
+            0.0,
+            0.13999999999999999
+          ],
+          "failure_reduction_ratio": 1.5,
+          "failure_reduction_ratio_bootstrap95": [
+            1.0,
+            3.0
+          ],
+          "ratio_bootstrap_undefined_fraction": 0.0002,
+          "target10_sample": false,
+          "target10_bootstrap_lower95": false,
+          "candidate_zero_failure_one_sided95_upper_per_task": null,
+          "exact_mcnemar2s_per_task": null,
+          "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+        },
+        "changed_tasks_only": {
+          "n": 1000,
+          "baseline_fail": 9,
+          "candidate_fail": 6,
+          "win": 3,
+          "loss": 0,
+          "ties": 997,
+          "delta_pp": 0.3,
+          "delta95_pp": [
+            0.0,
+            0.7000000000000001
+          ],
+          "failure_reduction_ratio": 1.5,
+          "failure_reduction_ratio_bootstrap95": [
+            1.0,
+            3.0
+          ],
+          "ratio_bootstrap_undefined_fraction": 0.0001,
+          "target10_sample": false,
+          "target10_bootstrap_lower95": false,
+          "candidate_zero_failure_one_sided95_upper_per_task": null,
+          "exact_mcnemar2s_per_task": null,
+          "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+        },
+        "per_task": {
+          "Assembly": {
+            "n": 500,
+            "baseline_fail": 0,
+            "candidate_fail": 0,
+            "win": 0,
+            "loss": 0,
+            "ties": 500,
+            "delta_pp": 0.0,
+            "delta95_pp": [
+              0.0,
+              0.0
+            ],
+            "failure_reduction_ratio": null,
+            "failure_reduction_ratio_bootstrap95": [
+              null,
+              null
+            ],
+            "ratio_bootstrap_undefined_fraction": 1.0,
+            "target10_sample": false,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": 0.005973551516349596,
+            "exact_mcnemar2s_per_task": 1.0,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "Disassemble": {
+            "n": 500,
+            "baseline_fail": 0,
+            "candidate_fail": 0,
+            "win": 0,
+            "loss": 0,
+            "ties": 500,
+            "delta_pp": 0.0,
+            "delta95_pp": [
+              0.0,
+              0.0
+            ],
+            "failure_reduction_ratio": null,
+            "failure_reduction_ratio_bootstrap95": [
+              null,
+              null
+            ],
+            "ratio_bootstrap_undefined_fraction": 1.0,
+            "target10_sample": false,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": 0.005973551516349596,
+            "exact_mcnemar2s_per_task": 1.0,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "Basketball": {
+            "n": 500,
+            "baseline_fail": 2,
+            "candidate_fail": 0,
+            "win": 2,
+            "loss": 0,
+            "ties": 498,
+            "delta_pp": 0.4,
+            "delta95_pp": [
+              0.0,
+              1.0
+            ],
+            "failure_reduction_ratio": null,
+            "failure_reduction_ratio_bootstrap95": [
+              null,
+              null
+            ],
+            "ratio_bootstrap_undefined_fraction": 0.1361,
+            "target10_sample": true,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": 0.005973551516349596,
+            "exact_mcnemar2s_per_task": 0.5,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "BinPicking": {
+            "n": 500,
+            "baseline_fail": 0,
+            "candidate_fail": 0,
+            "win": 0,
+            "loss": 0,
+            "ties": 500,
+            "delta_pp": 0.0,
+            "delta95_pp": [
+              0.0,
+              0.0
+            ],
+            "failure_reduction_ratio": null,
+            "failure_reduction_ratio_bootstrap95": [
+              null,
+              null
+            ],
+            "ratio_bootstrap_undefined_fraction": 1.0,
+            "target10_sample": false,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": 0.005973551516349596,
+            "exact_mcnemar2s_per_task": 1.0,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "BoxClose": {
+            "n": 500,
+            "baseline_fail": 0,
+            "candidate_fail": 0,
+            "win": 0,
+            "loss": 0,
+            "ties": 500,
+            "delta_pp": 0.0,
+            "delta95_pp": [
+              0.0,
+              0.0
+            ],
+            "failure_reduction_ratio": null,
+            "failure_reduction_ratio_bootstrap95": [
+              null,
+              null
+            ],
+            "ratio_bootstrap_undefined_fraction": 1.0,
+            "target10_sample": false,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": 0.005973551516349596,
+            "exact_mcnemar2s_per_task": 1.0,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "PegInsertSide": {
+            "n": 500,
+            "baseline_fail": 0,
+            "candidate_fail": 0,
+            "win": 0,
+            "loss": 0,
+            "ties": 500,
+            "delta_pp": 0.0,
+            "delta95_pp": [
+              0.0,
+              0.0
+            ],
+            "failure_reduction_ratio": null,
+            "failure_reduction_ratio_bootstrap95": [
+              null,
+              null
+            ],
+            "ratio_bootstrap_undefined_fraction": 1.0,
+            "target10_sample": false,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": 0.005973551516349596,
+            "exact_mcnemar2s_per_task": 1.0,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "StickPush": {
+            "n": 500,
+            "baseline_fail": 0,
+            "candidate_fail": 0,
+            "win": 0,
+            "loss": 0,
+            "ties": 500,
+            "delta_pp": 0.0,
+            "delta95_pp": [
+              0.0,
+              0.0
+            ],
+            "failure_reduction_ratio": null,
+            "failure_reduction_ratio_bootstrap95": [
+              null,
+              null
+            ],
+            "ratio_bootstrap_undefined_fraction": 1.0,
+            "target10_sample": false,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": 0.005973551516349596,
+            "exact_mcnemar2s_per_task": 1.0,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "StickPull": {
+            "n": 500,
+            "baseline_fail": 7,
+            "candidate_fail": 6,
+            "win": 1,
+            "loss": 0,
+            "ties": 499,
+            "delta_pp": 0.2,
+            "delta95_pp": [
+              0.0,
+              0.6
+            ],
+            "failure_reduction_ratio": 1.1666666666666667,
+            "failure_reduction_ratio_bootstrap95": [
+              1.0,
+              2.0
+            ],
+            "ratio_bootstrap_undefined_fraction": 0.0011,
+            "target10_sample": false,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": null,
+            "exact_mcnemar2s_per_task": 1.0,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "PickPlaceWall": {
+            "n": 500,
+            "baseline_fail": 0,
+            "candidate_fail": 0,
+            "win": 0,
+            "loss": 0,
+            "ties": 500,
+            "delta_pp": 0.0,
+            "delta95_pp": [
+              0.0,
+              0.0
+            ],
+            "failure_reduction_ratio": null,
+            "failure_reduction_ratio_bootstrap95": [
+              null,
+              null
+            ],
+            "ratio_bootstrap_undefined_fraction": 1.0,
+            "target10_sample": false,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": 0.005973551516349596,
+            "exact_mcnemar2s_per_task": 1.0,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "ShelfPlace": {
+            "n": 500,
+            "baseline_fail": 0,
+            "candidate_fail": 0,
+            "win": 0,
+            "loss": 0,
+            "ties": 500,
+            "delta_pp": 0.0,
+            "delta95_pp": [
+              0.0,
+              0.0
+            ],
+            "failure_reduction_ratio": null,
+            "failure_reduction_ratio_bootstrap95": [
+              null,
+              null
+            ],
+            "ratio_bootstrap_undefined_fraction": 1.0,
+            "target10_sample": false,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": 0.005973551516349596,
+            "exact_mcnemar2s_per_task": 1.0,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          }
+        }
+      },
+      "last": {
+        "aggregate": {
+          "n": 5000,
+          "baseline_fail": 512,
+          "candidate_fail": 512,
+          "win": 1,
+          "loss": 1,
+          "ties": 4998,
+          "delta_pp": 0.0,
+          "delta95_pp": [
+            -0.060000000000000005,
+            0.060000000000000005
+          ],
+          "failure_reduction_ratio": 1.0,
+          "failure_reduction_ratio_bootstrap95": [
+            0.994140625,
+            1.0058479532163742
+          ],
+          "ratio_bootstrap_undefined_fraction": 0.0,
+          "target10_sample": false,
+          "target10_bootstrap_lower95": false,
+          "candidate_zero_failure_one_sided95_upper_per_task": null,
+          "exact_mcnemar2s_per_task": null,
+          "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+        },
+        "changed_tasks_only": {
+          "n": 1000,
+          "baseline_fail": 512,
+          "candidate_fail": 512,
+          "win": 1,
+          "loss": 1,
+          "ties": 998,
+          "delta_pp": 0.0,
+          "delta95_pp": [
+            -0.3,
+            0.3
+          ],
+          "failure_reduction_ratio": 1.0,
+          "failure_reduction_ratio_bootstrap95": [
+            0.994140625,
+            1.005859375
+          ],
+          "ratio_bootstrap_undefined_fraction": 0.0,
+          "target10_sample": false,
+          "target10_bootstrap_lower95": false,
+          "candidate_zero_failure_one_sided95_upper_per_task": null,
+          "exact_mcnemar2s_per_task": null,
+          "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+        },
+        "per_task": {
+          "Assembly": {
+            "n": 500,
+            "baseline_fail": 0,
+            "candidate_fail": 0,
+            "win": 0,
+            "loss": 0,
+            "ties": 500,
+            "delta_pp": 0.0,
+            "delta95_pp": [
+              0.0,
+              0.0
+            ],
+            "failure_reduction_ratio": null,
+            "failure_reduction_ratio_bootstrap95": [
+              null,
+              null
+            ],
+            "ratio_bootstrap_undefined_fraction": 1.0,
+            "target10_sample": false,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": 0.005973551516349596,
+            "exact_mcnemar2s_per_task": 1.0,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "Disassemble": {
+            "n": 500,
+            "baseline_fail": 0,
+            "candidate_fail": 0,
+            "win": 0,
+            "loss": 0,
+            "ties": 500,
+            "delta_pp": 0.0,
+            "delta95_pp": [
+              0.0,
+              0.0
+            ],
+            "failure_reduction_ratio": null,
+            "failure_reduction_ratio_bootstrap95": [
+              null,
+              null
+            ],
+            "ratio_bootstrap_undefined_fraction": 1.0,
+            "target10_sample": false,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": 0.005973551516349596,
+            "exact_mcnemar2s_per_task": 1.0,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "Basketball": {
+            "n": 500,
+            "baseline_fail": 499,
+            "candidate_fail": 500,
+            "win": 0,
+            "loss": 1,
+            "ties": 499,
+            "delta_pp": -0.2,
+            "delta95_pp": [
+              -0.6,
+              0.0
+            ],
+            "failure_reduction_ratio": 0.998,
+            "failure_reduction_ratio_bootstrap95": [
+              0.994,
+              1.0
+            ],
+            "ratio_bootstrap_undefined_fraction": 0.0,
+            "target10_sample": false,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": null,
+            "exact_mcnemar2s_per_task": 1.0,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "BinPicking": {
+            "n": 500,
+            "baseline_fail": 0,
+            "candidate_fail": 0,
+            "win": 0,
+            "loss": 0,
+            "ties": 500,
+            "delta_pp": 0.0,
+            "delta95_pp": [
+              0.0,
+              0.0
+            ],
+            "failure_reduction_ratio": null,
+            "failure_reduction_ratio_bootstrap95": [
+              null,
+              null
+            ],
+            "ratio_bootstrap_undefined_fraction": 1.0,
+            "target10_sample": false,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": 0.005973551516349596,
+            "exact_mcnemar2s_per_task": 1.0,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "BoxClose": {
+            "n": 500,
+            "baseline_fail": 0,
+            "candidate_fail": 0,
+            "win": 0,
+            "loss": 0,
+            "ties": 500,
+            "delta_pp": 0.0,
+            "delta95_pp": [
+              0.0,
+              0.0
+            ],
+            "failure_reduction_ratio": null,
+            "failure_reduction_ratio_bootstrap95": [
+              null,
+              null
+            ],
+            "ratio_bootstrap_undefined_fraction": 1.0,
+            "target10_sample": false,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": 0.005973551516349596,
+            "exact_mcnemar2s_per_task": 1.0,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "PegInsertSide": {
+            "n": 500,
+            "baseline_fail": 0,
+            "candidate_fail": 0,
+            "win": 0,
+            "loss": 0,
+            "ties": 500,
+            "delta_pp": 0.0,
+            "delta95_pp": [
+              0.0,
+              0.0
+            ],
+            "failure_reduction_ratio": null,
+            "failure_reduction_ratio_bootstrap95": [
+              null,
+              null
+            ],
+            "ratio_bootstrap_undefined_fraction": 1.0,
+            "target10_sample": false,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": 0.005973551516349596,
+            "exact_mcnemar2s_per_task": 1.0,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "StickPush": {
+            "n": 500,
+            "baseline_fail": 0,
+            "candidate_fail": 0,
+            "win": 0,
+            "loss": 0,
+            "ties": 500,
+            "delta_pp": 0.0,
+            "delta95_pp": [
+              0.0,
+              0.0
+            ],
+            "failure_reduction_ratio": null,
+            "failure_reduction_ratio_bootstrap95": [
+              null,
+              null
+            ],
+            "ratio_bootstrap_undefined_fraction": 1.0,
+            "target10_sample": false,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": 0.005973551516349596,
+            "exact_mcnemar2s_per_task": 1.0,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "StickPull": {
+            "n": 500,
+            "baseline_fail": 13,
+            "candidate_fail": 12,
+            "win": 1,
+            "loss": 0,
+            "ties": 499,
+            "delta_pp": 0.2,
+            "delta95_pp": [
+              0.0,
+              0.6
+            ],
+            "failure_reduction_ratio": 1.0833333333333333,
+            "failure_reduction_ratio_bootstrap95": [
+              1.0,
+              1.3333333333333333
+            ],
+            "ratio_bootstrap_undefined_fraction": 0.0,
+            "target10_sample": false,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": null,
+            "exact_mcnemar2s_per_task": 1.0,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "PickPlaceWall": {
+            "n": 500,
+            "baseline_fail": 0,
+            "candidate_fail": 0,
+            "win": 0,
+            "loss": 0,
+            "ties": 500,
+            "delta_pp": 0.0,
+            "delta95_pp": [
+              0.0,
+              0.0
+            ],
+            "failure_reduction_ratio": null,
+            "failure_reduction_ratio_bootstrap95": [
+              null,
+              null
+            ],
+            "ratio_bootstrap_undefined_fraction": 1.0,
+            "target10_sample": false,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": 0.005973551516349596,
+            "exact_mcnemar2s_per_task": 1.0,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          },
+          "ShelfPlace": {
+            "n": 500,
+            "baseline_fail": 0,
+            "candidate_fail": 0,
+            "win": 0,
+            "loss": 0,
+            "ties": 500,
+            "delta_pp": 0.0,
+            "delta95_pp": [
+              0.0,
+              0.0
+            ],
+            "failure_reduction_ratio": null,
+            "failure_reduction_ratio_bootstrap95": [
+              null,
+              null
+            ],
+            "ratio_bootstrap_undefined_fraction": 1.0,
+            "target10_sample": false,
+            "target10_bootstrap_lower95": false,
+            "candidate_zero_failure_one_sided95_upper_per_task": 0.005973551516349596,
+            "exact_mcnemar2s_per_task": 1.0,
+            "warning": "Aggregate block bootstrap resamples roots jointly across tasks. Ratio interval may be unstable with sparse failures; infinity/undefined shown null. Per-task p unadjusted; no task-generalization claim."
+          }
+        }
+      }
+    }
+  },
+  "confidence_method": "Per-task Wilson & exact McNemar; paired 10000 root-block bootstrap, 95% percentile intervals. Eight unchanged tasks reuse identical candidate rows for prior actor, not independently re-executed. Aggregate Wilson descriptive only; no multiplicity or task generalization claim."
+}

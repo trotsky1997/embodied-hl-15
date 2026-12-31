@@ -13,22 +13,22 @@
 | Independent benchmark | RGB heuristic | Uniform random | Zero action |
 |---|---:|---:|---:|
 | Five INTACT-Zero-inspired workcell tasks | **24,980 / 25,000 (99.92%)** | — | — |
-| MetaWorld, ten selected tasks | **4,984 / 5,000 (99.68%)** | **1 / 5,000 (0.02%)** | **0 / 5,000 (0.00%)** |
+| MetaWorld, ten selected tasks | **4,994 / 5,000 (99.88%)** | **1 / 5,000 (0.02%)** | **0 / 5,000 (0.00%)** |
 
-The five workcell task counts match the published results: JEPA letter arrangement, bimanual +90° cube-face turn, upright marker insertion, earbud insertion and lid closure, and JEPA block tracking after two pushes. The ten-task experiment evaluates 500 previously unused independently seeded starts per task, using identical native 500-step episodes and official any-step success for every method in the table. The families have distinct success criteria and denominators, so their success rates are not pooled.
+The five workcell task counts match the published results: JEPA letter arrangement, bimanual +90° cube-face turn, upright marker insertion, earbud insertion and lid closure, and JEPA block tracking after two pushes. The latest ten-task experiment evaluates 500 previously unused independently seeded starts per task, using identical native 500-step episodes and official any-step success for every method in the table. Nine of the ten MetaWorld tasks reached 500/500 on this independent cohort. The families have distinct success criteria and denominators, so their success rates are not pooled.
 
-[Detailed external-baseline results](docs/QUALITY.md) · [Machine-readable scorecard](data/quality-external.csv) · [JSON metrics](data/quality-external.json)
+[Detailed external-baseline results](docs/QUALITY-LATEST.md) · [Machine-readable scorecard](data/latest-quality-external.csv) · [JSON metrics](data/latest-quality-external.json)
 
 | MetaWorld task | Official RGB success | Final-step success |
 |---|---:|---:|
 | Assembly | 500/500 | 500/500 |
 | Disassemble | 500/500 | 500/500 |
-| Basketball | 491/500 | 0/500 |
+| Basketball | 500/500 | 0/500 |
 | BinPicking | 500/500 | 500/500 |
 | BoxClose | 500/500 | 500/500 |
 | PegInsertSide | 500/500 | 500/500 |
 | StickPush | 500/500 | 500/500 |
-| StickPull | 493/500 | 491/500 |
+| StickPull | 494/500 | 488/500 |
 | PickPlaceWall | 500/500 | 500/500 |
 | ShelfPlace | 500/500 | 500/500 |
 
@@ -38,7 +38,7 @@ Any-step goal attainment and terminal-state success are different metrics. The b
 
 ![Recorded development checkpoints and paired success curves, with independent benchmark results shown separately](media/optimization-history.gif)
 
-[Watch the full 30-second optimization history](media/optimization-history.mp4). The curves are based on actual logged first-success steps and measured development checkpoints. Cohorts with different seeds or sample sizes are separate panels; development observations are not heldout evidence. The independent scorecard above uses the actual matched standard controls.
+[Watch the full 30-second optimization history](media/optimization-history.mp4). The curves are based on actual logged first-success steps and measured development checkpoints. Cohorts with different seeds or sample sizes are separate panels; development observations are not heldout evidence. The earlier history animation is a record of measured development; the latest independent cohort above uses its own matched standard controls.
 
 ## System throughput
 
@@ -48,7 +48,7 @@ Same policy, same 320 stream starts and 500 full simulation steps: cold serial e
 
 ## Run the suite
 
-The default installed command runs the latest completed, frozen **99.68% RGB heuristic**. The original throughput reference implementations remain archived and auditable. A writable workspace holds frozen inputs and generated evaluation logs; no writes to site-packages are needed.
+The default installed command runs the latest completed, frozen **99.88% RGB heuristic**. The original throughput reference implementations remain archived and auditable. A writable workspace holds frozen inputs and generated evaluation logs; no writes to site-packages are needed.
 
 Tested on Apple Silicon, CPython 3.13, EnvPool 1.4.0 and MetaWorld v3. On Linux use a supported EnvPool wheel and working headless rendering backend. No model API, credentials or network connection is needed by the actor.
 
@@ -71,7 +71,7 @@ python3 -m venv .venv
 .venv/bin/embodied-hl stream
 ```
 
-Use `--workdir ./my-experiment` before any subcommand to choose a writable workspace. See [package layout and exact reproduction commands](docs/PACKAGE.md). [External setup for the five workcell tasks](docs/ORIGINAL.md) downloads the pinned upstream repository into a writable external checkout; upstream model/source assets and supplied videos are not bundled. Our local simulation captures are included in this private repository. [Release checks](docs/QA.md) · [Frozen quality evidence](data/quality-episodes/) · [Original benchmark evidence](data/episodes/)
+Use `--workdir ./my-experiment` before any subcommand to choose a writable workspace. See [package layout and exact reproduction commands](docs/PACKAGE.md). [External setup for the five workcell tasks](docs/ORIGINAL.md) downloads the pinned upstream repository into a writable external checkout; upstream model/source assets and supplied videos are not bundled. Our local simulation captures are included in this private repository. [Release checks](docs/QA.md) · [Frozen latest quality evidence](data/latest-quality-episodes/) · [Original benchmark evidence](data/episodes/)
 
 ## Related projects
 

@@ -1,0 +1,71 @@
+{
+  "unchanged": {
+    "Assembly": {
+      "dispatch": "quality_assembly",
+      "transitive_sources": {
+        "dispatch": "b7e2d2c42c519eb3c3b15a3b04a93a1d02108a8202162ac44eb7f15a5b411675",
+        "policy": "a180adc115f4e98c8777017e9ce7c5fe5fa40d449ba5cf44c341062f075869ee",
+        "quality_assembly": "4954baaa3b05f34dbdd15205ea5db976a22eb0d97a5fa45acbcca75c6efc032f"
+      }
+    },
+    "Disassemble": {
+      "dispatch": "Policy",
+      "transitive_sources": {
+        "dispatch": "b7e2d2c42c519eb3c3b15a3b04a93a1d02108a8202162ac44eb7f15a5b411675",
+        "policy": "a180adc115f4e98c8777017e9ce7c5fe5fa40d449ba5cf44c341062f075869ee"
+      }
+    },
+    "BinPicking": {
+      "dispatch": "override_bin",
+      "transitive_sources": {
+        "dispatch": "b7e2d2c42c519eb3c3b15a3b04a93a1d02108a8202162ac44eb7f15a5b411675",
+        "override_bin": "95e295eaeb84fdc61333cc895e33b90716a84886e52b4bf56d22fee301f504cf",
+        "policy": "a180adc115f4e98c8777017e9ce7c5fe5fa40d449ba5cf44c341062f075869ee"
+      }
+    },
+    "BoxClose": {
+      "dispatch": "Policy",
+      "transitive_sources": {
+        "dispatch": "b7e2d2c42c519eb3c3b15a3b04a93a1d02108a8202162ac44eb7f15a5b411675",
+        "policy": "a180adc115f4e98c8777017e9ce7c5fe5fa40d449ba5cf44c341062f075869ee"
+      }
+    },
+    "PegInsertSide": {
+      "dispatch": "quality_peg",
+      "transitive_sources": {
+        "dispatch": "b7e2d2c42c519eb3c3b15a3b04a93a1d02108a8202162ac44eb7f15a5b411675",
+        "policy": "a180adc115f4e98c8777017e9ce7c5fe5fa40d449ba5cf44c341062f075869ee",
+        "quality_peg": "0da75620e2bacd9780e3bd7ad8fb1b0f83007b9e5d08ff5f807c236632633eff"
+      }
+    },
+    "StickPush": {
+      "dispatch": "override_stickpush",
+      "transitive_sources": {
+        "dispatch": "b7e2d2c42c519eb3c3b15a3b04a93a1d02108a8202162ac44eb7f15a5b411675",
+        "override_stickpush": "8456232ea5c85c0cf708f9461a6ad64e1dd15b3ba03ab9d1cfbe783164028ab0",
+        "policy": "a180adc115f4e98c8777017e9ce7c5fe5fa40d449ba5cf44c341062f075869ee"
+      }
+    },
+    "PickPlaceWall": {
+      "dispatch": "Policy",
+      "transitive_sources": {
+        "dispatch": "b7e2d2c42c519eb3c3b15a3b04a93a1d02108a8202162ac44eb7f15a5b411675",
+        "policy": "a180adc115f4e98c8777017e9ce7c5fe5fa40d449ba5cf44c341062f075869ee"
+      }
+    },
+    "ShelfPlace": {
+      "dispatch": "quality_shelf",
+      "transitive_sources": {
+        "dispatch": "b7e2d2c42c519eb3c3b15a3b04a93a1d02108a8202162ac44eb7f15a5b411675",
+        "policy": "a180adc115f4e98c8777017e9ce7c5fe5fa40d449ba5cf44c341062f075869ee",
+        "quality_shelf": "3cf39127025791b93e5953f95cb4d8bca7066406f282a9ab895f8acb845cd6ff"
+      }
+    }
+  },
+  "changed": [
+    "Basketball",
+    "StickPull"
+  ],
+  "assertion": "All old policy Python source bytes retained, only two dispatch targets may change.",
+  "preregistered_sha256": "1a855c7a452f2e39b6409943c829f27ff07c266c86344ba05e4c3f923f5ddcb2"
+}

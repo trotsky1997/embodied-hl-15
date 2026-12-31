@@ -15,9 +15,10 @@ PACKAGE_ROOT = Path(__file__).resolve().parent
 DEFAULT_WORKDIR = Path(".embodied-hl")
 ACTOR_ALIASES = {"v1": "envpool_suite/runtimes/v1", "v2": "envpool_suite/runtimes/candidate"}
 COMMANDS = {
-    "eval": ("quality_suite", "fresh_batch.py"),
-    "baselines": ("quality_suite", "standard_baselines.py"),
-    "audit-reference": ("quality_suite", "fresh_batch.py"),
+    "eval": ("quality_latest", "fresh_batch.py"),
+    "baselines": ("quality_latest", "standard_baselines.py"),
+    "audit-reference": ("quality_latest", "fresh_batch.py"),
+    "archived-quality": ("quality_suite", "fresh_batch.py"),
     "stream": ("envpool_suite", "run_fast.py"),
     "legacy-eval": ("envpool_suite", "engine.py"),
     "compare": ("envpool_suite", "paired_report.py"),
@@ -66,6 +67,55 @@ def materialize_quality(workdir: Path, include_audit_aliases: bool = False) -> P
             materialize_tree(PACKAGE_ROOT / rel, target / "runtimes" / actor)
     return target
 
+def materialize_actor(sources: dict[str, Path], expected: dict[str, str], target: Path) -> None:
+    """Build one exact frozen actor from immutable base files plus an explicit overlay."""
+    if set(sources) != set(expected):
+        raise RuntimeError("Incomplete frozen actor source manifest")
+    target.mkdir(parents=True, exist_ok=True)
+    marker = target / ".embodied-hl-inputs"
+    if marker.exists():
+        if json.loads(marker.read_text()) != expected:
+            raise RuntimeError(f"Actor workspace belongs to another checkpoint: {target}")
+    elif any(target.iterdir()):
+        raise RuntimeError(f"Refusing to adopt nonempty actor directory: {target}")
+    for name, source in sources.items():
+        if sha(source) != expected[name]:
+            raise RuntimeError(f"Frozen actor source hash mismatch: {name}")
+        dest = target / name
+        if dest.exists():
+            if not dest.is_file() or sha(dest) != expected[name]:
+                raise RuntimeError(f"Modified immutable actor input: {dest}")
+        else:
+            shutil.copyfile(source, dest)
+    actual = {f.name: sha(f) for f in target.iterdir() if f.is_file() and f.suffix in {".py", ".json"}}
+    if actual != expected:
+        raise RuntimeError(f"Unexpected actor source files: {target}")
+    if not marker.exists():
+        marker.write_text(json.dumps(expected, indent=2, sort_keys=True) + "\n")
+
+def latest_actor_sources(actor: str) -> dict[str, Path]:
+    """No duplicated shared runtime: initial/previous are prior archives, latest overlays them."""
+    latest = PACKAGE_ROOT / "quality_latest"
+    aliases = json.loads((latest / "actor_aliases.json").read_text())
+    if actor in {"v1", "v2"}:
+        base = PACKAGE_ROOT / aliases[actor]
+        return {f.name: f for f in base.iterdir() if f.is_file() and f.suffix in {".py", ".json"}}
+    if actor != "v3":
+        raise ValueError(actor)
+    base = PACKAGE_ROOT / aliases["v3_base"]
+    overlay = PACKAGE_ROOT / aliases["v3_overlay"]
+    files = {f.name: f for f in base.iterdir() if f.is_file() and f.suffix in {".py", ".json"}}
+    files.update({f.name: f for f in overlay.iterdir() if f.is_file() and f.suffix in {".py", ".json"}})
+    return files
+
+def materialize_latest(workdir: Path, actor: str = "v3") -> Path:
+    source = PACKAGE_ROOT / "quality_latest"
+    target = workdir / "quality_latest"
+    materialize_tree(source, target)
+    expected = json.loads((source / "FROZEN.json").read_text())["runtime"][actor]
+    materialize_actor(latest_actor_sources(actor), expected, target / "runtimes" / actor)
+    return target
+
 def run_python(path: Path, arguments: list[str]) -> None:
     env = dict(os.environ, OPENBLAS_NUM_THREADS="1", OMP_NUM_THREADS="1",
                VECLIB_MAXIMUM_THREADS="1", PYTHONDONTWRITEBYTECODE="1")
@@ -84,7 +134,7 @@ def parser() -> argparse.ArgumentParser:
         description="RGB-only embodied heuristic learning: exact quality checkpoints and reference throughput.",
         epilog="Use --workdir before the subcommand to keep all simulation inputs and outputs in a writable directory. Append --help to a subcommand for evaluator arguments.")
     p.add_argument("--workdir", type=Path, default=DEFAULT_WORKDIR)
-    p.add_argument("command", choices=["list", "verify", "eval", "baselines", "audit-reference", "stream", "legacy-eval", "compare", "original"], nargs="?")
+    p.add_argument("command", choices=["list", "verify", "eval", "baselines", "audit-reference", "archived-quality", "stream", "legacy-eval", "compare", "original"], nargs="?")
     p.add_argument("arguments", nargs=argparse.REMAINDER)
     return p
 
@@ -102,23 +152,27 @@ def main(argv: list[str] | None = None) -> None:
             p.error("verify takes no extra arguments")
         run_python(PACKAGE_ROOT / "tools/verify.py", [])
         run_python(PACKAGE_ROOT / "tools/verify_quality.py", [])
+        run_python(PACKAGE_ROOT / "tools/verify_latest.py", [])
         return
     work = a.workdir.expanduser().resolve()
     family, script = COMMANDS[a.command]
     args = list(a.arguments)
-    if a.command in {"eval", "baselines", "audit-reference"}:
-        target = materialize_quality(work, include_audit_aliases=(a.command == "audit-reference"))
-        if a.command == "eval":
-            if any(arg == "--runtime" or arg.startswith("--runtime=") for arg in args):
-                p.error("eval always uses the latest published RGB heuristic; use legacy-eval for the archival controller")
-            args = ["--runtime", "v3", *args]
-        elif a.command == "audit-reference":
-            if not args or args[0] not in {"quality", "fast"}:
-                p.error("audit-reference quality|fast [evaluator arguments]")
-            actor, *args = args
+    if a.command in {"eval", "baselines", "archived-quality", "audit-reference"}:
+        if a.command == "audit-reference":
+            if not args or args[0] not in {"initial", "previous", "quality", "fast"}:
+                p.error("audit-reference initial|previous|quality|fast [evaluator arguments]")
+            reference, *args = args
             if any(x == "--runtime" or x.startswith("--runtime=") for x in args):
-                p.error("do not specify --runtime; choose quality or fast")
-            args = ["--runtime", {"quality":"v1","fast":"v2"}[actor], *args]
+                p.error("choose a named audit-reference, do not supply --runtime")
+            actor = {"initial": "v1", "previous": "v2", "quality": "v1", "fast": "v2"}[reference]
+            target = materialize_latest(work, actor) if reference in {"initial", "previous"} else materialize_quality(work, include_audit_aliases=True)
+            args = ["--runtime", actor, *args]
+        else:
+            target = materialize_quality(work) if a.command == "archived-quality" else materialize_latest(work)
+            if a.command != "baselines":
+                if any(arg == "--runtime" or arg.startswith("--runtime=") for arg in args):
+                    p.error("eval uses the published quality heuristic; do not supply --runtime")
+                args = ["--runtime", "v3", *args]
     else:
         target = work / family
         materialize_tree(PACKAGE_ROOT / family, target)

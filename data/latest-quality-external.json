@@ -1,0 +1,539 @@
+{
+  "protocol": "500 independently seeded starts/task \u00d710 MetaWorld v3.1.2 tasks \u00d7 full 500 native control steps. 384 RGB only for heuristic; official any-step success primary, final reported separately.",
+  "results": {
+    "RGB Heuristic": {
+      "Assembly": {
+        "n": 500,
+        "success": 500,
+        "failure": 0,
+        "success_percent": 100.0,
+        "wilson95": [
+          99.23756594190853,
+          100
+        ],
+        "final": 500,
+        "final_percent": 100.0,
+        "success_by_200": 0,
+        "median_first_success": 313.0,
+        "mean_return": 2455.6602794,
+        "errors": 0
+      },
+      "Disassemble": {
+        "n": 500,
+        "success": 500,
+        "failure": 0,
+        "success_percent": 100.0,
+        "wilson95": [
+          99.23756594190853,
+          100
+        ],
+        "final": 500,
+        "final_percent": 100.0,
+        "success_by_200": 14,
+        "median_first_success": 207.0,
+        "mean_return": 3067.1447352,
+        "errors": 0
+      },
+      "Basketball": {
+        "n": 500,
+        "success": 500,
+        "failure": 0,
+        "success_percent": 100.0,
+        "wilson95": [
+          99.23756594190853,
+          100
+        ],
+        "final": 0,
+        "final_percent": 0.0,
+        "success_by_200": 294,
+        "median_first_success": 199.0,
+        "mean_return": 833.7265748,
+        "errors": 0
+      },
+      "BinPicking": {
+        "n": 500,
+        "success": 500,
+        "failure": 0,
+        "success_percent": 100.0,
+        "wilson95": [
+          99.23756594190853,
+          100
+        ],
+        "final": 500,
+        "final_percent": 100.0,
+        "success_by_200": 0,
+        "median_first_success": 345.0,
+        "mean_return": 1833.8727672,
+        "errors": 0
+      },
+      "BoxClose": {
+        "n": 500,
+        "success": 500,
+        "failure": 0,
+        "success_percent": 100.0,
+        "wilson95": [
+          99.23756594190853,
+          100
+        ],
+        "final": 500,
+        "final_percent": 100.0,
+        "success_by_200": 0,
+        "median_first_success": 286.0,
+        "mean_return": 2512.4544034,
+        "errors": 0
+      },
+      "PegInsertSide": {
+        "n": 500,
+        "success": 500,
+        "failure": 0,
+        "success_percent": 100.0,
+        "wilson95": [
+          99.23756594190853,
+          100
+        ],
+        "final": 500,
+        "final_percent": 100.0,
+        "success_by_200": 500,
+        "median_first_success": 136.0,
+        "mean_return": 3839.985114,
+        "errors": 0
+      },
+      "StickPush": {
+        "n": 500,
+        "success": 500,
+        "failure": 0,
+        "success_percent": 100.0,
+        "wilson95": [
+          99.23756594190853,
+          100
+        ],
+        "final": 500,
+        "final_percent": 100.0,
+        "success_by_200": 0,
+        "median_first_success": 340.0,
+        "mean_return": 2167.7737164,
+        "errors": 0
+      },
+      "StickPull": {
+        "n": 500,
+        "success": 494,
+        "failure": 6,
+        "success_percent": 98.8,
+        "wilson95": [
+          97.40696387347714,
+          99.44890048582558
+        ],
+        "final": 488,
+        "final_percent": 97.6,
+        "success_by_200": 0,
+        "median_first_success": 284.0,
+        "mean_return": 2101.3937448,
+        "errors": 0
+      },
+      "PickPlaceWall": {
+        "n": 500,
+        "success": 500,
+        "failure": 0,
+        "success_percent": 100.0,
+        "wilson95": [
+          99.23756594190853,
+          100
+        ],
+        "final": 500,
+        "final_percent": 100.0,
+        "success_by_200": 0,
+        "median_first_success": 307.0,
+        "mean_return": 2366.4221022,
+        "errors": 0
+      },
+      "ShelfPlace": {
+        "n": 500,
+        "success": 500,
+        "failure": 0,
+        "success_percent": 100.0,
+        "wilson95": [
+          99.23756594190853,
+          100
+        ],
+        "final": 500,
+        "final_percent": 100.0,
+        "success_by_200": 0,
+        "median_first_success": 238.0,
+        "mean_return": 2364.8297356,
+        "errors": 0
+      },
+      "ALL": {
+        "n": 5000,
+        "success": 4994,
+        "failure": 6,
+        "success_percent": 99.88,
+        "wilson95": [
+          99.73842236920741,
+          99.94499168354642
+        ],
+        "final": 4488,
+        "final_percent": 89.76,
+        "success_by_200": 808,
+        "median_first_success": 285.0,
+        "mean_return": 2354.3263173,
+        "errors": 0
+      }
+    },
+    "Uniform random": {
+      "Assembly": {
+        "n": 500,
+        "success": 0,
+        "failure": 500,
+        "success_percent": 0.0,
+        "wilson95": [
+          4.336808689942018e-17,
+          0.7624340580914839
+        ],
+        "final": 0,
+        "final_percent": 0.0,
+        "success_by_200": 0,
+        "median_first_success": null,
+        "mean_return": 223.3549084,
+        "errors": 0
+      },
+      "Disassemble": {
+        "n": 500,
+        "success": 0,
+        "failure": 500,
+        "success_percent": 0.0,
+        "wilson95": [
+          4.336808689942018e-17,
+          0.7624340580914839
+        ],
+        "final": 0,
+        "final_percent": 0.0,
+        "success_by_200": 0,
+        "median_first_success": null,
+        "mean_return": 211.7081334,
+        "errors": 0
+      },
+      "Basketball": {
+        "n": 500,
+        "success": 0,
+        "failure": 500,
+        "success_percent": 0.0,
+        "wilson95": [
+          4.336808689942018e-17,
+          0.7624340580914839
+        ],
+        "final": 0,
+        "final_percent": 0.0,
+        "success_by_200": 0,
+        "median_first_success": null,
+        "mean_return": 9.7701332,
+        "errors": 0
+      },
+      "BinPicking": {
+        "n": 500,
+        "success": 0,
+        "failure": 500,
+        "success_percent": 0.0,
+        "wilson95": [
+          4.336808689942018e-17,
+          0.7624340580914839
+        ],
+        "final": 0,
+        "final_percent": 0.0,
+        "success_by_200": 0,
+        "median_first_success": null,
+        "mean_return": 9.832892,
+        "errors": 0
+      },
+      "BoxClose": {
+        "n": 500,
+        "success": 1,
+        "failure": 499,
+        "success_percent": 0.2,
+        "wilson95": [
+          0.03531363906594037,
+          1.124070682793178
+        ],
+        "final": 1,
+        "final_percent": 0.2,
+        "success_by_200": 0,
+        "median_first_success": 323,
+        "mean_return": 306.0751232,
+        "errors": 0
+      },
+      "PegInsertSide": {
+        "n": 500,
+        "success": 0,
+        "failure": 500,
+        "success_percent": 0.0,
+        "wilson95": [
+          4.336808689942018e-17,
+          0.7624340580914839
+        ],
+        "final": 0,
+        "final_percent": 0.0,
+        "success_by_200": 0,
+        "median_first_success": null,
+        "mean_return": 8.0374116,
+        "errors": 0
+      },
+      "StickPush": {
+        "n": 500,
+        "success": 0,
+        "failure": 500,
+        "success_percent": 0.0,
+        "wilson95": [
+          4.336808689942018e-17,
+          0.7624340580914839
+        ],
+        "final": 0,
+        "final_percent": 0.0,
+        "success_by_200": 0,
+        "median_first_success": null,
+        "mean_return": 11.1924212,
+        "errors": 0
+      },
+      "StickPull": {
+        "n": 500,
+        "success": 0,
+        "failure": 500,
+        "success_percent": 0.0,
+        "wilson95": [
+          4.336808689942018e-17,
+          0.7624340580914839
+        ],
+        "final": 0,
+        "final_percent": 0.0,
+        "success_by_200": 0,
+        "median_first_success": null,
+        "mean_return": 9.8497642,
+        "errors": 0
+      },
+      "PickPlaceWall": {
+        "n": 500,
+        "success": 0,
+        "failure": 500,
+        "success_percent": 0.0,
+        "wilson95": [
+          4.336808689942018e-17,
+          0.7624340580914839
+        ],
+        "final": 0,
+        "final_percent": 0.0,
+        "success_by_200": 0,
+        "median_first_success": null,
+        "mean_return": 0.0077932,
+        "errors": 0
+      },
+      "ShelfPlace": {
+        "n": 500,
+        "success": 0,
+        "failure": 500,
+        "success_percent": 0.0,
+        "wilson95": [
+          4.336808689942018e-17,
+          0.7624340580914839
+        ],
+        "final": 0,
+        "final_percent": 0.0,
+        "success_by_200": 0,
+        "median_first_success": null,
+        "mean_return": 0.09711940000000001,
+        "errors": 0
+      },
+      "ALL": {
+        "n": 5000,
+        "success": 1,
+        "failure": 4999,
+        "success_percent": 0.02,
+        "wilson95": [
+          0.003530578304951999,
+          0.11320890933265132
+        ],
+        "final": 1,
+        "final_percent": 0.02,
+        "success_by_200": 0,
+        "median_first_success": 323,
+        "mean_return": 78.99256998,
+        "errors": 0
+      }
+    },
+    "Zero action": {
+      "Assembly": {
+        "n": 500,
+        "success": 0,
+        "failure": 500,
+        "success_percent": 0.0,
+        "wilson95": [
+          4.336808689942018e-17,
+          0.7624340580914839
+        ],
+        "final": 0,
+        "final_percent": 0.0,
+        "success_by_200": 0,
+        "median_first_success": null,
+        "mean_return": 226.3026206,
+        "errors": 0
+      },
+      "Disassemble": {
+        "n": 500,
+        "success": 0,
+        "failure": 500,
+        "success_percent": 0.0,
+        "wilson95": [
+          4.336808689942018e-17,
+          0.7624340580914839
+        ],
+        "final": 0,
+        "final_percent": 0.0,
+        "success_by_200": 0,
+        "median_first_success": null,
+        "mean_return": 211.6733734,
+        "errors": 0
+      },
+      "Basketball": {
+        "n": 500,
+        "success": 0,
+        "failure": 500,
+        "success_percent": 0.0,
+        "wilson95": [
+          4.336808689942018e-17,
+          0.7624340580914839
+        ],
+        "final": 0,
+        "final_percent": 0.0,
+        "success_by_200": 0,
+        "median_first_success": null,
+        "mean_return": 12.0277924,
+        "errors": 0
+      },
+      "BinPicking": {
+        "n": 500,
+        "success": 0,
+        "failure": 500,
+        "success_percent": 0.0,
+        "wilson95": [
+          4.336808689942018e-17,
+          0.7624340580914839
+        ],
+        "final": 0,
+        "final_percent": 0.0,
+        "success_by_200": 0,
+        "median_first_success": null,
+        "mean_return": 9.8957112,
+        "errors": 0
+      },
+      "BoxClose": {
+        "n": 500,
+        "success": 0,
+        "failure": 500,
+        "success_percent": 0.0,
+        "wilson95": [
+          4.336808689942018e-17,
+          0.7624340580914839
+        ],
+        "final": 0,
+        "final_percent": 0.0,
+        "success_by_200": 0,
+        "median_first_success": null,
+        "mean_return": 352.66984,
+        "errors": 0
+      },
+      "PegInsertSide": {
+        "n": 500,
+        "success": 0,
+        "failure": 500,
+        "success_percent": 0.0,
+        "wilson95": [
+          4.336808689942018e-17,
+          0.7624340580914839
+        ],
+        "final": 0,
+        "final_percent": 0.0,
+        "success_by_200": 0,
+        "median_first_success": null,
+        "mean_return": 8.7944846,
+        "errors": 0
+      },
+      "StickPush": {
+        "n": 500,
+        "success": 0,
+        "failure": 500,
+        "success_percent": 0.0,
+        "wilson95": [
+          4.336808689942018e-17,
+          0.7624340580914839
+        ],
+        "final": 0,
+        "final_percent": 0.0,
+        "success_by_200": 0,
+        "median_first_success": null,
+        "mean_return": 15.072953,
+        "errors": 0
+      },
+      "StickPull": {
+        "n": 500,
+        "success": 0,
+        "failure": 500,
+        "success_percent": 0.0,
+        "wilson95": [
+          4.336808689942018e-17,
+          0.7624340580914839
+        ],
+        "final": 0,
+        "final_percent": 0.0,
+        "success_by_200": 0,
+        "median_first_success": null,
+        "mean_return": 3.521559,
+        "errors": 0
+      },
+      "PickPlaceWall": {
+        "n": 500,
+        "success": 0,
+        "failure": 500,
+        "success_percent": 0.0,
+        "wilson95": [
+          4.336808689942018e-17,
+          0.7624340580914839
+        ],
+        "final": 0,
+        "final_percent": 0.0,
+        "success_by_200": 0,
+        "median_first_success": null,
+        "mean_return": 0.0,
+        "errors": 0
+      },
+      "ShelfPlace": {
+        "n": 500,
+        "success": 0,
+        "failure": 500,
+        "success_percent": 0.0,
+        "wilson95": [
+          4.336808689942018e-17,
+          0.7624340580914839
+        ],
+        "final": 0,
+        "final_percent": 0.0,
+        "success_by_200": 0,
+        "median_first_success": null,
+        "mean_return": 0.0,
+        "errors": 0
+      },
+      "ALL": {
+        "n": 5000,
+        "success": 0,
+        "failure": 5000,
+        "success_percent": 0.0,
+        "wilson95": [
+          0,
+          0.07677019571588967
+        ],
+        "final": 0,
+        "final_percent": 0.0,
+        "success_by_200": 0,
+        "median_first_success": null,
+        "mean_return": 83.99583342,
+        "errors": 0
+      }
+    }
+  }
+}

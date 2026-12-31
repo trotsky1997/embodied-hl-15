@@ -1,0 +1,30 @@
+{
+  "exact": true,
+  "task_scope": [
+    "Assembly",
+    "BinPicking",
+    "BoxClose",
+    "Disassemble",
+    "PegInsertSide",
+    "PickPlaceWall",
+    "ShelfPlace",
+    "StickPush"
+  ],
+  "n": 96,
+  "actors": [
+    "unchanged-v2-dev12",
+    "unchanged-v3-dev12"
+  ],
+  "fields": [
+    "task",
+    "seed",
+    "steps",
+    "any",
+    "last",
+    "first",
+    "return_",
+    "error",
+    "actions_sha256"
+  ],
+  "note": "Actual full500 fresh dev parity across all eight unchanged tasks; exact action digests, success, final, return, errors. Static source identical."
+}
