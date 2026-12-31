@@ -1,6 +1,6 @@
 {
   "actual_simulation": "15s upright 3x5 local generated showcase of five pinned external MyJEPA-style tasks and ten native MetaWorld task simulations. Real simulated RGB, separate from heldout aggregate. Footer edited only for clarity; original upstream-provided films not copied. Owner-authorized local-generated render output; no upstream supplied media, source or standalone assets bundled. Public repository authorization confirmed separately; underlying third-party asset rights are not relicensed.",
-  "optimization_history": "30s original visualization of actual logged first-success cumulative paired curves, distinct dev cohorts, independent quality and controls; no invented intermediate measurements or cross-cohort linked points. Ongoing unverified holdout excluded.",
+  "optimization_history": "30s original visualization of actual logged first-success cumulative paired curves, separate development cohorts, latest independent ten-task 4994/5000 vs same-seed random1 and zero0, original five latest 25000/25000 vs matched pinned reference24985, prior published cohort separate, and independent optional Basketball terminal 500/500 with transient 4\u20135-step caveat. No internal stage IDs, fabricated intermediate measurements, or cross-cohort connected curves.",
   "assets": {
     "robotics-15-real.gif": {
       "bytes": 8333084,
@@ -15,12 +15,12 @@
       "sha256": "9cd8b2cc48ade1633b077ab9c6ead7416f4e6096352896d56741759e840d2ec4"
     },
     "optimization-history.gif": {
-      "bytes": 1081823,
-      "sha256": "388eeeba7ff6a453cb4052edfd70fbac5bc5b5b3356cfedc13bee59c9f7b918f"
+      "bytes": 1095430,
+      "sha256": "4efb785150266ba9584d3d41d187fce6ab59f4f534d25e31e5dbecac8d8764ca"
     },
     "optimization-history.mp4": {
-      "bytes": 1092461,
-      "sha256": "ad43f8517ae685e967aff2a4b074077e83e5f2fb9c9a466029f941482ee38c68"
+      "bytes": 1177717,
+      "sha256": "dfdaa8a610eef44cc3ce0d07ac084161806e9af01e51559c96cfa5f7a98e57d1"
     },
     "basketball-terminal-demo.mp4": {
       "bytes": 473956,

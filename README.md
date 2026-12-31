@@ -46,7 +46,7 @@ On a **separate** 500-start paired experiment with the same native 500-step hori
 
 ![Recorded development checkpoints and paired success curves, with independent benchmark results shown separately](media/optimization-history.gif)
 
-[Watch the full 30-second optimization history](media/optimization-history.mp4). The curves are based on actual logged first-success steps and measured development checkpoints. Cohorts with different seeds or sample sizes are separate panels; development observations are not heldout evidence. The earlier history animation is a record of measured development; the latest independent cohort above uses its own matched standard controls.
+[Watch the full 30-second optimization history](media/optimization-history.mp4). The curves are based on actual logged first-success steps and measured development checkpoints. Cohorts with different seeds or sample sizes are separate panels; development observations are not heldout evidence. The animation also shows the verified latest independent cohorts, with each comparison confined to its own paired starts and sample sizes.
 
 ## System throughput
 
