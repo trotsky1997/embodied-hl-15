@@ -6,7 +6,7 @@
 
 ![Actual locally rendered 3×5 grid of the fifteen RGB-controlled simulation tasks in motion](media/robotics-15-real.gif)
 
-**Actual simulator footage, rendered locally.** The first row shows the five INTACT-Zero-inspired RGB workcell scenarios; the lower two show ten native MetaWorld tasks. The video is a representative development showcase, separate from the quantitative heldout evaluation. [Watch or download the full 2560×1600, 15-second MP4](media/robotics-15-real.mp4) · [Full-frame preview](media/robotics-15-poster.jpg).
+**Actual simulator footage, rendered locally from the prespecified first heldout starts.** The first row shows the five latest INTACT-Zero-inspired RGB workcell tasks, and nine lower tiles show the ordinary native MetaWorld tasks. The explicitly labeled Basketball tile shows the separate timed-release terminal study (not part of the default 4,994/5,000 aggregate). Every displayed action digest and full applicable result matches its recorded frozen trial; no performance-based substitution. [Watch or download the full 1600×1000, 15-second MP4](media/robotics-15-real.mp4) · [Full-frame preview](media/robotics-15-poster.jpg) · [Verified replay provenance](media/demo-provenance.json).
 
 ## Measured results
 

@@ -1,0 +1,177 @@
+{
+  "selection": "Fourteen ordinary tiles are first preregistered held-out manifest starts from their respective latest workcell or native ten-task cohort (five workcell, nine ordinary native). The Basketball tile intentionally shows the first prespecified start from the separately tested optional physical timed-release cohort, explicitly labeled separate; not a substitution in the default ten-task evaluation. All actual local RGB captures match their own exact measured frozen policy actions/results. This mixed showcase does not imply one pooled aggregate evaluation, or change the ordinary full-suite Basketball final0 row. No upstream supplied video, source or standalone asset files bundled.",
+  "episodes": [
+    {
+      "family": "five-workcell",
+      "task": "jepa",
+      "seed": "434171838451836652619863928416735174427959885825",
+      "actual_native_terminal_seconds": 23.09,
+      "success": true,
+      "action_sha256": "fa4a8a53d786377e8b51be9922698ca42b63cac9cd77e587188941cc60dfba18",
+      "sampled_frames": 121,
+      "exact_frozen_result_verified": true
+    },
+    {
+      "family": "five-workcell",
+      "task": "cube",
+      "seed": "434171838451836652619863928416735174427959885827",
+      "actual_native_terminal_seconds": 6.79,
+      "success": true,
+      "action_sha256": "c35f28a8dd6844b75c4c80483c3c0038124337fff5d8eb77b37bce981897819e",
+      "sampled_frames": 121,
+      "exact_frozen_result_verified": true
+    },
+    {
+      "family": "five-workcell",
+      "task": "marker",
+      "seed": "434171838451836652619863928416735174427959885829",
+      "actual_native_terminal_seconds": 8.52,
+      "success": true,
+      "action_sha256": "f7f67dc606e88dac2e9222e8f14adf38331b4550b654eb8a7ae926964c8c294b",
+      "sampled_frames": 121,
+      "exact_frozen_result_verified": true
+    },
+    {
+      "family": "five-workcell",
+      "task": "buds",
+      "seed": "434171838451836652619863928416735174427959885831",
+      "actual_native_terminal_seconds": 14.49,
+      "success": true,
+      "action_sha256": "779b4db6fe8de97203afa2606b45625b355bfc0c3a95a8eeae49e8dc8929d783",
+      "sampled_frames": 121,
+      "exact_frozen_result_verified": true
+    },
+    {
+      "family": "five-workcell",
+      "task": "push",
+      "seed": "434171838451836652619863928416735174427959885833",
+      "actual_native_terminal_seconds": 23.82,
+      "success": true,
+      "action_sha256": "02db246642a7c19394b3ea13187634ec7ee12800fa971cfa8682bce3e7d49c5f",
+      "sampled_frames": 121,
+      "exact_frozen_result_verified": true
+    },
+    {
+      "family": "native-MetaWorld",
+      "task": "Assembly",
+      "seed": "11973743",
+      "first_success_step": 309,
+      "final_success": true,
+      "native_steps": 500,
+      "success": true,
+      "action_sha256": "9911ea6db144c652edef6cfe9dad620e7690c9247121d1d3de8ce18b8bda4a4e",
+      "sampled_frames": 126,
+      "exact_frozen_result_verified": true
+    },
+    {
+      "family": "native-MetaWorld",
+      "task": "Disassemble",
+      "seed": "11973743",
+      "first_success_step": 203,
+      "final_success": true,
+      "native_steps": 500,
+      "success": true,
+      "action_sha256": "9e3e5ae7e469ce3c5895e926845d9f37199fb368e770c8ff09973e2c922b9450",
+      "sampled_frames": 126,
+      "exact_frozen_result_verified": true
+    },
+    {
+      "family": "optional-terminal",
+      "task": "Basketball",
+      "seed": "17226662",
+      "first_success_step": 497,
+      "final_success": true,
+      "native_steps": 500,
+      "success": true,
+      "release_action": 489,
+      "open_final": true,
+      "terminal_open_streak": 4,
+      "action_sha256": "ba64b0d0292a772a12c37b6a3ee0d531530e1a23d59b1ca564805f51b65ac836",
+      "exact_frozen_result_verified": true
+    },
+    {
+      "family": "native-MetaWorld",
+      "task": "BinPicking",
+      "seed": "11973743",
+      "first_success_step": 331,
+      "final_success": true,
+      "native_steps": 500,
+      "success": true,
+      "action_sha256": "f3b5dfbc1e01247e4c1898c2911f06a20f797f4d7b66b49349d95b98ebc3a63f",
+      "sampled_frames": 126,
+      "exact_frozen_result_verified": true
+    },
+    {
+      "family": "native-MetaWorld",
+      "task": "BoxClose",
+      "seed": "11973743",
+      "first_success_step": 281,
+      "final_success": true,
+      "native_steps": 500,
+      "success": true,
+      "action_sha256": "1de65c4e1845c6a6b76523dac474f01fafc2314ce7bc55ac69b6170d5765605c",
+      "sampled_frames": 126,
+      "exact_frozen_result_verified": true
+    },
+    {
+      "family": "native-MetaWorld",
+      "task": "PegInsertSide",
+      "seed": "11973743",
+      "first_success_step": 140,
+      "final_success": true,
+      "native_steps": 500,
+      "success": true,
+      "action_sha256": "22f352f7895a82be2940f24022426c2d60616cadd14251dc087cff88d29becef",
+      "sampled_frames": 126,
+      "exact_frozen_result_verified": true
+    },
+    {
+      "family": "native-MetaWorld",
+      "task": "StickPush",
+      "seed": "11973743",
+      "first_success_step": 340,
+      "final_success": true,
+      "native_steps": 500,
+      "success": true,
+      "action_sha256": "25280289d60c490b53bfc37f93470123f3565be76824932ae24c095c08caa000",
+      "sampled_frames": 126,
+      "exact_frozen_result_verified": true
+    },
+    {
+      "family": "native-MetaWorld",
+      "task": "StickPull",
+      "seed": "11973743",
+      "first_success_step": 279,
+      "final_success": true,
+      "native_steps": 500,
+      "success": true,
+      "action_sha256": "a51b9a6d0e6b876839d055591c367d923b1df5bf6289424552668dfa8bd2ce02",
+      "sampled_frames": 126,
+      "exact_frozen_result_verified": true
+    },
+    {
+      "family": "native-MetaWorld",
+      "task": "PickPlaceWall",
+      "seed": "11973743",
+      "first_success_step": 295,
+      "final_success": true,
+      "native_steps": 500,
+      "success": true,
+      "action_sha256": "0dc3f81a3bffe88fa2d59b9e94b089d99bc9748f68cd46250894d7c4fdfc96d1",
+      "sampled_frames": 126,
+      "exact_frozen_result_verified": true
+    },
+    {
+      "family": "native-MetaWorld",
+      "task": "ShelfPlace",
+      "seed": "11973743",
+      "first_success_step": 236,
+      "final_success": true,
+      "native_steps": 500,
+      "success": true,
+      "action_sha256": "6dce6c82b0a367219001f2f27e597c17ae05c9c8fea539c4572d1dc914e35bf7",
+      "sampled_frames": 126,
+      "exact_frozen_result_verified": true
+    }
+  ]
+}

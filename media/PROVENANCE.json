@@ -1,18 +1,207 @@
 {
-  "actual_simulation": "15s upright 3x5 local generated showcase of five pinned external MyJEPA-style tasks and ten native MetaWorld task simulations. Real simulated RGB, separate from heldout aggregate. Footer edited only for clarity; original upstream-provided films not copied. Owner-authorized local-generated render output; no upstream supplied media, source or standalone assets bundled. Public repository authorization confirmed separately; underlying third-party asset rights are not relicensed.",
-  "optimization_history": "30s original visualization of actual logged first-success cumulative paired curves, separate development cohorts, latest independent ten-task 4994/5000 vs same-seed random1 and zero0, original five latest 25000/25000 vs matched pinned reference24985, prior published cohort separate, and independent optional Basketball terminal 500/500 with transient 4\u20135-step caveat. No internal stage IDs, fabricated intermediate measurements, or cross-cohort connected curves.",
+  "actual_simulation": {
+    "description": "Fresh owner-generated simulation footage, locally re-rendered using exact frozen verified first held-out manifest case per task, no performance-based substitution. All 15 displayed action digests and full applicable frozen results verified. Original five and nine default MetaWorld cases use first manifest sample; Basketball clearly displays separate timed-release study first seed, not included in default 4,994/5,000 aggregate (ordinary first-case Basketball also verified but not displayed). External display cameras never fed into actors. Native MetaWorld image rows vertically flipped for upright presentation only. Original episodes normalized to 12s playback; actual terminal simulation time labels displayed. Timed Basketball idle phase compressed; denser genuine frames around release and success 497\u2013500; no post-horizon simulation or sustained retention claim. Native episodes retain 500 actual steps; final states held for final 3s. No upstream supplied videos or standalone assets copied or bundled.",
+    "original_five": {
+      "upstream": "https://github.com/HaochenZhao/myjepa",
+      "pinned_commit": "e95d4ab2b841a7b1eec80c48d42be0c1657407fc",
+      "freeze_sha256": "435cf2667fbd712c0c917bf57c9ed703ecf0412ad13899ecd8ddfd8e3a964751",
+      "prereg_sha256": "80a3b31e8a001284c7fc0d7a81e0ffcc67bc1de8bf77c5305728ebfd25aaa398",
+      "manifest_sha256": "b8c5496514ae5afac4f418d4962830f2f4162938becc99900bb714ecae36db73",
+      "result_sha256": "2754844a2c9cbb36c6675b14be4ba7d191870a9715d196e8b8bc8792ddcd1a4d",
+      "policy_sha256": "60b97ac1739194446c842f384bda7ed696ac3a90c08a1df87618840ca38e62f1",
+      "verified_frozen_file_count": 41,
+      "cases": {
+        "jepa": {
+          "seed": 434171838451836652619863928416735174427959885825,
+          "terminal_seconds": 23.09,
+          "ok": true,
+          "action_digest": "fa4a8a53d786377e8b51be9922698ca42b63cac9cd77e587188941cc60dfba18",
+          "exact_frozen_full_result_verified": true,
+          "nframes": 121
+        },
+        "cube": {
+          "seed": 434171838451836652619863928416735174427959885827,
+          "terminal_seconds": 6.79,
+          "ok": true,
+          "action_digest": "c35f28a8dd6844b75c4c80483c3c0038124337fff5d8eb77b37bce981897819e",
+          "exact_frozen_full_result_verified": true,
+          "nframes": 121
+        },
+        "marker": {
+          "seed": 434171838451836652619863928416735174427959885829,
+          "terminal_seconds": 8.52,
+          "ok": true,
+          "action_digest": "f7f67dc606e88dac2e9222e8f14adf38331b4550b654eb8a7ae926964c8c294b",
+          "exact_frozen_full_result_verified": true,
+          "nframes": 121
+        },
+        "buds": {
+          "seed": 434171838451836652619863928416735174427959885831,
+          "terminal_seconds": 14.49,
+          "ok": true,
+          "action_digest": "779b4db6fe8de97203afa2606b45625b355bfc0c3a95a8eeae49e8dc8929d783",
+          "exact_frozen_full_result_verified": true,
+          "nframes": 121
+        },
+        "push": {
+          "seed": 434171838451836652619863928416735174427959885833,
+          "terminal_seconds": 23.82,
+          "ok": true,
+          "action_digest": "02db246642a7c19394b3ea13187634ec7ee12800fa971cfa8682bce3e7d49c5f",
+          "exact_frozen_full_result_verified": true,
+          "nframes": 121
+        }
+      }
+    },
+    "metaworld_ten": {
+      "upstream": "https://github.com/Farama-Foundation/Metaworld",
+      "envpool": "https://github.com/sail-sg/envpool",
+      "freeze_sha256": "35b3261fe0f19f870acef0abdab6f5712de0953d76d9fbf582569dc0c0a9e00e",
+      "prereg_sha256": "1a855c7a452f2e39b6409943c829f27ff07c266c86344ba05e4c3f923f5ddcb2",
+      "manifest_sha256": "ff372279dee167ed91daeafdc85af63a3b688456a0611879c9475416ee8d1125",
+      "result_sha256": "eef2054ab4eff7379bf7183932d9f1c2f5ee82e6acb7c3707b3d4934721c8ac8",
+      "cases": {
+        "Assembly": {
+          "seed": 11973743,
+          "first": 309,
+          "final": true,
+          "steps": 500,
+          "nframes": 126,
+          "success": true,
+          "action_digest": "9911ea6db144c652edef6cfe9dad620e7690c9247121d1d3de8ce18b8bda4a4e",
+          "exact_frozen_result_verified": true
+        },
+        "Disassemble": {
+          "seed": 11973743,
+          "first": 203,
+          "final": true,
+          "steps": 500,
+          "nframes": 126,
+          "success": true,
+          "action_digest": "9e3e5ae7e469ce3c5895e926845d9f37199fb368e770c8ff09973e2c922b9450",
+          "exact_frozen_result_verified": true
+        },
+        "BinPicking": {
+          "seed": 11973743,
+          "first": 331,
+          "final": true,
+          "steps": 500,
+          "nframes": 126,
+          "success": true,
+          "action_digest": "f3b5dfbc1e01247e4c1898c2911f06a20f797f4d7b66b49349d95b98ebc3a63f",
+          "exact_frozen_result_verified": true
+        },
+        "BoxClose": {
+          "seed": 11973743,
+          "first": 281,
+          "final": true,
+          "steps": 500,
+          "nframes": 126,
+          "success": true,
+          "action_digest": "1de65c4e1845c6a6b76523dac474f01fafc2314ce7bc55ac69b6170d5765605c",
+          "exact_frozen_result_verified": true
+        },
+        "PegInsertSide": {
+          "seed": 11973743,
+          "first": 140,
+          "final": true,
+          "steps": 500,
+          "nframes": 126,
+          "success": true,
+          "action_digest": "22f352f7895a82be2940f24022426c2d60616cadd14251dc087cff88d29becef",
+          "exact_frozen_result_verified": true
+        },
+        "StickPush": {
+          "seed": 11973743,
+          "first": 340,
+          "final": true,
+          "steps": 500,
+          "nframes": 126,
+          "success": true,
+          "action_digest": "25280289d60c490b53bfc37f93470123f3565be76824932ae24c095c08caa000",
+          "exact_frozen_result_verified": true
+        },
+        "StickPull": {
+          "seed": 11973743,
+          "first": 279,
+          "final": true,
+          "steps": 500,
+          "nframes": 126,
+          "success": true,
+          "action_digest": "a51b9a6d0e6b876839d055591c367d923b1df5bf6289424552668dfa8bd2ce02",
+          "exact_frozen_result_verified": true
+        },
+        "PickPlaceWall": {
+          "seed": 11973743,
+          "first": 295,
+          "final": true,
+          "steps": 500,
+          "nframes": 126,
+          "success": true,
+          "action_digest": "0dc3f81a3bffe88fa2d59b9e94b089d99bc9748f68cd46250894d7c4fdfc96d1",
+          "exact_frozen_result_verified": true
+        },
+        "ShelfPlace": {
+          "seed": 11973743,
+          "first": 236,
+          "final": true,
+          "steps": 500,
+          "nframes": 126,
+          "success": true,
+          "action_digest": "6dce6c82b0a367219001f2f27e597c17ae05c9c8fea539c4572d1dc914e35bf7",
+          "exact_frozen_result_verified": true
+        }
+      },
+      "ordinary_basketball_verified_not_displayed": {
+        "seed": 11973743,
+        "first": 191,
+        "final": false,
+        "steps": 500,
+        "nframes": 126,
+        "success": true,
+        "action_digest": "d7beb2f5aefa9fc3823e7001e1e8e38f33f6dfe40c5a71b523c7b8b7bd612960",
+        "exact_frozen_result_verified": true
+      }
+    },
+    "separate_basketball_terminal_study": {
+      "seed": 17226662,
+      "selection": "first preregistered independent timed terminal study case",
+      "release_action": 489,
+      "success_steps": [
+        497,
+        498,
+        499,
+        500
+      ],
+      "open_success_steps": [
+        497,
+        498,
+        499,
+        500
+      ],
+      "first": 497,
+      "final": true,
+      "steps": 500,
+      "action_digest": "ba64b0d0292a772a12c37b6a3ee0d531530e1a23d59b1ca564805f51b65ac836",
+      "exact_frozen_result_verified": true,
+      "freeze_sha256": "9c5d4092f1da10475e629ff8fa15c99a0bc9baa1047c3253075ddab95bbf2147",
+      "prereg_sha256": "93a6c89a320e4d1b8efd4d8d4ec9d3e2eaad39d97cdc0b0b01ab1cbebd0b723d",
+      "result_sha256": "57db575844ef444fde099f3e676814bff2ac2f2a6dd2c21b7cfcf7cdf9242189"
+    }
+  },
+  "optimization_history": "Original numerical visualization using exact archived first-success step distributions. Latest paired fresh5,000 earlier4,917\u2192refined4,994, random1, zero0 and earlier separate cohort4,984. Older paired500 370\u2192492. Original five fresh paired25,000: reference24,985\u2192candidate25,000; earlier published24,980/25,000 separate. Development pairs and optional independent Basketball terminal study are distinct, not merged. Observed ratios are not population bounds or throughput multipliers. No finite ratio with zero observed failures.",
   "assets": {
     "robotics-15-real.gif": {
-      "bytes": 8333084,
-      "sha256": "edc80b1d1e0454170b2f3c0eb11ed4815ff77a47973ee829b82b3c476b7329ca"
+      "bytes": 6349162,
+      "sha256": "d02da183cbcae37947dcbf398fbfcf5854ecc2b18acbffa18cc6bb97880ebb48"
     },
     "robotics-15-real.mp4": {
-      "bytes": 10764677,
-      "sha256": "3ba1218843b2a6ef8a17aa37cf042c84c20da5be7e085263785fd304dac9cdc0"
+      "bytes": 2748734,
+      "sha256": "62312f775abec78c77a2481c9802ecb97ea035d8f6a5c1b9ebfcb87639fa6e0c"
     },
     "robotics-15-poster.jpg": {
-      "bytes": 115016,
-      "sha256": "9cd8b2cc48ade1633b077ab9c6ead7416f4e6096352896d56741759e840d2ec4"
+      "bytes": 317634,
+      "sha256": "3e235874780e5a6a4f28a883ebb90ef310e8aa0d331382763e3af7254881a34b"
     },
     "optimization-history.gif": {
       "bytes": 1095430,
@@ -31,5 +220,6 @@
       "sha256": "ce4786dce8484d3f57480ac42c351b5333a4358e1968d4c8abcbf6ed77c588da"
     }
   },
-  "basketball_terminal_demo": "Actual exact frozen replay of the first preregistered terminal test seed, not performance-selected. RGB top and side motion, selected frames repeated only for viewing, actual release action489 and success497\u2013500. Does not simulate beyond step500 or imply sustained retention."
+  "basketball_terminal_demo": "Actual exact frozen replay of the first preregistered terminal test seed, not performance-selected. RGB top and side motion, selected frames repeated only for viewing, actual release action489 and success497\u2013500. Does not simulate beyond step500 or imply sustained retention.",
+  "rights": "Public sharing of owner-generated local footage explicitly authorized by owner. No upstream provided film, code or standalone assets included. MetaWorld MIT and EnvPool Apache-2 notices retained by packaging repository. Pinned original MyJEPA contains procedural scene and source, only scoped PiPER license, no repo-wide license; underlying third-party rights not relicensed or asserted as redistribution grant."
 }

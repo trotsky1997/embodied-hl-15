@@ -6,7 +6,7 @@
 
 ![15项任务真实本地仿真动态回放](media/robotics-15-real.gif)
 
-**真实仿真回放（3×5 网格）**：第一行为五项 INTACT-Zero 启发的 RGB 工作台场景，后两行为十项 MetaWorld 原生任务。此为独立于定量测试的代表性开发回放。[查看或下载 2560×1600、15 秒完整 MP4](media/robotics-15-real.mp4) · [高清静帧](media/robotics-15-poster.jpg)。
+**真实仿真回放（3×5 网格）**：前五项为最新独立测试预定的首个 RGB 工作台场景起点；另九项为最新原生 MetaWorld 默认策略的首个起点。篮球画格明确标记为单独末步同步投篮实验的首个起点，不计入默认 4,994/5,000 汇总。所有画格动作摘要及实际评测结果与冻结记录完全一致，无按表现挑选。[查看或下载 1600×1000、15 秒完整 MP4](media/robotics-15-real.mp4) · [高清静帧](media/robotics-15-poster.jpg) · [逐任务回放验证](media/demo-provenance.json)。
 
 ## 实测结果
 
